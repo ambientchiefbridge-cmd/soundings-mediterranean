@@ -1,0 +1,570 @@
+id,name,sector,lat,lon,window,x,y,remains,tags,pleiades_link
+R1865,Aegina · archaic harbour,Greece,37.7514,23.4226,34-7-41-1-1,322,876,rs,Breakwater,579853
+R1908,Pavlopetri,Greece,36.516,22.9877,34-6-40-7-5,630,581,rs,Canal | Processing | Quarry,270123726
+R3492.1,Caesarea · Sebastos,Israel,32.5028,34.89,36-6-35-7-0,587,225,rs,Breakwater | Quay | Pilae | Canal | Slipway? | Ship shed? | Storage | Processing | Fortification,678401
+R3483,Atlit Yam,Israel,32.7108,34.93515,36-6-36-7-7,969,745,rs,,
+R987,Portus Julius,Italy,40.82648,14.094706,33-4-45-2-7,322,845,rs,Breakwater | Pilae | Canal | Lighthouse? | Fish tank | Processing,432915
+R986,Baiae,Italy,40.8183,14.0775,33-4-45-2-7,176,934,rs,Breakwater | Pilae | Lighthouse? | Villa | Fish tank | Processing,432716
+R1176.1,Motye,Italy,37.86902,12.4724,33-2-41-7-0,601,570,rs,Quay,
+R1857,Kenchreai,Greece,37.88286,22.994498,34-6-41-7-0,371,530,rs,Breakwater | Quay | Lighthouse? | Storage | Fish tank | Processing,570347
+R2963,Olous,Greece,35.2558,25.7359,35-3-39-8-9,308,571,,Breakwater,589959
+R3296,Xera,Türkiye,36.17192,29.846659,35-7-40-5-9,487,110,,Quay | Wreck,638826
+R4000,Apollonia · western basin,Libya,32.9039,21.9685,34-5-36-8-5,867,777,rs,Breakwater | Quay | Canal | Slipway | Ship shed | Closed harbour? | Processing | Quarry,373732
+R3063,Dreamer's Bay,Cyprus,34.571,32.9724,36-4-38-9-7,534,284,rs,Breakwater | Quay? | Mooring | Storage | Quarry | Wreck,707502
+R3314,Phaselis,Türkiye,36.5251,30.5531,36-2-40-7-5,925,386,rs,Breakwater | Quay | Mooring? | Lighthouse?,639051
+R3467,"Tyre ""Port Sud - Bassin Ouest""",Lebanon,33.266115,35.192248,36-7-36-0-1,423,684,rs,Breakwater? | Quay? | Pilae?,678437
+R4211,Stora,Algeria,36.9045,6.8827,32-3-40-1-1,112,342,rs,Quay?,305032
+R4137,Thapsus,Tunisia,35.624299,11.051314,32-6-39-8-5,384,460,rs,Breakwater | Quay | Pilae? | Lighthouse?,324827
+R4163,Missua,Tunisia,37.00543,10.89742,32-6-40-6-0,738,288,rs,Quay,315082
+R4103,Meninx,Tunisia,33.682951,10.920649,32-6-37-7-6,635,994,rs,Quay | Storage | Processing,344440
+R1966,Lechaion,Greece,37.9321,22.8862,34-6-41-6-0,432,4,r,Breakwater | Quay | Canal | Slipway | Ship shed | Basin | Closed harbour | Lighthouse? | Processing,570420
+R3058,Amathus,Cyprus,34.70958,33.143885,36-5-38-1-5,295,795,r,Breakwater | Quay | Canal | Closed harbour? | Quarry,707462
+R976,Aenaria,Italy,40.7291,13.9605,33-4-45-1-8,201,889,rs,,432648
+R768,Nora,Italy,38.984715,9.012555,32-5-43-0-8,110,303,rs,Breakwater | Lighthouse? | Processing,471979
+R2157,Thasos insula,Greece,40.7813,24.7122,35-3-45-0-8,695,110,rs,Breakwater | Quay | Slipway | Ship shed | Closed harbour | Lighthouse? | Storage,501560
+R3492.2,Caesarea · Sebastos,Israel,32.503433,34.888132,36-6-35-7-0,569,218,rs,Breakwater | Quay | Pilae | Slipway? | Ship shed? | Lighthouse | Storage,678401
+R1866,Aegina · naval harbour,Greece,37.747653,23.424636,34-7-41-1-1,342,917,rs,Breakwater | Quay | Slipway | Ship shed | Closed harbour?,579853
+R985,Bauli,Italy,40.80286,14.08134,33-4-45-2-8,206,82,rs,Villa | Fish tank,432720
+R3091,Port of Lapathus,Cyprus,35.356477,33.193234,36-5-39-1-8,733,550,rs,Breakwater | Slipway | Ship shed | Fish tank | Processing,707555
+R3144,Liman Tepe,Türkiye,38.364309,26.775176,35-4-42-7-5,871,255,rs,Breakwater | Quay | Closed harbour? | Processing,550839
+R3145,Port of Klazomenai,Türkiye,38.372885,26.783991,35-4-42-7-5,949,160,rs,Breakwater,550650
+R3486,Doros,Israel,32.6238,34.9191,36-6-36-7-8,836,689,rs,Quarry,
+R683,Olbia,France,43.0792,6.12266,31-7-47-5-2,304,517,rs,Breakwater | Quay?,157896
+R2958,Aminisos,Greece,35.3344,25.203,35-3-39-3-8,596,649,rs,Breakwater? | Shipyard,590101
+R3088,Soloi,Cyprus,35.1457,32.8163,36-4-38-8-1,138,54,rs,Breakwater | Closed harbour,707624
+R3294,Aperlai,Türkiye,36.1579,29.7825,35-7-40-4-9,938,283,rs,Quay | Storage,638752
+R3074,Nea-Paphos,Cyprus,34.754114,32.410604,36-4-38-4-5,513,286,rs,Breakwater | Pilae? | Mooring | Canal | Closed harbour | Lighthouse,707586
+R3476,Ake,Israel,32.9194,35.07,36-6-36-9-5,140,456,rs,Breakwater | Quay | Mooring | Slipway | Ship shed | Lighthouse | Quarry,678010
+R4151,Neapolis,Tunisia,36.4388,10.7174,32-6-40-5-6,273,460,rs,Breakwater | Processing,315093
+R3103,Boreios,Türkiye,39.834003,26.082347,35-4-44-2-8,103,834,rs,Breakwater | Storage,550911
+R3934.1,Alexandria,Egypt,31.2106,29.9037,35-7-34-7-4,500,250,rs,Breakwater | Quay | Slipway | Ship shed | Closed harbour,
+R3915.1,Thonis-Heracleion,Egypt,31.3125,30.1308,36-2-34-2-3,647,152,rs,,727250
+R4237,Tipasa,Algeria,36.596106,2.458922,31-4-40-5-4,44,887,rs,Breakwater | Quay | Pilae | Basin? | Storage,295363
+R1361,Roman villa at Simonov Zaljev,Slovenia,45.533385,13.645439,33-3-50-9-5,207,570,rs,Breakwater | Quay | Villa,
+R390,Allon? Alonai? Alonae?,Spain,38.029127,-0.650226,30-7-42-0-8,627,644,rs,,
+R4138,Thapsus,Tunisia,35.6272,11.045,32-6-39-8-5,326,429,rs,Canal | Lighthouse?,324827
+R1867,Aegina · commercial port,Greece,37.745,23.4279,34-7-41-1-1,371,946,rs,,579853
+R3498,Apollonia,Israel,32.1903,34.8036,36-6-35-6-3,857,632,rs,Breakwater | Pilae,678025
+R3152,Erythrai,Türkiye,38.3808,26.4811,35-4-42-5-5,351,62,rs,Breakwater | Closed harbour?,550535
+R3213,Myndus,Türkiye,37.060669,27.229954,35-5-41-1-9,1022,621,rs,Breakwater,599811
+R3065,Port of Kourion,Cyprus,34.66034,32.88358,36-4-38-8-6,745,317,rs,Breakwater,707549
+R1967,Lechaion,Greece,37.9358,22.8878,34-6-42-6-9,445,748,,,
+R3298,Somenis,Türkiye,36.18966,29.8599,35-7-40-5-8,600,934,,,639110
+R3299,Istlada,Türkiye,36.21858,29.8878,35-7-40-5-8,842,606,,,638874
+R2964,Olous Limen,Greece,35.261,25.756,35-3-39-8-9,492,516,,,589874
+R3057.3,Agios Georgios Alamanos,Cyprus,34.7061,33.2352,36-5-38-2-5,107,832,,Mooring,
+R397,Lucentum,Spain,38.364335,-0.44328,30-7-42-2-4,293,972,r,Quay | Mooring | Fish tank | Processing,265954
+R398,Illeta dels Banyets,Spain,38.43157,-0.38054,30-7-42-2-4,820,210,r,Fish tank | Processing,
+R404,Hemeroscopion?,Spain,38.64095,0.06105,31-2-42-4-1,326,874,,Fish tank | Processing,265819
+R405.1,Roman villa della Punta del Arenal,Spain,38.776,0.1906,31-2-42-5-0,476,435,,Villa | Fish tank | Processing,
+R380,Longuntica?,Spain,37.4084,-1.5481,30-6-41-2-5,801,763,,Storage | Fish tank | Processing,265952
+R383,Carthago Nova,Spain,37.60072,-0.9868,30-6-41-7-3,603,585,r,Quay | Mooring | Canal | Shipyard | Storage | Processing | Wreck,265849
+R385,Herakles insula,Spain,37.5591,-0.969,30-6-41-7-4,770,20,,Breakwater | Processing,266032
+R428,Taracco,Spain,41.11196,1.24534,31-3-45-5-4,147,639,r,Quay | Storage | Fortification,246349
+R1222,Archaic harbour behind Kortin promontory at Marsa,Malta,35.880722,14.500837,33-4-39-5-2,378,870,r,Storage? | Fish tank,
+R1507,Risium,Montenegro,42.515,18.693,34-3-47-1-8,24,854,,Quay? | Villa,197471
+R1523,Triport,Albania,40.5,19.408,34-3-44-6-1,366,528,,,
+R1524,Aulon,Albania,40.4508,19.4832,34-3-44-6-2,993,62,r,Quay,481750
+R1525,Oricum,Albania,40.318635,19.428576,34-3-44-6-3,504,497,r,Quay,481939
+R1536,Bouthroton,Albania,39.7456,20.0207,34-4-43-1-0,589,5,,,530824
+R4276,Calama de Mauretania,Morocco,35.1216,-2.3442,30-5-38-5-1,857,303,,Processing,285491
+R4278,Atalayoun,Morocco,35.220721,-2.907731,30-5-38-0-0,841,247,,Processing,
+R4284,Emsa,Morocco,35.523827,-5.231615,30-2-39-9-6,551,515,,Processing,275623
+R4285,Sidi Abdesalam del Behar,Morocco,35.586156,-5.258507,30-2-39-9-5,323,842,,Processing,275706
+R642,Rhodanusia? Rhode? maritime port of Arelate,France,43.442822,4.423038,31-6-48-1-8,491,712,,Wreck,
+R707,Vergoanum,France,43.5219,7.03639,32-3-48-4-7,34,769,r,Lighthouse | Villa,157945
+R1081.1,Capo Colonna,Italy,39.0384,17.1703,33-6-43-8-7,591,508,,,
+R1372.2,Pical,Croatia,45.239,13.596,33-3-50-8-8,788,762,,,
+R1491.1,Submerged Neolithic settlement at Uvala Gradina,Croatia,42.9722,16.6752,33-6-47-3-3,588,1019,,,
+R1864.1,Submerged Roman Villa of the Dolia,Greece,37.6258,23.1577,34-6-41-8-3,849,279,,Villa,
+R1868,Submerged Roman villa at Psifta,Greece,37.533,23.33,34-7-41-0-4,591,248,,Villa,
+R2095.1,Submerged quarry,Greece,36.9752,25.116,35-3-40-3-0,158,626,,Quarry,
+R2096.1,Submerged villa near Paroika Marina,Greece,37.0889,25.15545,35-3-41-3-9,534,151,,Villa,
+R3322,Magydos,Türkiye,36.847,30.7975,36-3-40-0-1,362,963,,Breakwater? | Processing,638980
+R4267,Crispas,Algeria,35.552294,-1.203923,30-6-39-6-6,135,280,,,289922
+R3062,Akrotiri-Aetokremnos,Cyprus,34.5705,32.9907,36-4-38-9-7,702,290,,,
+R1936,Mothone,Greece,36.8131,21.7057,34-5-40-6-2,152,518,rs,Breakwater,570483
+R411,Saguntum,Spain,39.63639,-0.23298,30-7-43-3-0,677,897,rs,Breakwater,266021
+R428.1,Taracco,Spain,41.1101,1.2482,31-3-45-5-4,171,660,r,Breakwater | Pilae? | Lighthouse?,246349
+R448,Emporion,Spain,42.135944,3.122465,31-5-46-0-3,1014,444,r,Breakwater | Mooring | Lighthouse? | Storage | Processing,246382
+R624,Mandirac training walls,France,43.1308,3.0185,31-5-47-0-2,152,417,r,Breakwater | Quay,
+R652,Marius' canal,France,43.5332,4.7666,31-6-48-4-7,178,679,rs,Breakwater,148084
+R653,Statio Fossae Marianae? Near Stomalimne,France,43.429,4.9342,31-6-48-5-8,535,782,rs,Breakwater? | Quay? | Slipway? | Ship shed? | Shipyard? | Storage? | Wreck,148085
+R660,Dilis?,France,43.35423,5.023508,31-6-48-6-9,254,571,rs,Breakwater | Villa | Quarry | Wreck,148068
+R696,Heraclia Caccabaria,France,43.174482,6.542382,32-3-47-0-1,24,663,rs,Breakwater,157867
+R704,Forum Julii,France,43.431319,6.740503,32-3-48-1-8,688,690,r,Breakwater | Quay | Pilae | Mooring | Lighthouse | Storage | Villa | Fish tank | Processing | Fortification,157836
+R726,Aleria,France,42.1025,9.5093,32-5-46-4-3,117,803,rs,Breakwater | Quay,472048
+R753,Olbia,Italy,40.9275,9.5031,32-5-45-4-6,141,774,r,Breakwater | Quay | Lighthouse? | Processing?,471987
+R760,Saralapis,Italy,39.66651,9.657261,32-5-43-5-0,519,908,r,Breakwater,
+R771,Portus Herculis,Italy,38.898734,8.803097,32-4-43-8-9,104,232,rs,Breakwater | Quay,471942
+R772,Portus Herculis,Italy,38.887868,8.803355,32-4-43-8-9,106,352,rs,Breakwater | Quarry,471942
+R774,Sulcitanus Portus,Italy,38.932988,8.614564,32-4-43-6-8,519,870,r,Breakwater | Canal | Quarry,
+R788,Tarrai,Italy,39.859288,8.437959,32-4-44-5-8,76,578,rs,Breakwater,472032
+R796.1,Turris Libyssonis,Italy,40.8391,8.3941,32-4-45-4-7,799,726,r,Breakwater | Processing,472035
+R796.2,Turris Libyssonis,Italy,40.8392,8.4016,32-4-45-4-7,863,726,r,Breakwater | Quay | Storage | Processing,472035
+R828,Sestri Ponente,Italy,44.395427,8.867501,32-4-49-8-8,756,231,rs,Breakwater | Mooring,
+R829,Genua,Italy,44.411,8.9284,32-4-49-9-8,217,59,r,Breakwater | Quay,383664
+R844,Portus Lunae,Italy,44.0608,10.0152,32-5-48-7-2,964,41,r,Breakwater,403235
+R881,Domitiana positio,Italy,42.436562,11.152682,32-6-47-7-9,538,734,rs,Breakwater | Quay | Pilae | Villa | Fish tank | Processing,403272
+R891,Cosa,Italy,42.40709,11.293827,32-6-46-8-0,683,251,rs,Breakwater | Quay | Pilae | Canal | Lighthouse | Storage? | Villa | Fish tank | Processing | Fortification,413107
+R900,Centumcellae,Italy,42.095064,11.787807,32-7-46-2-3,1010,522,r,Breakwater | Pilae | Basin | Closed harbour? | Lighthouse,413076
+R903,Castrum Novum (port of Caere,Italy,42.0383,11.8305,32-7-46-3-4,360,117,rs,Breakwater | Villa | Fish tank | Processing,432772
+R905,Roman villa Le Grottacce,Italy,42.0398,11.903,32-7-46-3-4,960,80,rs,Breakwater | Villa | Fish tank | Processing,432867
+R906,Pyrgoi,Italy,42.0152,11.9565,32-7-46-4-4,388,338,rs,Breakwater | Quay | Villa | Fish tank | Processing,433061
+R906.1,Pyrgoi,Italy,42.015,11.9604,32-7-46-4-4,420,339,rs,Breakwater | Quay?,433061
+R909,Alsium,Italy,41.932961,12.100837,33-2-46-5-5,845,244,rs,Breakwater | Quay | Villa | Fish tank | Processing,422831
+R913,Portus Augusti Ostiensis,Italy,41.779696,12.248161,33-2-46-6-6,988,962,r,Breakwater | Mooring | Basin | Lighthouse | Storage | Wreck,423012
+R916,Ostia,Italy,41.75343,12.279848,33-2-46-7-7,218,238,r,Breakwater | Slipway? | Ship shed? | Basin | Lighthouse | Storage | Fortification,422995
+R943,Antium,Italy,41.442702,12.628393,33-3-45-0-0,187,940,rs,Breakwater | Villa,422837
+R949,Astura,Italy,41.407351,12.767198,33-3-45-1-1,313,339,rs,Breakwater | Pilae | Lighthouse? | Fish tank | Processing,432703
+R953,Port of Circei,Italy,41.253072,13.04425,33-3-45-3-3,542,60,r,Breakwater | Pilae | Canal | Lighthouse? | Villa | Fish tank | Processing,432783
+R955,Terracina,Italy,41.286,13.2545,33-3-45-5-2,263,756,r,Breakwater | Quay | Mooring | Lighthouse | Villa,433143
+R957,Pontia insula,Italy,40.894781,12.964786,33-3-45-2-6,807,950,r,Breakwater | Villa | Fish tank | Processing,433041
+R961.1,Roman villa behind Bazzano beach,Italy,41.249,13.4547,33-3-45-6-3,908,174,rs,Breakwater | Villa,
+R966,Roman villa Mamurra,Italy,41.2479,13.675,33-3-45-8-3,706,217,r,Breakwater | Villa | Fish tank | Processing,432863
+R980,Misenos,Italy,40.79,14.085,33-4-45-2-8,236,225,rs,Breakwater | Quay | Mooring | Lighthouse,432941
+R981,Misenos,Italy,40.788295,14.089871,33-4-45-2-8,277,244,rs,Breakwater | Quay | Pilae | Mooring | Lighthouse?,432941
+R982,Misenos,Italy,40.789763,14.089078,33-4-45-2-8,270,228,rs,Breakwater | Pilae | Lighthouse?,432941
+R984,Misenos,Italy,40.7914,14.08524,33-4-45-2-8,238,209,rs,Breakwater | Pilae,432941
+R991,Puteoli,Italy,40.8216,14.1154,33-4-45-2-7,496,901,rs,Breakwater | Quay | Pilae | Mooring | Shipyard | Lighthouse | Storage,432815
+R991.1,Puteoli,Italy,40.8193,14.1193,33-4-45-2-7,528,926,rs,Breakwater | Pilae,
+R992,Nesis,Italy,40.794293,14.161118,33-4-45-2-8,878,183,rs,Breakwater | Mooring,432980
+R994,Imperial Villa of Pausilypon,Italy,40.793,14.1883,33-4-45-3-8,84,200,rs,Breakwater | Quay | Pilae | Villa,
+R994.1,Imperial Villa of Pausilypon,Italy,40.7934,14.1917,33-4-45-3-8,112,196,rs,Breakwater? | Quay? | Pilae | Villa,
+R995,Imperial Villa of Pausilypon,Italy,40.7947,14.1919,33-4-45-3-8,114,181,rs,Breakwater | Pilae | Villa,
+R995.1,Villa Volpicelli,Italy,40.8024,14.2071,33-4-45-3-8,243,97,rs,Breakwater | Quay | Villa,
+R996,Megaris insula,Italy,40.8271,14.2481,33-4-45-3-7,591,850,rs,Breakwater? | Canal | Villa | Processing?,
+R997.1,Neapolis,Italy,40.83927,14.25462,33-4-45-3-7,648,715,r,Breakwater | Quay | Pilae,433014
+R1009,Capraria,Italy,40.557685,14.236593,33-4-44-3-0,468,1006,r,Breakwater | Quay | Pilae | Lighthouse | Villa,432751
+R1010,Capraria,Italy,40.5596,14.2288,33-4-44-3-0,403,984,r,Breakwater | Quay | Pilae,433006
+R1023,San Marco di Castellabate,Italy,40.268002,14.932901,33-4-44-9-4,217,153,r,Breakwater | Pilae | Lighthouse?,442775
+R1028,Scidrus,Italy,40.07218,15.6222,33-5-44-5-6,187,260,rs,Breakwater | Pilae | Villa,452452
+R1047.1,Port of Hipponium,Italy,38.7222,16.0723,33-5-42-9-1,107,328,rs,Breakwater,452337
+R1082,Kroton,Italy,39.085539,17.126348,33-6-43-8-6,199,1017,rs,Breakwater | Wreck,452317
+R1103,Satyrion,Italy,40.37282,17.30396,33-6-44-9-2,344,783,rs,Breakwater | Villa,442789
+R1109,Torre San Gregorio,Italy,39.8138,18.31,34-2-44-6-8,832,752,rs,Breakwater,
+R1163,Agrakas,Italy,37.2687,13.581,33-3-41-7-7,250,269,rs,Breakwater | Lighthouse? | Processing,462086
+R1173,Lilybaion,Italy,37.808131,12.428115,33-2-41-7-1,192,211,rs,Breakwater,462281
+R1175,Isola Grande,Italy,37.841595,12.447225,33-2-41-7-0,371,868,rs,Breakwater? | Wreck,465844
+R1176,Motye,Italy,37.8641,12.4646,33-2-41-7-0,531,623,r,Breakwater | Quay | Canal | Basin | Closed harbour? | Wreck?,462373
+R1176.2,Motye,Italy,37.8715,12.47,33-2-41-7-0,580,542,rs,Breakwater,
+R1191,Thermai,Italy,37.993991,13.690394,33-3-42-8-9,308,190,rs,Breakwater,462513
+R1234,Ramla Bay,Malta,36.06215,14.2826,33-4-39-3-0,471,894,rs,Breakwater | Villa,170572802
+R1239,Cossura,Italy,36.831534,11.941101,32-7-40-6-1,89,957,r,Breakwater,462167
+R1245.1,San Giovanni near Lecce,Italy,40.3733,18.3169,34-2-44-7-2,54,687,rs,Breakwater | Quay | Processing,
+R1246,Hadrianou Hormos,Italy,40.386459,18.307982,34-2-44-6-2,1007,538,r,Breakwater | Pilae | Mooring,442607
+R1252,Gnathia,Italy,40.8896,17.391,33-7-45-0-6,147,932,rs,Breakwater | Pilae | Quarry,442573
+R1295,Torre del Cerrano,Italy,42.58497,14.089452,33-4-47-2-8,484,295,r,Breakwater? | Pilae,
+R1311,Ariminum,Italy,44.0623,12.5739,33-3-48-0-1,569,812,rs,Breakwater | Quay | Lighthouse,393379
+R1353,Castellum Pucinum,Italy,45.70551,13.708221,33-3-50-9-3,728,714,rs,Breakwater | Villa,187339
+R1353.1,Cedas,Italy,45.694,13.732,33-4-50-0-3,131,844,rs,Breakwater | Villa,
+R1354,Etruscan Tarcste,Italy,45.649509,13.771666,33-4-50-0-4,432,319,rs,Breakwater | Lighthouse,187578
+R1354.3,Tergeste,Italy,45.6469,13.7616,33-4-50-0-4,353,347,rs,Breakwater | Quay,187578
+R1357,Jernej Bay,Slovenia,45.591689,13.718898,33-4-50-0-4,11,955,rs,Breakwater | Villa | Fish tank | Processing,
+R1364,Silvium,Croatia,45.5,13.502,33-3-50-8-5,104,921,rs,Breakwater | Quay | Villa,197514
+R1368,Roman villa at Sveti Ivan,Croatia,45.4005,13.5342,33-3-50-8-6,336,1007,rs,Breakwater | Villa,
+R1368.1,Lovrecica,Croatia,45.3783,13.5408,33-3-50-8-7,383,230,rs,Breakwater | Villa,
+R1369,Emonia,Croatia,45.316643,13.561669,33-3-50-8-7,534,918,rs,Breakwater,197403
+R1372.1,Sveti Martin,Croatia,45.252,13.59,33-3-50-8-8,743,616,rs,Breakwater | Quay | Villa,
+R1373,Julia Parentium,Croatia,45.2272,13.5924,33-3-50-8-8,757,892,rs,Breakwater | Quay | Lighthouse,197427
+R1374.2,Valkanela,Croatia,45.1646,13.6015,33-3-50-8-9,817,565,rs,Breakwater | Villa,
+R1375,Ursaria,Croatia,45.1494,13.6017,33-3-50-8-9,815,734,rs,Breakwater? | Villa,
+R1375.2,San Pelagio,Croatia,45.0958,13.6317,33-3-49-9-0,17,553,rs,Breakwater | Villa,
+R1376.3,Vistrum,Croatia,45.05,13.687,33-3-49-9-1,444,45,rs,Breakwater | Villa,
+R1376.4,Sveti Pavle,Croatia,45.0204,13.712,33-3-49-9-1,636,377,rs,Breakwater? | Quarry,
+R1377,Roman villa at Barbariga,Croatia,44.984775,13.7618,33-4-49-0-1,242,779,rs,Breakwater | Villa,
+R1377.1,Zaljev Maric,Croatia,44.9798,13.7636,33-4-49-0-1,255,835,rs,Breakwater | Quay,
+R1379,Val Catena · Brijuni,Croatia,44.9098,13.77436,33-4-49-0-2,328,589,rs,Breakwater | Quay | Villa | Processing,
+R1379.1,Isle of Krasnica,Croatia,44.9113,13.7299,33-3-49-9-2,758,567,rs,Breakwater | Villa,
+R1380.3,Roman villa at Valbandon,Croatia,44.911,13.808,33-4-49-0-2,594,580,rs,Breakwater | Villa,
+R1383,Soline,Croatia,44.830066,13.857928,33-4-49-0-3,976,461,rs,Breakwater? | Quarry,
+R1420,Aenona,Croatia,44.2445,15.1812,33-5-48-1-0,424,97,r,Breakwater,197094
+R1421,Kremenjaca,Croatia,44.2318,15.1607,33-5-48-1-0,261,238,r,Breakwater,
+R1430.1,Polacine,Croatia,43.96,15.39,33-5-48-3-3,58,179,rs,Breakwater,
+R1544,Port of Toryne,Greece,39.282,20.4,34-4-43-4-5,733,59,rs,Breakwater,531127
+R1545,Elaias Limen,Greece,39.2453,20.4783,34-4-43-5-5,382,471,r,Breakwater,530854
+R1549,Comare,Greece,39.0008,20.7079,34-4-43-7-8,306,121,rs,Breakwater,306176341
+R1575,Port of Sollion,Greece,38.794,20.8483,34-4-42-8-0,494,609,rs,Breakwater | Fortification,531067
+R1584,Oiniadae,Greece,38.411425,21.193636,34-5-42-1-4,668,757,r,Breakwater | Slipway | Ship shed | Closed harbour?,531016
+R1603,Chaleion,Greece,38.378,22.3873,34-6-42-2-5,69,15,rs,Breakwater,540704
+R1605,Kirrha,Greece,38.4325,22.4505,34-6-42-2-4,612,426,rs,Breakwater | Slipway?,540868
+R1626,Salamis,Greece,37.950162,23.538702,34-7-42-2-9,261,453,rs,Breakwater | Quay | Closed harbour?,580100
+R1628,Piraeus,Greece,37.9399,23.6379,34-7-42-3-9,112,543,rs,Breakwater | Quay | Slipway | Ship shed | Shipyard? | Closed harbour | Lighthouse? | Storage | Fortification,580062
+R1630,Munychia,Greece,37.937176,23.660392,34-7-42-3-9,311,567,r,Breakwater? | Quay? | Slipway | Ship shed? | Shipyard | Closed harbour | Lighthouse?,116035285
+R1639,Anaphlystos,Greece,37.7183,23.9447,34-7-41-5-2,839,87,rs,Breakwater | Quay,579866
+R1643,Cape Sounion,Greece,37.673899,24.053953,35-2-41-3-2,947,580,r,Breakwater | Slipway | Quarry,580107
+R1658,Rhamnous east port,Greece,38.22326,24.0288,35-2-42-3-6,920,381,rs,Breakwater | Slipway?,
+R1659,Rhamnous west port,Greece,38.22456,24.02598,35-2-42-3-6,895,366,rs,Breakwater,
+R1662,Oropos,Greece,38.3219,23.786,34-7-42-4-5,263,361,rs,Breakwater | Quay,580044
+R1663,Delion,Greece,38.342528,23.679649,34-7-42-3-5,350,160,rs,Breakwater,540725
+R1670,Anthedon,Greece,38.5009,23.4459,34-7-42-1-3,308,507,rs,Breakwater | Quay | Canal,540639
+R1672,Larymna,Greece,38.5662,23.2875,34-6-42-9-2,713,841,rs,Breakwater | Quay | Closed harbour?,540906
+R1694,Athenai Diades?,Greece,38.844,22.982,34-6-43-7-9,32,654,rs,Breakwater,540681
+R1700,Chalkis,Greece,38.4562,23.5917,34-7-42-2-3,570,968,rs,Breakwater | Quay,540703
+R1701,Chalkis,Greece,38.450737,23.609798,34-7-42-2-4,730,0,rs,Breakwater | Quay,540703
+R1704,Eretria,Greece,38.38535,23.795256,34-7-42-4-4,322,678,rs,Breakwater | Quay | Fortification,579925
+R1708,Port of Styra,Greece,38.1649,24.2096,35-2-42-5-7,435,54,rs,Breakwater | Quarry,541117
+R1713,Geraestos,Greece,37.9759,24.54,35-2-42-8-9,203,186,rs,Breakwater | Slipway? | Ship shed?,570258
+R1725,Histiaia,Greece,38.9485,23.087,34-6-43-7-8,917,498,rs,Breakwater?,540817
+R1730,Achilleion,Greece,39.0072,22.9688,34-6-43-6-7,903,894,rs,Breakwater,
+R1731,Achilleion Naval base,Greece,39.0062,22.9641,34-6-43-6-7,862,906,rs,Breakwater | Quay | Closed harbour?,
+R1737,Pyrassos,Greece,39.2769,22.822,34-6-43-5-4,595,999,rs,Breakwater | Quay | Pilae? | Closed harbour? | Storage,541081
+R1738,Alonaki,Greece,39.2768,22.8289,34-6-43-5-4,655,999,rs,Breakwater | Villa,
+R1743,Demetrias North port,Greece,39.3466,22.9336,34-6-43-6-4,518,205,rs,Breakwater? | Quay | Storage | Fortification,540998
+R1752,Spalauthra,Greece,39.1899,23.217,34-6-43-8-5,954,864,r,Breakwater,541110
+R1755,Olizon south,Greece,39.1257,23.2098,34-6-43-8-6,910,554,r,Breakwater | Quarry,540979
+R1760,Kato Polydendri,Greece,39.672,22.8908,34-6-43-6-0,73,697,rs,Breakwater | Quarry,
+R1761,Melivoia,Greece,39.6804,22.8901,34-6-43-6-0,65,604,rs,Breakwater | Lighthouse?,543783
+R1763,Rhizous,Greece,39.810597,22.833236,34-6-44-5-8,572,973,rs,Breakwater | Slipway?,541085
+R1826,Akanthos,Greece,40.3929,23.8939,34-7-44-4-2,469,413,rs,Breakwater,501339
+R1844.1,Abdera south port,Greece,40.9313,24.9705,35-3-45-2-6,865,546,r,Breakwater,501323
+R1844.2,Abdera east port,Greece,40.9368,24.9887,35-3-45-2-6,1020,489,rs,Breakwater | Storage,501323
+R1856,Schoenitas,Greece,37.9191,23.0064,34-6-41-7-0,467,126,rs,Breakwater,570656
+R1881,Halai,Greece,37.316003,23.151855,34-6-41-8-6,876,646,rs,Breakwater | Quay | Closed harbour?,570274
+R1886,Asine of Argolis,Greece,37.527,22.8743,34-6-41-6-4,417,405,rs,Breakwater | Villa,570124
+R1910,Asopos,Greece,36.6839,22.8429,34-6-40-6-3,321,793,rs,Breakwater | Lighthouse? | Quarry,570129
+R1911,Kyparissia,Greece,36.689,22.812,34-6-40-6-3,44,741,rs,Breakwater,570396
+R1930,Abia,Greece,36.9635,22.1393,34-6-40-0-0,142,861,rs,Breakwater,570027
+R1932,Corone,Greece,36.9586,21.9331,34-5-40-8-0,116,935,rs,Breakwater,570371
+R1950,Cyllene,Greece,37.9438,21.14,34-5-41-1-0,208,41,rs,Breakwater | Quay | Shipyard | Fortification,570390
+R1954,Patrai,Greece,38.245,21.74,34-5-42-6-6,333,532,r,Breakwater,570567
+R1959,Aigion,Greece,38.2538,22.0809,34-5-42-9-6,243,405,rs,Breakwater,570049
+R1962,Port of Aigeira,Greece,38.1416,22.38193,34-6-42-2-7,61,591,r,Breakwater,570043
+R1989.2,Corinthian mole,Greece,38.794025,20.725283,34-4-42-7-0,450,606,rs,Breakwater | Quay,
+R2034,Palaiopolis,Greece,37.814336,24.824982,35-3-41-0-1,854,231,r,Breakwater | Closed harbour?,589692
+R2040,Karthaia,Greece,37.5609,24.3302,35-2-41-6-3,276,883,rs,Breakwater | Quay?,570623
+R2050,Vryokastraki island,Greece,37.404578,24.391846,35-2-41-6-5,773,585,r,Breakwater,
+R2056,Tenos,Greece,37.538,25.1617,35-3-41-3-4,686,289,rs,Breakwater,590073
+R2057,Tenos (Temple of Poseidon),Greece,37.552,25.1421,35-3-41-3-4,516,130,rs,Breakwater,590006
+R2061,Sacred port of Delessa,Greece,37.3998,25.2655,35-3-41-4-5,551,816,rs,Breakwater | Quay | Mooring | Canal? | Slipway? | Lighthouse,599587
+R2088,Naussa (export of white marble?),Greece,37.125687,25.246717,35-3-41-4-8,329,782,rs,Breakwater | Quay | Slipway,
+R2096,Paros,Greece,37.0844,25.1483,35-3-41-3-9,469,200,rs,Breakwater | Quay | Closed harbour,599867
+R2150,Anaphe insula,Greece,36.3586,25.7993,35-3-40-9-7,11,396,rs,Breakwater,599491
+R2151,Astipalaia insula,Greece,36.544,26.3553,35-4-40-4-5,137,435,rs,Breakwater,599535
+R2158,Thasos insula,Greece,40.784757,24.714331,35-3-45-0-8,714,72,rs,Breakwater | Quay | Lighthouse?,501634
+R2170,Samothraca insula,Greece,40.5058,25.535,35-3-44-7-1,419,483,rs,Breakwater | Closed harbour?,501596
+R2175,Thanos,Greece,39.840238,25.065828,35-3-44-3-8,378,626,rs,Breakwater,
+R2178,Port of Hephaistia,Greece,39.963366,25.314333,35-3-44-5-7,483,326,rs,Breakwater,550569
+R2180,Neftina,Greece,39.98768,25.351852,35-3-44-5-7,808,62,rs,Breakwater,
+R2181,Sotiras,Greece,40.014637,25.366993,35-3-44-5-6,943,790,rs,Breakwater,
+R2187,Mytilene,Greece,39.113145,26.55641,35-4-43-6-6,24,917,rs,Breakwater | Quay | Canal,550763
+R2197,Dionysos Bresagenes,Greece,39.0067,26.17,35-4-43-2-8,769,27,rs,Breakwater,550514
+R2200,Port of Pyrrha,Greece,39.1593,26.2852,35-4-43-3-6,756,390,r,Breakwater | Slipway? | Ship shed?,550851
+R2214,Port of Antissa,Greece,39.287946,26.022143,35-4-43-1-4,546,989,rs,Breakwater | Quay,550435
+R2215,Quarry near Tsamur,Greece,39.292541,26.046415,35-4-43-1-4,756,940,rs,Breakwater | Quay | Quarry,550669
+R2220,Port of Methymna,Greece,39.368928,26.167595,35-4-43-2-4,785,103,rs,Breakwater | Quay | Mooring | Closed harbour?,550738
+R2226,Sciathos,Greece,39.1608,23.4891,34-7-43-1-6,486,102,rs,Breakwater | Quay | Pilae | Wreck,541104
+R2236,Selinous,Greece,39.1666,23.6139,34-7-43-2-6,538,8,rs,Breakwater | Quay | Mooring | Villa,541094
+R2249,breakwater between the islet Daskalion and Arxontiki,Greece,38.566798,25.558138,35-3-42-7-2,270,984,rs,Breakwater,550846
+R2268,Port of Pythagoreion,Greece,37.689322,26.94356,35-4-41-9-2,290,817,r,Breakwater | Slipway | Ship shed | Shipyard | Closed harbour,599925
+R2289,Patmos,Greece,37.326,26.5352,35-4-41-5-6,766,742,r,Breakwater | Canal,599871
+R2306,Nisyros,Greece,36.6063,27.1309,35-5-40-1-4,148,787,rs,Breakwater,599829
+R2319,Rhodes,Greece,36.444964,28.230092,35-6-40-1-6,0,459,rs,Breakwater,590030
+R2320,Rhodes,Greece,36.4421,28.2349,35-6-40-1-6,43,490,rs,Breakwater | Storage?,590030
+R2328,Lindus,Greece,36.0913,28.0883,35-5-39-9-0,583,539,rs,Breakwater,589913
+R2342,Camire,Greece,36.3364,27.9214,35-5-40-8-7,79,670,rs,Breakwater,589836
+R2346,Ialysos,Greece,36.4153,28.1568,35-6-40-0-6,371,796,rs,Breakwater,589815
+R2359,Ainos,Türkiye,40.720165,26.088425,35-4-45-2-8,257,1000,rs,Breakwater,501337
+R2364,Kardia,Türkiye,40.551552,26.753546,35-4-44-7-1,749,75,rs,Breakwater | Mooring | Slipway? | Ship shed?,501458
+R2372,Elaious,Türkiye,40.0545,26.2233,35-4-44-3-6,307,446,rs,Breakwater,501411
+R2912,Ophryneion-Pteleon,Türkiye,40.027,26.339,35-4-44-4-6,267,759,rs,Breakwater,550848
+R2913,Rhoition,Türkiye,40.0092,26.3,35-4-44-3-6,957,954,rs,Breakwater,550856
+R2953,Standia,Greece,35.4407,25.1894,35-3-39-3-7,494,491,rs,Breakwater,589755
+R2960,Port of Chersonisos,Greece,35.32001,25.392035,35-3-39-5-8,263,838,rs,Breakwater | Pilae | Mooring | Slipway? | Ship shed?,589744
+R2973,Port of Mochlos,Greece,35.184461,25.905438,35-4-38-0-0,38,595,rs,Breakwater | Fish tank | Processing,589937
+R2980,Ermoupolis,Greece,35.2624,26.2633,35-4-39-3-9,230,546,r,Breakwater | Slipway? | Ship shed?,589824
+R2988,Port of Hierapytna,Greece,35.00585,25.7406,35-3-38-8-2,316,510,rs,Breakwater | Mooring,589807
+R2996,Plaka,Greece,34.9507,25.1364,35-3-38-2-3,935,11,r,Breakwater,
+R2999,Lasaia,Greece,34.9376,24.8249,35-3-38-0-3,135,99,rs,Breakwater | Storage,589897
+R3000,Kaloi Limenes,Greece,34.9293,24.801,35-2-38-9-3,700,186,rs,Breakwater,589834
+R3006,Sulia,Greece,35.1014,24.6901,35-2-38-8-1,755,303,r,Breakwater? | Wreck,590056
+R3033,Nisoi Karpassiai,Cyprus,35.581314,34.428544,36-6-39-2-6,895,12,rs,Breakwater | Slipway?,707532
+R3037.2,Salamis · headland,Cyprus,35.1754,33.9106,36-5-38-8-0,101,712,rs,Breakwater | Quay?,
+R3037.3,Salamis · southern port,Cyprus,35.173,33.9113,36-5-38-8-0,108,739,rs,Breakwater,
+R3040,Ammochostos insulae,Cyprus,35.127095,33.954498,36-5-38-8-1,506,220,rs,Breakwater | Quay,707485
+R3051,Kition,Cyprus,34.920418,33.632904,36-5-38-5-3,662,487,r,Breakwater | Mooring | Slipway | Ship shed | Basin? | Closed harbour,707534
+R3057.1,West of Governor's beach,Cyprus,34.7059,33.2575,36-5-38-2-5,312,834,rs,Breakwater,
+R3060,Tarratsos,Cyprus,34.58952,33.01498,36-5-38-0-7,139,79,rs,Breakwater,
+R3084,Marionpolis,Cyprus,35.0392,32.4256,36-4-38-4-2,668,197,rs,Breakwater,707483
+R3085,Mansoura,Cyprus,35.1875,32.6358,36-4-38-6-0,544,610,rs,Breakwater,707573
+R3092,Port of Cerynia,Cyprus,35.343834,33.3233,36-5-39-2-8,891,687,r,Breakwater | Closed harbour | Wreck,707531
+R3098,Port of Karpaseia,Cyprus,35.63,34.372,36-6-39-2-5,375,504,rs,Breakwater | Quay? | Fish tank | Quarry,707526
+R3105,Port of Alexandria Troas,Türkiye,39.7576,26.1412,35-4-44-2-9,599,663,r,Breakwater | Quay | Mooring | Canal,550434
+R3109.2,Acidere Mevkii Köyü,Türkiye,39.4574,26.1589,35-4-43-2-3,719,144,r,Breakwater,
+R3111,Port of Assos,Türkiye,39.4864,26.3421,35-4-43-4-2,250,859,rs,Breakwater | Mooring,550463
+R3114,Astira,Türkiye,39.5866,26.8886,35-4-43-8-1,855,791,rs,Breakwater,550468
+R3117,Port of Adramyttium,Türkiye,39.5048,26.931,35-4-43-9-2,194,676,rs,Breakwater | Shipyard,550403
+R3126,Port of Canae,Türkiye,39.0395,26.8121,35-4-43-8-7,185,718,rs,Breakwater | Quay | Closed harbour,550618
+R3130,Pitane,Türkiye,38.930239,26.932209,35-4-43-9-8,200,908,rs,Breakwater | Quay?,550833
+R3132,Port of Elea,Türkiye,38.9427,27.0387,35-5-43-0-8,337,770,r,Breakwater | Slipway? | Ship shed? | Shipyard | Basin | Closed harbour?,550523
+R3135,Myrina,Türkiye,38.848398,26.983661,35-4-42-9-0,646,6,r,Breakwater | Quay | Mooring,550756
+R3137,Kyme,Türkiye,38.7591,26.9346,35-4-42-9-0,219,997,r,Breakwater | Slipway? | Ship shed?,550506
+R3157,Erythras,Türkiye,38.169553,26.518277,35-4-42-5-7,664,360,r,Breakwater,550536
+R3162,Port of Teos,Türkiye,38.171124,26.79218,35-4-42-7-7,1015,351,r,Breakwater | Quay | Mooring,550913
+R3168,Notion,Türkiye,37.992,27.194,35-5-42-1-9,681,291,rs,Breakwater | Quay,599578
+R3193,Miletos main port,Türkiye,37.5317,27.2795,35-5-41-2-4,423,514,r,Breakwater | Quay | Closed harbour,599799
+R3200,Panormum Milesiorum,Türkiye,37.403834,27.223324,35-5-41-1-5,954,910,rs,Breakwater | Mooring,599863
+R3204,Iassos,Türkiye,37.2795,27.5845,35-5-41-5-7,63,228,rs,Breakwater,599664
+R3207,Karyanda on the isle of Caryande,Türkiye,37.1625,27.5354,35-5-41-4-8,659,504,r,Breakwater,599695
+R3214,Myndus,Türkiye,37.054761,27.233311,35-5-41-2-9,28,686,r,Breakwater | Quay | Closed harbour?,599811
+R3218,Halicarnassus,Türkiye,37.033947,27.429002,35-5-40-3-0,745,131,rs,Breakwater | Closed harbour,599999
+R3219,Halicarnassus,Türkiye,37.031,27.4287,35-5-40-3-0,742,164,rs,Breakwater | Slipway? | Ship shed? | Fortification,600000
+R3228,Kedreai,Türkiye,36.9937,28.2055,35-6-40-0-0,727,518,rs,Breakwater,599702
+R3235,Knidos,Türkiye,36.68371,27.376428,35-5-40-3-3,293,946,rs,Breakwater | Quay | Mooring | Canal | Lighthouse? | Wreck,599576
+R3236,Port of Palaia Knidos,Türkiye,36.7312,27.6949,35-5-40-6-3,62,404,rs,Breakwater | Quay,599576
+R3237,Port of Palaia Knidos,Türkiye,36.736202,27.700366,35-5-40-6-3,111,348,rs,Breakwater | Shipyard? | Closed harbour?,599576
+R3238,Port of Palaia Knidos,Türkiye,36.739551,27.702071,35-5-40-6-3,126,310,rs,Breakwater,599576
+R3247,Thyssanous,Türkiye,36.6599,28.0781,35-5-40-9-4,421,139,rs,Breakwater,599983
+R3249.1,Larymna 2,Türkiye,36.60653,28.00245,35-5-40-8-4,775,738,rs,Breakwater,
+R3291,Habesos,Türkiye,36.1999,29.6349,35-7-40-3-8,622,878,rs,Breakwater,638749
+R3313,Port of Korykos,Türkiye,36.4342,30.489,36-2-40-7-6,325,356,rs,Breakwater,638939
+R3314.1,Phaselis,Türkiye,36.5251,30.5531,36-2-40-7-5,925,386,rs,Breakwater | Quay | Mooring? | Closed harbour? | Lighthouse? | Storage,639051
+R3314.2,Phaselis,Türkiye,36.527,30.5532,36-2-40-7-5,927,365,rs,Breakwater,639051
+R3321,outlet of R Kataraktes,Türkiye,36.85,30.784,36-3-40-0-1,242,927,rs,Breakwater | Quay,638906
+R3328,Side,Türkiye,36.767543,31.382608,36-3-40-5-2,444,925,r,Breakwater | Quay | Pilae | Shipyard | Lighthouse?,639105
+R3333,Ptolemais,Türkiye,36.6052,31.7799,36-3-40-8-4,895,730,rs,Breakwater,639073
+R3369,Persente,Türkiye,36.3889,34.0721,36-5-40-9-7,401,74,r,Breakwater,648749
+R3372,Port of Corycos,Türkiye,36.46254,34.15033,36-6-40-0-6,306,273,rs,Breakwater,648612
+R3373,North harbour,Türkiye,36.4819,34.1747,36-6-40-0-6,522,55,r,Breakwater | Quay | Slipway | Lighthouse,648628
+R3373.1,South harbour,Türkiye,36.4812,34.1739,36-6-40-0-6,515,63,r,Breakwater | Quay | Slipway | Lighthouse,648628
+R3377,Port of Soles,Türkiye,36.738824,34.542045,36-6-40-3-3,695,231,r,Breakwater | Quay | Pilae | Canal,648781
+R3392,Port of Aigaiai,Türkiye,36.76892,35.794435,36-7-40-4-2,849,667,r,Breakwater | Lighthouse?,658368
+R3397,Baiae,Türkiye,36.754,36.201,37-2-40-4-2,918,832,r,Breakwater,658394
+R3405,Seleukeia,Türkiye,36.119233,35.922155,36-7-40-6-9,160,675,r,Breakwater | Canal | Lighthouse,658483
+R3412,Posidium Prom.,Syria,35.852815,35.826264,36-7-39-5-2,406,822,rs,Breakwater | Quay,668340
+R3415,Heraclea de Cassiotis,Syria,35.591082,35.746834,36-7-39-4-5,794,675,rs,Breakwater | Quarry,668262
+R3416,Heraclea de Cassiotis,Syria,35.58,35.732,36-7-39-4-5,663,801,rs,Breakwater,668262
+R3428,Aradus,Syria,34.858745,35.861896,36-7-38-6-3,23,816,r,Breakwater | Quay | Mooring | Basin? | Closed harbour | Quarry,668197
+R3432,Port of Simyra,Syria,34.7472,35.9298,36-7-38-6-4,681,1012,r,Breakwater | Quay,668372
+R3438,Tripolis,Lebanon,34.4579,35.8141,36-7-38-5-8,735,155,rs,Breakwater | Quarry,668394
+R3439,Al-Mina,Lebanon,34.457207,35.809198,36-7-38-5-8,690,164,r,Breakwater,668394
+R3447,Botrys,Lebanon,34.254883,35.655445,36-7-37-4-0,360,643,r,Breakwater | Quarry,668214
+R3458,Sidon,Lebanon,33.572761,35.368021,36-7-37-1-8,959,82,r,Breakwater | Quay | Mooring | Quarry,678393
+R3459,Siduna,Lebanon,33.564495,35.368275,36-7-37-1-8,963,173,rs,Breakwater | Quay | Canal | Closed harbour | Storage,678393
+R3460,Siduna,Lebanon,33.564388,35.366882,36-7-37-1-8,951,175,r,Breakwater | Quarry,678393
+R3466,Djar,Lebanon,33.27581,35.19518,36-7-36-0-1,448,576,rs,Breakwater | Quay | Slipway | Closed harbour | Lighthouse?,678437
+R3468,"Tyre ""Port Sud - Bassin Est""",Lebanon,33.267024,35.194519,36-7-36-0-1,444,674,rs,Breakwater? | Quay? | Pilae? | Quarry,678437
+R3469.1,Poidebard's offshore moles in this area,Lebanon,33.25,35.19,36-7-36-0-1,406,863,rs,Breakwater,
+R3474,Ekdippa,Israel,33.04965,35.1009,36-6-36-9-4,400,30,r,Breakwater | Mooring | Canal | Fish tank | Processing | Quarry,678128
+R3481.1,Tell Hreiz,Israel,32.7458,34.9486,36-6-36-8-7,64,355,rs,Breakwater?,
+R3484,Boukolonpolis,Israel,32.70715,34.93485,36-6-36-7-7,967,786,rs,Breakwater | Quay | Canal | Lighthouse | Quarry,678075
+R3504,Yavne-Yam,Israel,31.9236,34.6933,36-6-35-5-6,888,534,rs,Breakwater | Quarry | Wreck,687926
+R3934.2,Alexandria,Egypt,31.2085,29.904,35-7-34-7-4,504,273,rs,Breakwater | Quay | Slipway | Ship shed,
+R3934.3,Alexandria,Egypt,31.2054,29.9017,35-7-34-7-4,483,308,rs,Breakwater | Quay | Pilae,
+R3934.4,Alexandria,Egypt,31.2045,29.8982,35-7-34-7-4,450,319,rs,Breakwater | Quay,
+R3934.5,Alexandria,Egypt,31.2024,29.8964,35-7-34-7-4,433,343,rs,Breakwater | Quay,
+R3934.6,Alexandria,Egypt,31.2051,29.8874,35-7-34-7-4,347,315,rs,Breakwater | Quay | Slipway | Ship shed | Shipyard,
+R3935,Pharos · Ras el-Tin,Egypt,31.193,29.8573,35-7-34-7-4,63,457,rs,Breakwater? | Quay,727197
+R3936,Eunostos,Egypt,31.194005,29.874503,35-7-34-7-4,227,441,rs,Breakwater,
+R3940,Small port discovered in 1909,Egypt,31.1356,29.8025,35-7-34-6-5,581,82,r,Breakwater | Quarry,
+R3942,Marea,Egypt,30.9943,29.653,35-7-34-5-6,216,660,r,Breakwater | Slipway | Lighthouse? | Fortification?,727153
+R3943,Nikiou Kome,Egypt,30.98091,29.629511,35-7-34-4-6,1020,814,r,Breakwater | Mooring,
+R3944,Plinthinos,Egypt,30.9565,29.5402,35-7-34-4-7,173,81,rs,Breakwater | Fortification?,727205
+R3945,Taposiris Megale,Egypt,30.939727,29.523023,35-7-34-4-7,13,270,r,Breakwater | Quay | Canal | Closed harbour | Lighthouse | Fortification,727241
+R3945.2,On western Lake Mareotis,Egypt,30.9221,29.5236,35-7-34-4-7,23,466,r,Breakwater | Quay | Villa,
+R3995,Darnis,Libya,32.762,22.6543,34-6-36-5-7,376,222,rs,Breakwater,373780
+R4000.1,Apollonia · eastern basin,Libya,32.9044,21.972,34-5-36-8-5,899,771,rs,Breakwater | Lighthouse | Processing | Quarry,373732
+R4006,Kainopolis,Libya,32.7759,21.3406,34-5-36-3-7,119,184,rs,Breakwater | Quay | Processing,373833
+R4007,Ptolemais,Libya,32.7156,20.9491,34-4-36-9-7,310,857,rs,Breakwater | Quay | Slipway | Lighthouse | Villa | Fish tank | Processing | Quarry,373879
+R4010,Teucheira,Libya,32.5389,20.5648,34-4-36-5-9,797,760,rs,Breakwater | Quay | Slipway | Processing,373736
+R4062,Pyrgos Euphranta,Libya,31.212157,16.582714,33-6-34-4-4,980,488,rs,Breakwater | Quay,363959
+R4066,Aspis,Libya,31.4053,15.7319,33-5-34-6-2,815,480,rs,Breakwater | Quay,363914
+R4076,Leptis Magna,Libya,32.6376,14.3008,33-4-36-3-8,373,677,r,Breakwater | Quay | Pilae | Mooring | Slipway | Basin? | Lighthouse | Storage | Processing,344448
+R4088,Sabratha,Libya,32.8086,12.4815,33-2-36-6-6,277,570,rs,Breakwater | Quay | Lighthouse?,344282
+R4089,Sabratha,Libya,32.809554,12.480897,33-2-36-6-6,272,559,rs,Breakwater,344282
+R4090,Sabratha,Libya,32.810859,12.477982,33-2-36-6-6,245,544,rs,Breakwater,344282
+R4101.1,Gergis,Tunisia,33.505,11.119,32-6-37-9-8,467,883,r,Breakwater | Fortification,344372
+R4130,Kerkina,Tunisia,34.711381,11.151691,32-6-38-9-5,488,565,rs,Breakwater | Quay | Lighthouse? | Fish tank | Processing,963100992
+R4135,Syllectum,Tunisia,35.387219,11.041617,32-6-39-8-8,351,20,rs,Breakwater | Quay | Fish tank? | Processing,324817
+R4143,Hadrumete,Tunisia,35.8301,10.6452,32-6-39-4-3,764,294,rs,Breakwater | Shipyard,324716
+R4144,Hadrumete,Tunisia,35.8316,10.6439,32-6-39-4-3,752,278,rs,Breakwater | Lighthouse?,324716
+R4145,Themetra?,Tunisia,35.927097,10.576247,32-6-39-4-2,123,252,r,Breakwater | Villa,324829
+R4146,Horrea Caelia,Tunisia,36.021345,10.517705,32-6-39-3-1,603,239,r,Breakwater | Pilae | Storage | Processing?,315041
+R4156,Clupea,Tunisia,36.833074,11.112221,32-6-40-8-2,643,112,r,Breakwater | Processing,314892
+R4161,Koudiat el-Guerria,Tunisia,37.0463,10.908,32-6-41-6-9,823,612,rs,Breakwater | Quay | Mooring,314886
+R4169,Carpo,Tunisia,36.7781,10.55205,32-6-40-3-2,778,817,rs,Breakwater | Quay | Storage | Wreck,314920
+R4175,Carthago,Tunisia,36.8415,10.325,32-6-40-1-2,790,145,r,Breakwater | Quay | Pilae | Mooring | Canal | Slipway | Ship shed | Basin | Closed harbour | Lighthouse? | Processing,314921
+R4175.1,Choma,Tunisia,36.8399,10.3279,32-6-40-1-2,816,162,rs,Breakwater | Quay,
+R4188,Submerged quarry at R'mel,Tunisia,37.2481,9.9784,32-5-41-8-7,487,547,rs,Breakwater | Quay | Quarry,315018
+R4189,Hippo Diarrhytos,Tunisia,37.2773,9.8749,32-5-41-7-7,590,232,r,Breakwater | Quay | Canal | Closed harbour,315038
+R4200,Thabraca,Tunisia,36.95951,8.754855,32-4-40-7-0,653,963,rs,Breakwater | Quay,315192
+R4223,Rusippisir,Algeria,36.900886,4.17679,31-6-40-0-1,484,527,rs,Breakwater | Quay,295332
+R4226,Cissi,Algeria,36.872,3.7183,31-5-40-6-1,259,888,rs,Breakwater | Quay,295253
+R4231,Icosium,Algeria,36.786,3.0678,31-5-40-0-2,606,842,r,Breakwater,295276
+R4240,Roman villa at Thalefsa,Algeria,36.6396,2.3187,31-4-40-3-4,841,397,rs,Breakwater | Quay | Villa,295353
+R4242,Caesarea Mauretaniae,Algeria,36.6099,2.19034,31-4-40-2-4,715,717,rs,Breakwater | Mooring | Canal? | Processing,295279
+R4247,Gunugu,Algeria,36.570515,1.860012,31-3-40-9-5,583,100,rs,Breakwater,295268
+R403,La Olla,Spain,38.6195,-0.0228,30-7-42-5-2,804,78,rs,,
+R484,Sanisera,Spain,40.074481,4.086386,31-5-44-9-6,49,197,rs,,266026
+R630,Roman villa at Embonne,France,43.2883,3.5122,31-5-47-4-0,61,704,rs,Villa | Quarry | Wreck,148072
+R630.2,Montpenedre,France,43.3845,3.5573,31-5-48-4-9,420,419,rs,,
+R631,Mesua,France,43.420773,3.612533,31-5-48-4-9,864,13,rs,,148133
+R634,Maimona,France,43.44067,3.67878,31-5-48-5-8,374,812,rs,,148007
+R635,Le Barrou,France,43.425,3.678,31-5-48-5-8,370,986,rs,Processing,148013
+R638,Lattara,France,43.564622,3.907004,31-5-48-7-7,158,442,rs,Quay | Lighthouse | Storage | Processing,148107
+R645,Mas de Cabassolle,France,43.562807,4.57689,31-6-48-2-7,687,381,rs,,
+R646,Arelate,France,43.677677,4.619494,31-6-48-2-6,1006,123,rs,Quay | Shipyard | Wreck,148217
+R649,Ulmet,France,43.465667,4.634543,31-6-48-3-8,149,427,rs,Quay,
+R657,this is not Heracleia,France,43.4166,4.9725,31-6-48-5-8,848,913,rs,Villa | Quarry,
+R661,Dilis?,France,43.3557,5.02466,31-6-48-6-9,263,555,rs,Quay? | Villa | Quarry,148068
+R701.1,Roman villa at La Gaillarde,France,43.3578,6.7189,32-3-48-1-9,491,478,rs,Villa | Fish tank | Processing,
+R707.1,Fish tank SE of Etang de Bateguier,France,43.52015,7.03315,32-3-48-4-7,8,788,rs,Fish tank | Processing,
+R710.1,Fish tank at Antibes,France,43.57632,7.12648,32-3-48-4-7,776,181,rs,Fish tank | Processing,
+R711,Antipolis,France,43.589336,7.124543,32-3-48-4-7,764,36,rs,Quay | Processing,157812
+R766.3,Quarry at Perd’e Sali,Italy,39.0219,9.0253,32-5-43-0-7,221,915,rs,Villa | Quarry,
+R787,Tarrai,Italy,39.892,8.44,32-4-44-5-8,96,215,rs,Quay? | Processing,472032
+R787.1,Tarrai,Italy,39.8789,8.4416,32-4-44-5-8,109,361,rs,Quay? | Quarry,472032
+R796.3,Turris Libyssonis,Italy,40.8389,8.4089,32-4-45-4-7,924,729,rs,Quarry,472035
+R884.1,Bagno del Saraceno,Italy,42.3593,10.922725,32-6-46-5-0,713,857,rs,Villa | Fish tank | Processing,408457
+R890,Villa Domitia,Italy,42.25423,11.096265,32-6-46-7-1,123,966,rs,Villa | Processing,403192
+R894,Quintiana,Italy,42.2824,11.6518,32-7-46-1-1,844,526,rs,Fish tank | Processing,413278
+R898,Algae,Italy,42.12394,11.75841,32-7-46-2-3,757,209,rs,Fish tank | Processing,413008
+R899,La Mattonara,Italy,42.1164,11.76828,32-7-46-2-3,841,291,rs,Fish tank | Processing,
+R902,Roman villa at Punta della Vipera,Italy,42.0487,11.81967,32-7-46-3-4,267,4,rs,Villa | Fish tank | Processing,
+R902.1,Etruscan temple at Punta della Vipera,Italy,42.0446,11.8243,32-7-46-3-4,306,49,rs,Quay,
+R904.1,Punicum,Italy,42.035,11.8715,32-7-46-3-4,701,142,rs,Villa | Fish tank | Processing,433010
+R906.2,Etruscan submerged structure,Italy,41.9957,11.977,32-7-46-4-4,565,549,rs,,
+R961,Villa Tiberii,Italy,41.250255,13.449773,33-3-45-6-3,867,160,rs,Quay | Pilae | Villa | Fish tank | Processing | Quarry,433204
+R962,Caiete,Italy,41.211,13.586,33-3-45-7-3,977,615,rs,,432734
+R962.1,Spiaggia di Fontania,Italy,41.20846,13.55314,33-3-45-7-3,701,639,rs,Quay? | Pilae | Villa | Fish tank | Processing,
+R962.3,Roman villa Accetta at Punta Conca,Italy,41.2405,13.5753,33-3-45-7-3,893,286,rs,Villa | Fish tank | Processing,
+R975.1,Villa near Acherusia Palus,Italy,40.8133,14.0433,33-4-45-1-7,911,986,rs,Villa | Fish tank,432622
+R978.2,Punta d'Alaca & Punta di Mezzogiorno,Italy,40.74,13.992,33-4-45-1-8,469,771,rs,,
+R979,Roman villa di Lucullo,Italy,40.7842,14.0836,33-4-45-2-8,223,289,rs,,870212544
+R979.1,Roman villa at Punta Terone,Italy,40.7869,14.0888,33-4-45-2-8,267,259,rs,Villa | Fish tank,
+R983,Misenos,Italy,40.79024,14.0829,33-4-45-2-8,218,222,rs,Quay | Mooring,432941
+R984.1,Misenos,Italy,40.7931,14.088,33-4-45-2-8,261,191,rs,Villa,
+R984.2,Thermae,Italy,40.7984,14.0853,33-4-45-2-8,239,131,rs,Villa,
+R984.3,Bauli,Italy,40.8,14.0831,33-4-45-2-8,221,114,rs,Pilae | Villa | Fish tank,
+R985.1,Bauli,Italy,40.809,14.0829,33-4-45-2-8,220,14,rs,Pilae | Villa | Fish tank | Processing,
+R985.2,Bauli,Italy,40.8111,14.083,33-4-45-2-7,221,1014,rs,Pilae | Villa,
+R986.1,Roman villa dei Pisoni,Italy,40.8205,14.0796,33-4-45-2-7,194,910,rs,Pilae | Villa | Fish tank,
+R989,Vicus Annianus,Italy,40.82988,14.10502,33-4-45-2-7,409,808,rs,Storage,432885
+R990,Vicus Lartidianus,Italy,40.8294,14.1125,33-4-45-2-7,472,814,rs,Storage,
+R993,Nesis,Italy,40.796145,14.168934,33-4-45-2-8,945,164,rs,Pilae,432980
+R1017,Vietri,Italy,40.657725,14.713068,33-4-45-7-9,410,705,rs,Pilae,433199
+R1023.1,Isola Licosa,Italy,40.252,14.9004,33-4-44-8-4,964,330,rs,Processing? | Quarry?,
+R1104,Torre Ovo,Italy,40.30372,17.50013,33-7-44-1-3,227,481,rs,Quay | Wreck,442826
+R1270,Sipous,Italy,41.617859,15.9221,33-5-46-7-9,516,12,rs,,442797
+R1331,Isola Poveglia,Italy,45.383648,12.331184,32-7-50-5-6,962,759,rs,Quay,
+R1340,Port of Altinum,Italy,45.488198,12.430144,32-7-50-6-5,663,588,rs,Quay,
+R1341,Port of Altinum,Italy,45.467388,12.438846,32-7-50-6-5,741,817,rs,Quay,
+R1342.1,Roman cistern of Canal de San Felice,Italy,45.482957,12.475254,33-3-50-0-5,269,909,rs,Quay,
+R1343,Roman tower of Canal de San Felice,Italy,45.474726,12.459775,33-3-50-0-5,145,997,rs,Lighthouse?,
+R1354.1,Tergeste,Italy,45.648,13.76665,33-4-50-0-4,393,336,rs,Quay,187578
+R1356,Port of Castrum Muglae?,Italy,45.606169,13.718024,33-4-50-0-4,7,794,rs,Quay | Villa,
+R1359,Capris,Slovenia,45.54683,13.7238,33-4-50-0-5,41,430,rs,Quay,197189
+R1360,Vilizan,Slovenia,45.543125,13.675748,33-3-50-9-5,445,465,rs,Quay | Villa,
+R1363,Fizine,Slovenia,45.512891,13.579024,33-3-50-8-5,708,788,rs,Fish tank | Processing,
+R1370,Valeta,Croatia,45.2983,13.586,33-3-50-8-8,721,101,rs,Quay | Villa,
+R1370.1,Kupanja Uvala,Croatia,45.2828,13.5923,33-3-50-8-8,767,274,rs,Fish tank | Processing,
+R1371,Loron,Croatia,45.2783275,13.599759,33-3-50-8-8,825,325,rs,Quay | Villa | Processing,
+R1372,Roman villa Mozaik at Busuja,Croatia,45.262569,13.580611,33-3-50-8-8,672,498,rs,Quay | Villa | Fish tank | Processing,
+R1374.1,Sorna,Croatia,45.1997,13.5895,33-3-50-8-9,729,173,rs,Quay | Villa,
+R1376,Ruginium,Croatia,45.078323,13.634752,33-3-49-9-0,38,748,rs,Quay,197478
+R1378,Roman villa at Dragonera,Croatia,44.9658,13.7731,33-4-49-0-1,328,991,rs,Quay | Villa,
+R1380.1,Porto San Nicolo,Croatia,44.9344,13.74,33-4-49-0-2,61,312,rs,Quay | Villa,
+R1380.2,Fazana,Croatia,44.927,13.799,33-4-49-0-2,526,401,rs,Quay | Villa,
+R1385,Mutila,Croatia,44.816213,13.930448,33-4-49-1-3,523,622,rs,,197394
+R1414,Simuni,Croatia,44.469908,14.955109,33-4-49-9-7,430,429,rs,Wreck,
+R1418.3,Ljuback,Croatia,44.2475,15.2892,33-5-48-2-0,262,61,rs,,
+R1429.2,Svrsata islet,Croatia,43.8623,15.2703,33-5-48-2-4,126,244,rs,Fish tank | Processing,
+R1432,Port of Nedinum and Blandona?,Croatia,43.922,15.4589,33-5-48-3-3,614,598,rs,,197172
+R1453,Tarce,Croatia,43.5244,16.2926,33-6-48-0-7,445,847,rs,Quay | Wreck,
+R1454,Salonae,Croatia,43.5363,16.449,33-6-48-1-7,683,694,rs,Shipyard | Lighthouse?,197488
+R1454.1,Spinut,Croatia,43.51675,16.4251,33-6-48-1-7,494,915,rs,Quay?,
+R1489.1,"Soline, Korčula",Croatia,42.9453,17.1569,33-6-47-7-4,428,204,rs,,
+R1581,Agios Pandeleimona,Greece,38.4887,21.1013,34-5-42-0-3,885,925,rs,,530780
+R1613,Siphae,Greece,38.1897,23.0498,34-6-42-7-6,783,973,rs,Quay? | Slipway? | Ship shed?,541102
+R1615,Port of Aigosthena,Greece,38.157,23.2218,34-6-42-9-7,250,277,rs,Slipway?,570051
+R1617.3,Heraion,Greece,38.0279,22.8527,34-6-42-6-8,116,756,rs,Quay | Basin | Closed harbour? | Lighthouse?,570288
+R1625,Kolones,Greece,37.88091,23.44375,34-7-41-1-0,471,458,rs,,
+R1654,Myrrinoutta & Phegaia,Greece,38.0853,23.9873,34-7-42-6-7,60,884,rs,,580031
+R1732,Pteleon,Greece,39.0305,22.9695,34-6-43-6-7,903,635,rs,Quay,541077
+R1733,Pteleon,Greece,39.0357,22.9786,34-6-43-6-7,981,575,rs,Quay,541077
+R1734,Nies,Greece,39.1128,22.9387,34-6-43-6-6,617,751,rs,Quay | Villa,
+R1741,Demetrias South port,Greece,39.3361,22.9367,34-6-43-6-4,547,321,rs,Quay?,540998
+R1742,Demetrias Tarsanas,Greece,39.347,22.9379,34-6-43-6-4,554,200,rs,Slipway? | Ship shed? | Closed harbour?,
+R1748,Lechonia,Greece,39.3146,23.0467,34-6-43-7-4,476,539,rs,Quay,540946
+R1750,Aphetai,Greece,39.2728,23.1629,34-6-43-8-4,465,979,rs,Quay,
+R1757.1,Ntamouchari,Greece,39.4051,23.1801,34-6-43-8-3,578,531,rs,Quay? | Slipway?,
+R1862,Kalamianos,Greece,37.7583,23.1541,34-6-41-8-1,783,857,rs,,458012868
+R1948,Pheia,Greece,37.6642,21.3136,34-5-41-2-3,719,67,rs,,570592
+R1948.3,Kikysion,Greece,37.77,21.26,34-5-41-2-1,243,943,rs,,573287
+R1989,Hellenistic bridge over the Leucas sound,Greece,38.8132,20.7221,34-4-42-7-0,423,393,rs,,
+R1989.1,Leukas,Greece,38.81,20.717,34-4-42-7-0,378,428,rs,Canal | Slipway? | Ship shed?,530974
+R2045,Otzia Bay,Greece,37.6768,24.3516,35-2-41-6-2,501,626,rs,Quay | Slipway?,
+R2051,Maroulas,Greece,37.447,24.431,35-2-41-7-5,108,123,rs,,
+R2062,Delos,Greece,37.3968,25.2643,35-3-41-4-5,540,849,rs,Quay | Mooring | Storage,599587
+R2064,Port in Stadion District,Greece,37.4056,25.2753,35-3-41-4-5,639,753,rs,Quay? | Storage | Quarry,
+R2064.2,Coastal houses in north area,Greece,37.4017,25.2648,35-3-41-4-5,545,795,rs,,
+R2065.1,Rhenaia insula,Greece,37.409634,25.238395,35-3-41-4-5,313,702,rs,Quay | Mooring,
+R2083,Antiparos on Antiparos insula,Greece,37.044645,25.091305,35-3-41-2-9,978,631,rs,Slipway,
+R2084,Isle of Remmatonisi between Paros and Antiparos,Greece,37.043398,25.094665,35-3-41-2-9,1007,645,rs,Slipway,
+R2089,Oikonomos insula,Greece,37.1287,25.2649,35-3-41-4-8,491,752,rs,Slipway,599835
+R2092,Santa Maria,Greece,37.132513,25.279467,35-3-41-4-8,621,712,rs,Slipway,
+R2099,Panormos,Greece,36.96126,25.53471,35-3-40-6-0,811,846,rs,Quay?,599857
+R2184,Koukonesi,Greece,39.8857,25.2677,35-3-44-5-8,68,157,rs,,
+R2188,Mytilene,Greece,39.1139,26.5592,35-4-43-6-6,49,909,rs,Canal | Slipway | Ship shed | Shipyard | Closed harbour | Lighthouse?,550763
+R2198.1,Skiamoudi,Greece,39.1294,26.2026,35-4-43-3-6,39,716,rs,,
+R2202,Messon,Greece,39.1965,26.3055,35-4-43-3-5,934,1002,rs,Quay,550734
+R2210,Port of Eresos,Greece,39.130276,25.933885,35-4-43-0-6,789,682,rs,Quay,550533
+R2221,Skala Sykamias,Greece,39.373858,26.30327,35-4-43-3-4,930,58,rs,Quay | Mooring,
+R2224,Therma,Greece,39.1768,26.5038,35-4-43-5-6,598,208,rs,,550922
+R2227,Roman villa at Lazareta,Greece,39.16,23.5002,34-7-43-1-6,582,109,rs,Quay | Pilae | Mooring | Villa | Wreck,
+R2234.1,Hagon,Greece,39.0828,23.7097,34-7-43-3-6,370,913,rs,Quay | Villa,
+R2370,Imbros,Türkiye,40.2336,25.8984,35-4-44-0-4,632,477,rs,Quay?,501438
+R2930,Akoition,Greece,35.53309,23.93117,34-7-39-6-6,436,246,rs,,589873
+R2959,Nirou Chani,Greece,35.33373,25.24323,35-3-39-3-8,961,663,rs,Slipway | Villa,
+R2961,Port of Malia,Greece,35.2944,25.485,35-3-39-6-9,80,111,rs,Quay | Canal? | Slipway? | Basin?,
+R2976,Setaia,Greece,35.2085,26.106,35-4-38-1-0,842,346,rs,Fish tank | Processing,590045
+R2981,Port of Dicte,Greece,35.1953,26.2756,35-4-38-3-0,337,505,rs,Quay?,590100
+R2991,Gra Ligia,Greece,35.0124,25.6748,35-3-38-7-2,740,429,rs,Quay?,
+R3008.1,Dionysos beach,Greece,35.1525,24.4787,35-2-38-6-0,890,713,rs,,
+R3037.1,Salamis · north point,Cyprus,35.1805,33.9078,36-5-38-8-0,75,656,rs,Slipway | Ship shed | Closed harbour | Villa,
+R3099,Port of Aphendrika,Cyprus,35.6516,34.4337,36-6-39-2-5,930,256,rs,Quay? | Mooring | Slipway?,
+R3111.1,Kadirga Köyü,Türkiye,39.4838,26.3697,35-4-43-4-2,487,890,rs,Quay,
+R3221,Amynanda,Türkiye,36.9979,27.6466,35-5-40-5-0,635,520,rs,Wreck,599488
+R3232,Kapicikada Tepesi,Türkiye,36.8259,28.0525,35-5-40-9-2,172,348,rs,Quay,
+R3234,Knidos,Türkiye,36.686292,27.371818,35-5-40-3-3,251,918,rs,Quay | Canal | Slipway | Shipyard | Closed harbour | Lighthouse?,599576
+R3240,Arapmezari Köyü,Türkiye,36.7965,28.0838,35-5-40-9-2,455,671,rs,,
+R3241,Port of Bybassos,Türkiye,36.7934,28.1312,35-6-40-0-2,92,700,rs,Storage?,599562
+R3242.1,Camcalik Burnu,Türkiye,36.7412,28.0898,35-5-40-9-3,515,260,rs,,
+R3245,Kargincik Köyü,Türkiye,36.708,28.0193,35-5-40-8-3,914,635,rs,,
+R3245.1,Agil Köyü,Türkiye,36.6863,27.985,35-5-40-8-3,610,879,rs,,
+R3246.1,near Kiseli Adasi,Türkiye,36.6726,28.0366,35-5-40-9-4,48,2,rs,,
+R3281,Lebissos insula,Türkiye,36.5547,29.0684,35-6-40-8-5,319,137,rs,Quay | Mooring | Storage?,638956
+R3461.1,Ornithopolis? Bitsupuri?,Lebanon,33.4824,35.3225,36-7-37-1-9,559,69,rs,,
+R3462,Tomb of Rhodope? Iarimtu,Lebanon,33.478,35.3132,36-7-37-1-9,473,120,rs,,
+R3482,Tell Megadim,Israel,32.7263,34.9449,36-6-36-8-7,33,572,rs,,
+R3484.1,Melah island,Israel,32.6996,34.9287,36-6-36-7-7,911,871,rs,Quarry,
+R3484.2,Neve-Yam,Israel,32.678,34.9277,36-6-36-7-8,906,86,rs,Wreck,
+R3484.3,Outlet of R Mearot,Israel,32.6696,34.928,36-6-36-7-8,910,179,rs,Fish tank | Processing,
+R3485,Tell Nami,Israel,32.6606,34.9253,36-6-36-7-8,887,280,rs,,
+R3485.1,Habonim North,Israel,32.6563,34.9256,36-6-36-7-8,891,327,rs,,
+R3485.2,Habonim,Israel,32.6474,34.9221,36-6-36-7-8,859,426,rs,Fish tank | Processing,
+R3488.1,Doros,Israel,32.6139,34.9159,36-6-36-7-8,808,799,rs,Canal? | Quarry | Fortification?,
+R3488.2,Doros,Israel,32.6087,34.9154,36-6-36-7-8,804,857,rs,Wreck,
+R3489,Yonim island,Israel,32.55545,34.90305,36-6-36-7-9,699,425,rs,Fish tank | Processing | Quarry | Wreck,
+R3915.2,Heracleion (Thonis),Egypt,31.3125,30.1308,36-2-34-2-3,647,152,rs,,727120
+R3915.3,East Canopus,Egypt,31.3162,30.088,36-2-34-2-3,240,101,rs,,
+R3915.4,Menouthis?,Egypt,31.3162,30.088,36-2-34-2-3,240,101,rs,,727162
+R3934,Alexandria,Egypt,31.207,29.894,35-7-34-7-4,409,292,rs,Quay | Pilae | Canal | Slipway? | Ship shed? | Shipyard | Lighthouse | Processing,727070
+R3934.7,Alexandria,Egypt,31.2115,29.885,35-7-34-7-4,322,245,rs,Quay,
+R4002,Phykous,Libya,32.9259,21.6321,34-5-36-5-5,791,557,rs,Quay | Lighthouse | Fish tank | Processing | Quarry,373872
+R4003,Aptouchou Hieron,Libya,32.835295,21.507055,34-5-36-4-6,651,543,rs,Canal | Slipway? | Ship shed? | Processing | Quarry,373733
+R4081,Gaphara Limen,Libya,32.798,13.81,33-3-36-8-6,665,905,rs,Quay,344359
+R4085,Oea,Libya,32.901336,13.178665,33-3-36-2-5,917,699,rs,Quay,344456
+R4091,Sabratha,Libya,32.808768,12.476749,33-2-36-6-6,232,567,rs,Quay,344282
+R4111,Ersifet,Tunisia,33.5599,10.945,32-6-37-7-8,887,306,rs,Quay | Quarry,
+R4112,Gidaphta,Tunisia,33.536637,10.927676,32-6-37-7-8,731,567,rs,Quay,344379
+R4112.1,Gidaphta,Tunisia,33.534162,10.924358,32-6-37-7-8,700,595,rs,Quay,344379
+R4113,Gightis,Tunisia,33.5332,10.682,32-6-37-5-8,498,645,rs,Quay | Storage,344380
+R4133,Acholla,Tunisia,35.081683,11.02904,32-6-38-8-1,306,577,rs,Quay | Storage | Processing,324653
+R4139,Leptis Minor,Tunisia,35.686591,10.872348,32-6-39-6-4,798,825,rs,Quay | Mooring | Processing,324767
+R4162,Essalhi bay,Tunisia,37.0331,10.9082,32-6-41-6-9,827,759,rs,Quay | Lighthouse?,
+R4176.1,Byrsa (archaic Phoenician settlement),Tunisia,36.849874,10.331385,32-6-40-1-2,845,51,rs,Quay | Pilae? | Shipyard | Lighthouse?,
+R4178,Megara,Tunisia,36.9209,10.3025,32-6-40-1-1,577,291,rs,Villa | Processing,
+R4192,Large quarry at Ain Damous,Tunisia,37.3273,9.8,32-5-41-6-6,945,707,rs,Quarry,315598
+R4243,Caesarea Mauretaniae,Algeria,36.610107,2.187579,31-4-40-2-4,690,715,rs,Quay | Closed harbour?,295279
+R4258,Portus Magnus,Algeria,35.797377,-0.162651,30-7-39-5-3,524,410,rs,Quay,285503

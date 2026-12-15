@@ -1,0 +1,57 @@
+# Soundings
+
+**[Explore the Mediterranean atlas](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)** · [Read the field notes](FIELDNOTES.md) · [Inspect the methods](METHODS.md) · [Download the shortlist](data/shortlist.csv) · [Play the Cyprus pilot](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/hunt.html)
+
+A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
+
+[![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+## Where to start
+
+* **[Magydos, Türkiye](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M841)** — turn off the outline and compare the five dates. The centre is 123 m from a documented ancient harbour. [Divers mapped two breakwaters here](https://www.archaeopress.com/Archaeopress/download/9781784918514#page=95).
+* **[Northern Cyprus](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M993)** — an unexplained pattern passes on five dates and at none of 23 alternative bearings in both older scenes. Compare it with [Cannes](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M612), where the same test also passes along a modern utility corridor.
+* **[Apollonia, Libya](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M650)** — a recent publication names particular features still awaiting direct examination. The 10 m imagery cannot resolve them. [Read the evidence trail](FIELDNOTES.md).
+* **[Iunca, Tunisia](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#L1)** — a separate five-scene check of an earlier scholar’s reported jetty. The image evidence remains inconclusive.
+
+## What was counted
+
+| Stage | Count |
+| --- | ---: |
+| Catalogue records used to choose windows in 19 country sectors | 569 |
+| Coastal search windows | 387 |
+| Template placements | 331,136,480 |
+| Peaks after spatial suppression | 5,450 |
+| Above threshold in the 2025 composite and each 2025 scene | 591 |
+| Also pass the fixed fit in 2021 and 2019 | 161 |
+| At least 1 km from both catalogues’ nearest representative points | 102 |
+| No passing alternative bearing among at least 12 usable rotations | 26 |
+
+These are selected coastal windows, not a survey of the entire sea. Catalogue entries can overlap. The 26 are a review set. The numeric tests measure repeatability of optical patterns. Forty of the 591 matches were within 250 m of a listed coastal record against about 19 expected from matched water samples. Among the 161 five-date repeats, 8 against about 5 expected was inconclusive. [How the controls worked](METHODS.md#comparison-against-nearby-water).
+
+## Use and reproduce
+
+Open **docs/index.html** in a modern browser directly from a checkout. No server, API key or network is required to browse the included imagery. External sources and satellite-map links need a connection. Choose a collection, search by ID or place, click a map point and switch dates. Left and right arrows step through records.
+
+To audit the release or re-run the detector, use a Python virtual environment. The pinned versions were used with Python 3.14 on Windows. From the repository root run
+
+```sh
+python -m pip install -r requirements.txt
+python src/verify.py
+python src/replay.py
+```
+
+The last command downloads only the selected blocks for the Magydos window and writes results to scratch. Check **scratch/tiles/M841.webp** against the published strip. The detector searches the raw grid again. For temporal checks and panels, it uses the frozen release fits so a single-window run does not change IDs assigned after global suppression.
+
+```sh
+python src/replay.py --window 36-3-40-0-1
+python src/replay.py --iunca
+python src/offline.py scratch/Soundings-Atlas.html
+```
+
+For the full 387-window run, use `python src/replay.py --all`. Allow several GB of downloads, disk space and processing time. This also produces the globally spaced peaks. To recompute proximity and matched-water controls, supply `--ports AncientPorts.xlsx --gazetteer pleiades_gis_data.zip` with [the upstream datasets](NOTICE.md). Source updates can change the results. No raw catalogue download is needed for the detector or release audit.
+
+The [CSV files and GeoJSON](data/) include weaker peaks, frozen scene manifests and control counts. [The methods](METHODS.md) explain what can and cannot be inferred. For a correction, a dated image, engineering drawing, habitat map or primary publication is especially useful. Avoid posting sensitive artefact locations. Refer credible heritage concerns to the responsible authority.
+
+## Rights
+
+[CC0 1.0 Universal](LICENSE) applies to the original contributions. **Retain the [source credits and terms](NOTICE.md)** for included third-party materials. Contains modified Copernicus Sentinel data (2019, 2021, 2025) and, in the pilot, 2020–2025. Map by Natural Earth. Catalogue data by Arthur de Graauw et al. (CC BY 4.0), Pleiades contributors (CC BY 3.0) and pilot orthophotography by the Republic of Cyprus Department of Lands and Surveys (CC BY 4.0).
