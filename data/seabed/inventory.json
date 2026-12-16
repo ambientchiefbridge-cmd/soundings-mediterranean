@@ -1,0 +1,4 @@
+{
+  "url": "https://sig.gencat.cat/ows/HABITATS/wfs?service=WFS&version=1.0.0&request=GetFeature&typeName=HABITATS%3AHABITATS_TIPUS_FONS&outputFormat=application%2Fjson&srsName=EPSG%3A25831&CQL_FILTER=CODI_FONS+LIKE+%277%25%27&maxFeatures=10000",
+  "features": 844
+}

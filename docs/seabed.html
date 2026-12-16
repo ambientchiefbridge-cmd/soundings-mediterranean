@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soundings · Beneath the Catalan coast</title>
+<style>
+:root{color-scheme:dark;--bg:#071b25;--ink:#f9f3e5;--teal:#8fe3cd;--dim:#adc2c7;--line:#31505c;--orange:#ffbb7b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{width:min(1440px,94vw);margin:auto}
+header,nav,.row,footer,.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header,footer{padding:18px 0;border-bottom:1px solid var(--line)}header strong{font:26px Georgia,serif}
+a{color:var(--teal);text-underline-offset:4px}nav,footer{font-size:13px}.tag,.key,small{font:600 11px/1.45 system-ui;text-transform:uppercase;letter-spacing:.14em;color:var(--teal)}.key{color:var(--orange);letter-spacing:.1em}header .tag{border-left:1px solid var(--line);padding-left:16px;margin-left:16px}
+h1,h2{font:normal clamp(25px,2.55vw,38px)/1.12 Georgia;margin:5px 0 0}h2{font-size:25px}
+.toolbar{padding:19px 0 20px}.tools{display:flex;gap:7px;min-width:0;align-items:center}
+button,select{font:inherit;font-weight:550;font-size:14px;min-height:40px;border:1px solid var(--line);background:#112f3c;color:var(--ink);border-radius:5px;padding:8px 12px;cursor:pointer}select{max-width:48vw}button:hover,select:hover,button:focus-visible{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:var(--bg)}
+.grid{display:grid;grid-template-columns:1fr 1fr minmax(289px,.79fr);gap:18px}
+section,aside{min-width:0}aside{border-left:1px solid var(--line);padding-left:20px}aside p{color:#d3e1e1;margin:12px 0;line-height:1.54}aside a{display:inline-block;margin-bottom:18px;font-size:14px}
+.frame{position:relative;overflow:hidden;aspect-ratio:1;background:#102833;border-radius:4px;isolation:isolate}
+.frame img,.frame svg{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;display:block}
+.frame svg{pointer-events:none}.caption{font-size:14px;color:#eef5ed;padding-bottom:9px}.caption span+span{font-size:12px;color:var(--dim)}
+#dates{gap:6px;justify-content:start;margin:12px 0}#dates button{font-size:13px;min-height:36px;padding:6px 10px}.muted{font-size:13px;color:var(--dim)}#chart{width:100%;display:block;margin:6px 0 0}#chart line{stroke:var(--line)}#chart text{fill:#bfced4;font:12px system-ui;font-variant-numeric:tabular-nums}
+#chart .val{fill:var(--ink);font-size:12px}.values{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;margin-top:10px}.values span{font:12px/1.9 system-ui;text-align:center;color:var(--dim);font-variant-numeric:tabular-nums}.values b{display:block;font-weight:500;color:white}.values span:nth-child(4){background:#1b3941}.values span:nth-child(4) b{color:var(--orange);font-weight:700}
+.footline{padding:15px 0 5px;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);border-bottom:0;color:var(--dim);margin-top:15px}#marks{margin:12px 0 7px}#marks button{margin-right:6px;font-size:13px;min-height:36px;padding:6px 10px}.tagline{color:var(--dim);font-size:14px}#counter{white-space:nowrap}
+@media(max-width:1080px){.grid{grid-template-columns:1fr 1fr}aside{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px;border:0;padding:10px 0}.toolbar{gap:16px}}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:10px}aside{display:block}nav{gap:16px}.tools{width:100%}select{max-width:unset;flex:1;min-width:0;width:50px}header .tag{font-size:10px;padding-left:10px;margin-left:10px}.tagline{font-size:13px}.toolbar{padding:16px 0}main{width:92vw}h1{font-size:30px}footer{align-items:start}#chart{max-width:440px}}
+</style>
+<main>
+<header><div><strong>Soundings</strong><span class="tag">Catalonia &nbsp; / &nbsp; Seabed survey</span></div>
+<nav><a href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/">Atlas</a><a href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html">Coastal archive</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/SEABED.md">Research notes ↗</a></nav></header>
+<div class="toolbar"><div><div id="label" class="tag"></div><h1 id="title"></h1></div>
+<div class="tools"><span class="muted" id="counter"></span><button id="prev" aria-label="Previous case">←</button><select id="picker" aria-label="Select a case"></select><button id="next" aria-label="Next case">→</button></div></div>
+<div class="grid">
+<section><div class="row caption"><span>Shaded relief</span><span id="grid"></span></div><div class="frame"><img id="bed" alt=""><svg id="over1" viewBox="0 0 320 320"></svg></div>
+<div id="marks"><button id="profile" aria-pressed="true">Profile line</button><button id="zoom" aria-pressed="false">2× zoom</button></div>
+<div class="muted" id="scale"></div></section>
+<section><div class="row caption"><span>Aerial photograph</span><span id="period"></span></div><div class="frame"><img id="photo" alt=""><svg id="over2" viewBox="0 0 320 320"></svg></div><div id="dates" class="row"></div><div class="muted">Choose a series to change the photograph. Water clarity varies. Older series have coarser detail.</div></section>
+<aside><div><div class="key" id="verdict"></div><p id="note"></p><a id="reference"></a></div>
+<div><div class="tag">Cross-section &nbsp; / &nbsp; metres</div>
+<svg id="chart" viewBox="0 0 320 127" role="img" aria-label="Elevation by offset from the centre"></svg>
+<div id="values" class="values"></div>
+<p class="muted">Offsets above, model elevations below. Zero marks the detection centre. Negative heights are below the vertical datum. Each plot has its own vertical scale.</p></div></aside>
+</div>
+<div class="footline"><span class="tag">104 new squares</span><span class="tagline">436.88 km² screened in relief · 97 aerial search areas · 893 retained detections · No confirmed ancient discoveries</span></div>
+<div class="muted">The coastal model blends echo soundings, bathymetric lidar, satellite estimates and interpolation. Both the relief and the profile come from that model. Each pair of panels faces north. Small offsets between surveys are possible.</div>
+<footer><div>Geoinformació de l’Institut Cartogràfic i Geològic de Catalunya (ICGC), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cropped and contrast-scaled relief. Habitat and reef mapping from Generalitat de Catalunya.</div><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/tree/main/data/seabed">Data and source images ↗</a></footer>
+</main>
+<script>
+const embedded=null;
+const cases=[
+ {
+  "k": "G404-01",
+  "place": "Mar Bella",
+  "title": "Two concrete platforms",
+  "status": "Diver match",
+  "text": "Two rectangular tops lie 53 m apart beyond the breakwater. A diving guide maps this pair in the same position. The guide gives 6–8 m, consistent with the adjoining bed. The model places both tops about 1.6 m below the height datum.",
+  "link": "Dive route, p. 28",
+  "href": "https://fecdas.cat/wp-content/uploads/2023/10/Itineraris-Platjes-de-Barcelona-Submarinisme-v10.pdf#page=28",
+  "profile": [
+   {
+    "x": 2461,
+    "y": 763,
+    "e": -8.81,
+    "d": -24
+   },
+   {
+    "x": 2456,
+    "y": 753,
+    "e": -8.25,
+    "d": -12
+   },
+   {
+    "x": 2453,
+    "y": 747,
+    "e": -1.58,
+    "d": -6
+   },
+   {
+    "x": 2450,
+    "y": 742,
+    "e": -1.58,
+    "d": 0
+   },
+   {
+    "x": 2447,
+    "y": 737,
+    "e": -3.16,
+    "d": 6
+   },
+   {
+    "x": 2444,
+    "y": 731,
+    "e": -7.96,
+    "d": 12
+   },
+   {
+    "x": 2439,
+    "y": 721,
+    "e": -6.99,
+    "d": 24
+   }
+  ],
+  "bed": "G404-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G404-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G404-01_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "2009",
+    "name": "G404-01_2009.jpeg",
+    "year": "2009"
+   }
+  ]
+ },
+ {
+  "k": "G415-C1",
+  "place": "Maresme",
+  "title": "A groyne beneath the waves",
+  "status": "Historical match",
+  "text": "Switch to 1956–57. A bright spur extends from the beach along the dark shape in 2025. The optical corner is on the sandy side, only 1.4 m outside a mapped artificial structure. A centre-point lookup alone misses the match.",
+  "link": "Compare in 1956–57",
+  "href": "1956",
+  "profile": [
+   {
+    "x": 846,
+    "y": 619,
+    "e": -2.1,
+    "d": -24
+   },
+   {
+    "x": 835,
+    "y": 624,
+    "e": -1.91,
+    "d": -12
+   },
+   {
+    "x": 830,
+    "y": 626,
+    "e": -2.23,
+    "d": -6
+   },
+   {
+    "x": 824,
+    "y": 628,
+    "e": -3.84,
+    "d": 0
+   },
+   {
+    "x": 818,
+    "y": 630,
+    "e": -3.88,
+    "d": 6
+   },
+   {
+    "x": 813,
+    "y": 632,
+    "e": -3.92,
+    "d": 12
+   },
+   {
+    "x": 802,
+    "y": 637,
+    "e": -4.02,
+    "d": 24
+   }
+  ],
+  "bed": "G415-C1.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G415-C1_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "1956–57",
+    "name": "G415-C1_1956.jpeg",
+    "year": "1956"
+   },
+   {
+    "label": "1945–46",
+    "name": "G415-C1_1945.jpeg",
+    "year": "1945"
+   },
+   {
+    "label": "1983–89",
+    "name": "G415-C1_1986.jpeg",
+    "year": "1986"
+   },
+   {
+    "label": "2009",
+    "name": "G415-C1_2009.jpeg",
+    "year": "2009"
+   },
+   {
+    "label": "2021",
+    "name": "G415-C1_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "k": "G604-01",
+  "place": "Begur",
+  "title": "An isolated spine",
+  "status": "Mapped rock",
+  "text": "The detector fitted 23.7 m of narrow relief. The centre stands 2.41 m above the mean of the two samples 6 m away. The marine survey puts it inside a 290 m² rock polygon. The pale patch in older surf is weak dating evidence.",
+  "link": "Habitat survey",
+  "href": "hab",
+  "profile": [
+   {
+    "x": 1661,
+    "y": 2810,
+    "e": -5.14,
+    "d": -24
+   },
+   {
+    "x": 1649,
+    "y": 2813,
+    "e": -4.84,
+    "d": -12
+   },
+   {
+    "x": 1643,
+    "y": 2814,
+    "e": -4.53,
+    "d": -6
+   },
+   {
+    "x": 1637,
+    "y": 2815,
+    "e": -2.09,
+    "d": 0
+   },
+   {
+    "x": 1631,
+    "y": 2816,
+    "e": -4.47,
+    "d": 6
+   },
+   {
+    "x": 1625,
+    "y": 2817,
+    "e": -4.21,
+    "d": 12
+   },
+   {
+    "x": 1613,
+    "y": 2820,
+    "e": -4.17,
+    "d": 24
+   }
+  ],
+  "bed": "G604-01.png",
+  "photos": [
+   {
+    "label": "2021",
+    "name": "G604-01_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "1983–89",
+    "name": "G604-01_1986.jpeg",
+    "year": "1986"
+   },
+   {
+    "label": "2009",
+    "name": "G604-01_2009.jpeg",
+    "year": "2009"
+   },
+   {
+    "label": "2025",
+    "name": "G604-01_2025.jpeg",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "k": "G201-15",
+  "place": "Torredembarra",
+  "title": "Where two lines cross",
+  "status": "Likely outfall",
+  "text": "A slim raised line cuts across the shore-parallel rock ridge. The centre falls inside a long artificial strip. A municipal plan shows an outfall in this alignment. That plan is contextual evidence, without a surveyed tie to this exact pixel.",
+  "link": "Engineering plan, p. 26",
+  "href": "https://contractaciopublica.cat/portal-api/descarrega-document/302799451/6A3D85E4A97B3668038AA8BD100B9A86#page=26",
+  "profile": [
+   {
+    "x": 992,
+    "y": 1276,
+    "e": -6.48,
+    "d": -24
+   },
+   {
+    "x": 982,
+    "y": 1282,
+    "e": -5.57,
+    "d": -12
+   },
+   {
+    "x": 977,
+    "y": 1286,
+    "e": -5.36,
+    "d": -6
+   },
+   {
+    "x": 972,
+    "y": 1289,
+    "e": -3.28,
+    "d": 0
+   },
+   {
+    "x": 967,
+    "y": 1292,
+    "e": -5.07,
+    "d": 6
+   },
+   {
+    "x": 962,
+    "y": 1296,
+    "e": -4.96,
+    "d": 12
+   },
+   {
+    "x": 952,
+    "y": 1302,
+    "e": -4.92,
+    "d": 24
+   }
+  ],
+  "bed": "G201-15.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G201-15_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G201-15_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "k": "G710-05",
+  "place": "El Port de la Selva",
+  "title": "Two of many small rises",
+  "status": "Inside a mapped artificial reef zone",
+  "text": "Two rises 63 m apart sit on mapped seagrass and sand. Both also fall inside PSA1, a 1993 artificial reef zone listing 325 production modules. The amber boundary shows the zone, which extends east beyond the frame. Individual modules remain unverified.",
+  "link": "Planning record for PSA1",
+  "href": "https://sig.gencat.cat/ows/ORDENACIO_ESPAI_MARITIM/wms?service=WMS&version=1.1.1&request=GetFeatureInfo&layers=OEM_ESCULLSARTIFICIALS&styles=&srs=EPSG%3A25831&bbox=515293.0%2C4687715.0%2C516294.0%2C4688716.0&width=1001&height=1001&format=image%2Fpng&transparent=true&query_layers=OEM_ESCULLSARTIFICIALS&x=500&y=500&info_format=application%2Fjson&feature_count=10",
+  "profile": [
+   {
+    "x": 2807,
+    "y": 765,
+    "e": -20.07,
+    "d": -24
+   },
+   {
+    "x": 2800,
+    "y": 774,
+    "e": -19.59,
+    "d": -12
+   },
+   {
+    "x": 2797,
+    "y": 779,
+    "e": -19.64,
+    "d": -6
+   },
+   {
+    "x": 2793,
+    "y": 784,
+    "e": -17.59,
+    "d": 0
+   },
+   {
+    "x": 2789,
+    "y": 789,
+    "e": -19.33,
+    "d": 6
+   },
+   {
+    "x": 2786,
+    "y": 794,
+    "e": -19.14,
+    "d": 12
+   },
+   {
+    "x": 2779,
+    "y": 803,
+    "e": -18.76,
+    "d": 24
+   }
+  ],
+  "bed": "G710-05.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G710-05_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G710-05_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "k": "G701-01",
+  "place": "Gulf of Roses",
+  "title": "A thin offshore line",
+  "status": "Unresolved",
+  "text": "One 144 m fitted segment belongs to a much longer broken line following the shore. Its crest rises about 0.62 m over the near flanks. Survey joins, a bedform and recent equipment remain plausible. The aerial view shows little through the water.",
+  "link": "See 1.1 km context",
+  "href": "wide",
+  "profile": [
+   {
+    "x": 2830,
+    "y": 1131,
+    "e": -7.62,
+    "d": -24
+   },
+   {
+    "x": 2819,
+    "y": 1129,
+    "e": -7.44,
+    "d": -12
+   },
+   {
+    "x": 2813,
+    "y": 1127,
+    "e": -7.33,
+    "d": -6
+   },
+   {
+    "x": 2807,
+    "y": 1126,
+    "e": -6.6,
+    "d": 0
+   },
+   {
+    "x": 2801,
+    "y": 1125,
+    "e": -7.1,
+    "d": 6
+   },
+   {
+    "x": 2795,
+    "y": 1123,
+    "e": -6.98,
+    "d": 12
+   },
+   {
+    "x": 2784,
+    "y": 1121,
+    "e": -6.7,
+    "d": 24
+   }
+  ],
+  "bed": "G701-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G701-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G701-01_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "k": "G416-C1",
+  "place": "Maresme",
+  "title": "The straight rock shelf",
+  "status": "Mapped rock",
+  "text": "Four optical corners follow a broken strip. Three fall on the same rock polygon and the fourth on sand. Flat triangular facets in the relief make this a poor place to infer masonry from a straight edge.",
+  "link": "Habitat survey",
+  "href": "hab",
+  "profile": [
+   {
+    "x": 1925,
+    "y": 102,
+    "e": -4.46,
+    "d": -24
+   },
+   {
+    "x": 1921,
+    "y": 90,
+    "e": -4.14,
+    "d": -12
+   },
+   {
+    "x": 1919,
+    "y": 85,
+    "e": -3.66,
+    "d": -6
+   },
+   {
+    "x": 1917,
+    "y": 79,
+    "e": -2.74,
+    "d": 0
+   },
+   {
+    "x": 1915,
+    "y": 73,
+    "e": -1.94,
+    "d": 6
+   },
+   {
+    "x": 1913,
+    "y": 68,
+    "e": -1.86,
+    "d": 12
+   },
+   {
+    "x": 1909,
+    "y": 56,
+    "e": -1.46,
+    "d": 24
+   }
+  ],
+  "bed": "G416-C1.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G416-C1_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G416-C1_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "1983–89",
+    "name": "G416-C1_1986.jpeg",
+    "year": "1986"
+   },
+   {
+    "label": "1956–57",
+    "name": "G416-C1_1956.jpeg",
+    "year": "1956"
+   }
+  ]
+ },
+ {
+  "k": "G104-01",
+  "place": "Cambrils",
+  "title": "The round head of a spur",
+  "status": "Historical match",
+  "text": "The darker neck joins the round head to the beach. The spur is visible in the 1983–89 series and absent from the earlier beach views. The habitat inventory classifies the area as an erosion-control groyne.",
+  "link": "Compare in 1983–89",
+  "href": "1986",
+  "profile": [
+   {
+    "x": 1569,
+    "y": 1147,
+    "e": -3.04,
+    "d": -24
+   },
+   {
+    "x": 1558,
+    "y": 1152,
+    "e": -2.91,
+    "d": -12
+   },
+   {
+    "x": 1553,
+    "y": 1154,
+    "e": -1.5,
+    "d": -6
+   },
+   {
+    "x": 1547,
+    "y": 1156,
+    "e": -1.03,
+    "d": 0
+   },
+   {
+    "x": 1541,
+    "y": 1158,
+    "e": -1.9,
+    "d": 6
+   },
+   {
+    "x": 1536,
+    "y": 1160,
+    "e": -2.62,
+    "d": 12
+   },
+   {
+    "x": 1525,
+    "y": 1165,
+    "e": -2.82,
+    "d": 24
+   }
+  ],
+  "bed": "G104-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G104-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "1945–46",
+    "name": "G104-01_1945.jpeg",
+    "year": "1945"
+   },
+   {
+    "label": "1956–57",
+    "name": "G104-01_1956.jpeg",
+    "year": "1956"
+   },
+   {
+    "label": "1983–89",
+    "name": "G104-01_1986.jpeg",
+    "year": "1986"
+   },
+   {
+    "label": "2009",
+    "name": "G104-01_2009.jpeg",
+    "year": "2009"
+   },
+   {
+    "label": "2021",
+    "name": "G104-01_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "k": "G507-01",
+  "place": "Sant Antoni de Calonge",
+  "title": "A submerged extension",
+  "status": "Mapped groyne",
+  "text": "The highest detector score in the survey follows a submerged extension of the coastal works. A second arm lies east of the first. Both intersect mapped groynes. High relief alone strongly favours engineering.",
+  "link": "Local reporting",
+  "href": "https://www.3cat.cat/3catinfo/uns-espigons-submergits-evitaran-lerosio-de-la-platja-de-sant-antoni-de-calonge/noticia-amp/27435/",
+  "profile": [
+   {
+    "x": 2236,
+    "y": 2306,
+    "e": -8.16,
+    "d": -24
+   },
+   {
+    "x": 2224,
+    "y": 2310,
+    "e": -8.24,
+    "d": -12
+   },
+   {
+    "x": 2219,
+    "y": 2312,
+    "e": -7.53,
+    "d": -6
+   },
+   {
+    "x": 2213,
+    "y": 2314,
+    "e": -4.94,
+    "d": 0
+   },
+   {
+    "x": 2207,
+    "y": 2316,
+    "e": -6.46,
+    "d": 6
+   },
+   {
+    "x": 2202,
+    "y": 2318,
+    "e": -8.54,
+    "d": 12
+   },
+   {
+    "x": 2190,
+    "y": 2322,
+    "e": -8.6,
+    "d": 24
+   }
+  ],
+  "bed": "G507-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G507-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G507-01_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "2009",
+    "name": "G507-01_2009.jpeg",
+    "year": "2009"
+   },
+   {
+    "label": "1983–89",
+    "name": "G507-01_1986.jpeg",
+    "year": "1986"
+   }
+  ]
+ },
+ {
+  "k": "G704-01",
+  "place": "Roses",
+  "title": "A line of rings",
+  "status": "Likely aquaculture",
+  "text": "A string of circular pens in the photograph follows the raised band. The bottom map gives mud. Floating gear and the way soundings are filtered can complicate interpretation here. The shape supplies no evidence of antiquity.",
+  "link": "Local farm visit",
+  "href": "https://www.viladeroses.cat/roses-descobreix-des-del-mar-una-activitat-que-te-a-la-vista-la-cria-de-llobarros-i-orades/",
+  "profile": [
+   {
+    "x": 1068,
+    "y": 1757,
+    "e": -12.74,
+    "d": -24
+   },
+   {
+    "x": 1059,
+    "y": 1749,
+    "e": -12.94,
+    "d": -12
+   },
+   {
+    "x": 1054,
+    "y": 1745,
+    "e": -9.8,
+    "d": -6
+   },
+   {
+    "x": 1050,
+    "y": 1741,
+    "e": -9.77,
+    "d": 0
+   },
+   {
+    "x": 1046,
+    "y": 1737,
+    "e": -11.82,
+    "d": 6
+   },
+   {
+    "x": 1041,
+    "y": 1733,
+    "e": -12.7,
+    "d": 12
+   },
+   {
+    "x": 1032,
+    "y": 1725,
+    "e": -12.55,
+    "d": 24
+   }
+  ],
+  "bed": "G704-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G704-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G704-01_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "2009",
+    "name": "G704-01_2009.jpeg",
+    "year": "2009"
+   }
+  ]
+ },
+ {
+  "k": "G017-C1",
+  "place": "Alfacs Bay",
+  "title": "A floating grid",
+  "status": "Likely aquaculture",
+  "text": "The optical screen picked out a near-perfect corner. Look for the repeating grid on the water and similar arrays nearby. The habitat survey describes mud below. A surface installation can pass a test for rectangularity.",
+  "link": "Habitat survey",
+  "href": "hab",
+  "profile": [
+   {
+    "x": 976,
+    "y": 839,
+    "e": -4.11,
+    "d": -24
+   },
+   {
+    "x": 973,
+    "y": 828,
+    "e": -2.84,
+    "d": -12
+   },
+   {
+    "x": 972,
+    "y": 822,
+    "e": -2.59,
+    "d": -6
+   },
+   {
+    "x": 971,
+    "y": 816,
+    "e": -2.85,
+    "d": 0
+   },
+   {
+    "x": 970,
+    "y": 810,
+    "e": -3.74,
+    "d": 6
+   },
+   {
+    "x": 969,
+    "y": 804,
+    "e": -3.88,
+    "d": 12
+   },
+   {
+    "x": 966,
+    "y": 793,
+    "e": -3.87,
+    "d": 24
+   }
+  ],
+  "bed": "G017-C1.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G017-C1_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G017-C1_2021.jpeg",
+    "year": "2021"
+   },
+   {
+    "label": "2009",
+    "name": "G017-C1_2009.jpeg",
+    "year": "2009"
+   }
+  ]
+ },
+ {
+  "k": "G107-01",
+  "place": "Costa Daurada",
+  "title": "A ridge among parallels",
+  "status": "Unresolved",
+  "text": "The 80 m fit lies in a Posidonia meadow and in SJN1, a 3,323 ha protection zone listing 450 reef modules. That broad boundary cannot identify a particular streak. Natural relief and survey effects are plausible.",
+  "link": "Planning record for SJN1",
+  "href": "https://sig.gencat.cat/ows/ORDENACIO_ESPAI_MARITIM/wms?service=WMS&version=1.1.1&request=GetFeatureInfo&layers=OEM_ESCULLSARTIFICIALS&styles=&srs=EPSG%3A25831&bbox=328469.0%2C4541680.0%2C329470.0%2C4542681.0&width=1001&height=1001&format=image%2Fpng&transparent=true&query_layers=OEM_ESCULLSARTIFICIALS&x=500&y=500&info_format=application%2Fjson&feature_count=10",
+  "profile": [
+   {
+    "x": 1985,
+    "y": 2837,
+    "e": -20.38,
+    "d": -24
+   },
+   {
+    "x": 1977,
+    "y": 2828,
+    "e": -20.14,
+    "d": -12
+   },
+   {
+    "x": 1973,
+    "y": 2824,
+    "e": -19.82,
+    "d": -6
+   },
+   {
+    "x": 1969,
+    "y": 2819,
+    "e": -18.78,
+    "d": 0
+   },
+   {
+    "x": 1965,
+    "y": 2814,
+    "e": -19.84,
+    "d": 6
+   },
+   {
+    "x": 1961,
+    "y": 2810,
+    "e": -19.92,
+    "d": 12
+   },
+   {
+    "x": 1953,
+    "y": 2801,
+    "e": -20.01,
+    "d": 24
+   }
+  ],
+  "bed": "G107-01.png",
+  "photos": [
+   {
+    "label": "2025",
+    "name": "G107-01_2025.jpeg",
+    "year": "2025"
+   },
+   {
+    "label": "2021",
+    "name": "G107-01_2021.jpeg",
+    "year": "2021"
+   }
+  ]
+ }
+];
+const $=s=>document.getElementById(s),src=n=>embedded?embedded[n]:'seabed/'+n;
+let index=0,on=true,zoom=1,wide=false;
+const links={hab:'https://agricultura.gencat.cat/ca/serveis/cartografia-sig/bases-cartografiques/habitats/habitats-marins/',reef:'https://agricultura.gencat.cat/ca/ambits/pesca/proteccio-recursos-litoral/esculls-artificials/llistat-ubicacio/index.html'};
+cases.forEach((c,i)=>$('picker').add(new Option(c.place+' · '+c.k,i)));
+function render(){
+ const c=cases[index],pts=c.profile,span=wide?1100:320/zoom;
+ $('bed').src=src(wide?c.k+'-wide.png':c.bed);
+ $('bed').alt='Enhanced shaded relief at '+c.place;
+ $('grid').textContent='1 m grid · '+span+' m across';
+ $('scale').textContent=wide?'Wider relief view. The photograph remains centred on the shorter profile.':'Panels show the same '+span+' m square. The amber point marks the centre.';
+ for (const i of [1,2]){
+  const z=i===1?320/span:zoom,k=pts[3],u=(x)=>160+(x.x-k.x)*z,v=(x)=>160+(x.y-k.y)*z;
+  const bar=z<1?200:50/z;
+  const svg=$('over'+i);
+  svg.innerHTML='<g fill="white" font-size="10" font-family="system-ui"><rect x="8" y="286" width="'+(bar*z+16)+'" height="26" fill="#071b25" fill-opacity=".79" rx="3"/><path stroke="white" stroke-width="2" d="M16 302v4h'+bar*z+'v-4" fill="none"/><text x="16" y="299">'+bar+' m</text></g>';
+  if(c.k==='G710-05'&&on)svg.innerHTML+='<path d="M340 '+(160-102*z)+' H'+(160-40*z)+' V'+(160+103*z)+' H340" fill="none" stroke="#ffbb7b" stroke-width="2" stroke-dasharray="6 4"/>';
+  if(on)svg.innerHTML+='<g stroke="#05141d" stroke-width="3.6" fill="none"><polyline points="'+pts.map(p=>u(p)+','+v(p)).join(' ')+'"/></g><polyline points="'+pts.map(p=>u(p)+','+v(p)).join(' ')+'" fill="none" stroke="#96f1dd" stroke-width="1.5"/>'+pts.map(p=>'<circle cx="'+u(p)+'" cy="'+v(p)+'" r="'+(!p.d?3.7:2.2)+'" stroke="#07232c" fill="'+(!p.d?'#ffb478':'#a5f2de')+'"/>').join('')+(wide?'':'<text x="'+(u(pts[0])-7)+'" y="'+(v(pts[0])+3)+'" font-size="11" fill="white" stroke="#071b25" stroke-width="3" paint-order="stroke" text-anchor="end">−</text>');
+ }
+ $('bed').style.transform='scale('+(wide?1:zoom)+')';$('photo').style.transform='scale('+zoom+')';
+ $('zoom').setAttribute('aria-pressed',zoom===2);$('profile').setAttribute('aria-pressed',on);
+ if(c.href==='wide')$('reference').textContent=wide?'Return to matched view':c.link;
+}
+function showPhoto(n){
+ const c=cases[index],d=c.photos[n];
+ $('photo').src=src(d.name);$('photo').alt=c.place+' aerial image, '+d.label;
+ $('period').textContent=d.label+' · '+(320/zoom)+' m across';
+ [...$('dates').children].forEach((b,i)=>b.setAttribute('aria-pressed',n===i));
+}
+function show(i){
+ index=(i+cases.length)%cases.length;
+ const c=cases[index],p=c.profile,vals=p.map(a=>a.e),lo=Math.min(...vals),hi=Math.max(...vals);
+ wide=false;zoom=1;$('picker').value=index;$('counter').textContent=(index+1)+' / '+cases.length;
+ $('label').textContent=c.place+'  ·  '+c.k;$('title').textContent=c.title;$('note').textContent=c.text;$('verdict').textContent=c.status;
+ $('dates').replaceChildren(...c.photos.map((a,j)=>{let b=document.createElement('button');b.textContent=a.label;b.onclick=()=>showPhoto(j);return b}));
+ $('reference').href=links[c.href]||c.href;$('reference').textContent=c.link+' ↗';$('reference').onclick=null;
+ if(/^\d{4}$/.test(c.href)||c.href==='wide'){
+  $('reference').href='#'+c.k;$('reference').textContent=c.link;
+  $('reference').onclick=e=>{e.preventDefault();if(c.href==='wide'){wide=!wide;zoom=1;render();showPhoto(0)}else showPhoto(c.photos.findIndex(v=>v.year===c.href))};
+ }
+ const x=a=>49+(a.d+24)*5.25,y=a=>15+89*(hi-a.e)/(hi-lo||1),path=p.map((a,j)=>(j?'L':'M')+x(a)+' '+y(a)).join(' ');
+ $('chart').innerHTML=[hi,(lo+hi)/2,lo].map(e=>'<line x1="46" x2="309" y1="'+y({e})+'" y2="'+y({e})+'"/><text x="1" y="'+(4+y({e}))+'">'+e.toFixed(1)+'</text>').join('')+'<path d="'+path+' V115 H49 Z" fill="#87ddc6" opacity=".09"/><path d="'+path+'" fill="none" stroke="#86dfc8" stroke-width="2"/>'+p.map(a=>'<circle cx="'+x(a)+'" cy="'+y(a)+'" r="'+(a.d?3.3:5)+'" fill="'+(a.d?'#91ebd5':'#ffb478')+'"><title>'+a.d+' m, '+a.e+' m</title></circle>').join('');
+ $('values').innerHTML=p.map(a=>'<span>'+(a.d>0?'+':'')+a.d+'<b>'+a.e.toFixed(2)+'</b></span>').join('');
+ showPhoto(0);render();
+}
+function go(n){location.hash=cases[(n+cases.length)%cases.length].k}
+$('prev').onclick=()=>go(index-1);$('next').onclick=()=>go(index+1);$('picker').onchange=e=>go(+e.target.value);
+$('profile').onclick=()=>{on=!on;render()};$('zoom').onclick=()=>{wide=false;zoom=3-zoom;render();showPhoto([...$('dates').children].findIndex(b=>b.getAttribute('aria-pressed')==='true'))};
+window.onhashchange=()=>show(Math.max(0,cases.findIndex(c=>c.k===location.hash.slice(1))));window.onhashchange();
+</script></html>

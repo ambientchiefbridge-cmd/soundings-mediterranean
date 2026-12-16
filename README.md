@@ -8,6 +8,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 **[Compare historical and modern photographs](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html)** · [Results and limitations](ARCHIVE.md) · [Finer maps for all 26 leads](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/imagery.html)
 
+**[Explore the Catalan seabed](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html)** · [Research and reproducible checks](SEABED.md) · [Source manifest](data/seabed/imagery.csv)
+
+The latest search covered 104 new squares. Compare a 1 m coastal model with aerial photographs from 1945–46 to 2025 and inspect the measured profiles. The [Barcelona platforms](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G404-01) match a diving guide. The [Maresme groyne](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G415-C1) shows why the historical series matters. [One narrow line](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G701-01) remains unexplained. No finding meets the 95% threshold for a previously unknown ancient site.
+
 ## Where to start
 
 * **[La Fossa, Calp](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html#C1)** — compare four marks in 1956–57 with 22 other photographic products. The same lines appear in two versions of one flight. A local survey documented an unfinished search in the bay.
