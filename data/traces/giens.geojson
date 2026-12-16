@@ -1,0 +1,1565 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H01 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1293642,
+          43.0604948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H02 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1304249,
+          43.0596809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H03 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1291464,
+          43.0637325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H04 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1302938,
+          43.0590727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H05 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.130386,
+          43.0600961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H06 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1304447,
+          43.0593653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H07 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1294928,
+          43.0601491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H08 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1260217,
+          43.0642914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H09 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1263864,
+          43.0644518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H10 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1263595,
+          43.0632735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H11 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1265588,
+          43.0637807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H12 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1302224,
+          43.0609289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H13 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1271938,
+          43.0646264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H14 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1300923,
+          43.0612478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H15 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.130115,
+          43.0587178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H16 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1299738,
+          43.0588299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H17 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1298271,
+          43.0602023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H18 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1261119,
+          43.0634607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H19 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1288734,
+          43.0636775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H20 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1278229,
+          43.0594595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H21 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1302005,
+          43.0593904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H22 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.129683,
+          43.0600355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H23 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1275259,
+          43.0594141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H24 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1300989,
+          43.0606895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H25 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.126568,
+          43.0639515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H26 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1294021,
+          43.0641481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H27 • sample within a habitat match",
+        "category": "Terrain only",
+        "marker-size": "small",
+        "marker-color": "#cf8706",
+        "stroke": "#cf8706",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1302436,
+          43.0606403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tombolo if EPSG 4326",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1321667,
+          43.06185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tholos if EPSG 4326",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12995,
+          43.0618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clovis if EPSG 4326",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13065,
+          43.0624167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tombolo if EPSG 4230",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1310929,
+          43.0608372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tholos if EPSG 4230",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1288762,
+          43.0607872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clovis if EPSG 4230",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1295762,
+          43.0614038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tombolo if EPSG 4275",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1316546,
+          43.0618823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tholos if EPSG 4275",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1294378,
+          43.0618323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clovis if EPSG 4275",
+        "category": "Core interpretation",
+        "marker-size": "small",
+        "marker-color": "#ac4092",
+        "stroke": "#ac4092",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1301379,
+          43.062449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G001 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1245516,
+            43.0612581
+          ],
+          [
+            6.1244245,
+            43.0613561
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G002 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1250196,
+            43.0596578
+          ],
+          [
+            6.1252386,
+            43.059666
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G003 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1285152,
+            43.0601932
+          ],
+          [
+            6.1282731,
+            43.060213
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G004 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1247991,
+            43.0593947
+          ],
+          [
+            6.1249781,
+            43.0594785
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G005 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.126194,
+            43.0619296
+          ],
+          [
+            6.1260449,
+            43.062067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G006 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1245988,
+            43.0608829
+          ],
+          [
+            6.1245415,
+            43.0610523
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G007 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1250735,
+            43.060025
+          ],
+          [
+            6.1250156,
+            43.0601577
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G008 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1298524,
+            43.0602836
+          ],
+          [
+            6.1301762,
+            43.0603062
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G009 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1284383,
+            43.0592531
+          ],
+          [
+            6.1286272,
+            43.059284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G010 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1253425,
+            43.0611253
+          ],
+          [
+            6.1253328,
+            43.0613183
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G011 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1249841,
+            43.0602757
+          ],
+          [
+            6.1249405,
+            43.0604141
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G012 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1249443,
+            43.0594813
+          ],
+          [
+            6.1249505,
+            43.0596276
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G013 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1260287,
+            43.0609031
+          ],
+          [
+            6.1259839,
+            43.0610712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G014 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1239896,
+            43.0627589
+          ],
+          [
+            6.1241836,
+            43.0628127
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G015 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1276644,
+            43.0621851
+          ],
+          [
+            6.1275705,
+            43.0623143
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G016 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1297206,
+            43.0629171
+          ],
+          [
+            6.1295061,
+            43.0629243
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G017 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1303174,
+            43.0591888
+          ],
+          [
+            6.1304851,
+            43.0592462
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G018 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1248783,
+            43.0626781
+          ],
+          [
+            6.1250465,
+            43.0627648
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G019 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1273716,
+            43.0633661
+          ],
+          [
+            6.1273287,
+            43.0635045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G020 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1267362,
+            43.0646972
+          ],
+          [
+            6.1267688,
+            43.0648444
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G021 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1243831,
+            43.0620643
+          ],
+          [
+            6.1242407,
+            43.0621947
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G022 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1262661,
+            43.0623824
+          ],
+          [
+            6.1264521,
+            43.0624351
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G023 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1259663,
+            43.0618182
+          ],
+          [
+            6.1258627,
+            43.0619546
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G024 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1270965,
+            43.059387
+          ],
+          [
+            6.1271925,
+            43.0595696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G025 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1249792,
+            43.0614966
+          ],
+          [
+            6.1248698,
+            43.0616077
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G026 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1286113,
+            43.0598037
+          ],
+          [
+            6.1286841,
+            43.0599283
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G027 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1293567,
+            43.0631358
+          ],
+          [
+            6.1291581,
+            43.0631822
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G028 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1276359,
+            43.0619868
+          ],
+          [
+            6.1276737,
+            43.0621338
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G029 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1276222,
+            43.0610051
+          ],
+          [
+            6.1276918,
+            43.0611416
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G030 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1297549,
+            43.0610409
+          ],
+          [
+            6.1297589,
+            43.0612097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G031 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1251229,
+            43.0603855
+          ],
+          [
+            6.125006,
+            43.0605012
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G032 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1259173,
+            43.0592174
+          ],
+          [
+            6.1261074,
+            43.0592352
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G033 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1292631,
+            43.06082
+          ],
+          [
+            6.1292881,
+            43.0609552
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G034 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1240631,
+            43.0648967
+          ],
+          [
+            6.1239706,
+            43.0650264
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G035 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1274844,
+            43.0596477
+          ],
+          [
+            6.1273027,
+            43.0596975
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G036 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1280517,
+            43.0612974
+          ],
+          [
+            6.12823,
+            43.0613483
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G037 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1239742,
+            43.0628642
+          ],
+          [
+            6.1237794,
+            43.0628941
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G038 • ridge fit",
+        "category": "Crest",
+        "marker-size": "small",
+        "marker-color": "#00636e",
+        "stroke": "#00636e",
+        "stroke-width": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.1283289,
+            43.0598244
+          ],
+          [
+            6.128183,
+            43.059942
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # The drowned lagoon
 
+**[Follow-up on the Giens bowl](TRACES.md)** · The original field report, historical soundings and a new search around the coring transect.
+
 [Explore six locations](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/banks.html) · [Tables](data/banks) · [Replay the measurements](src/banks) · [Previous search](RELIEF.md)
 
 **No new pre-1200 BCE site is established.** The best historical lead is a reported late Neolithic bowl from L’Almanarre. The original divers did search. Cores support an ancient lagoon, but the archaeologists did not find the proposed settlement. The new terrain analysis tests where that interpretation runs into trouble. It also finds repeatable relief off Agde.

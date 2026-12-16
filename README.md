@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Where could the Giens bowl have rested?](TRACES.md)** · [Open the map](data/traces/giens.geojson) · [Measurements](data/traces) · [Reproduce](src/traces)
+
+The 1997 report explains why the finder struggled to relocate the spot. Three historical depth surveys help test 27 possible sand hollows. A further 18.17 km² of new shallow seabed yielded no confirmed pre-1200 BCE settlement.
+
 **[The drowned lagoon · Mainland France](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/banks.html)** · [Field report and Lavezzu footage](BANKS.md) · [Measurements](data/banks) · [Replay](src/banks)
 
 A Neolithic bowl led divers to search for a settlement off Giens. Explore the submerged ledge, three extraction pits, and repeat survey evidence from Agde. The new-area search covers 244 previously untested squares. No archaeological site is confirmed.

@@ -1,0 +1,4 @@
+survey,url,md5,records,in_700m_square,depth_4.5_to_5.5_LAT_in_square
+S189600600,https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_AVANT_1970_PACK_DL/prepackage/S189600600/file/S189600600.7z,36a8f9d896849c6221c96a8158222290,15328,48,8
+S196900900,https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_AVANT_1970_PACK_DL/prepackage/S196900900/file/S196900900.7z,ad001e62d5b18cdaf78f23b879ca3c84,6935,28,2
+S199105500,https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_1990-2005_PACK_DL/prepackage/S199105500/file/S199105500.7z,55c2df23ed819bddb28b11558b020bbb,2233,86,16
