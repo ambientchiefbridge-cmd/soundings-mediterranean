@@ -1,0 +1,4 @@
+name,url,sha256
+wc12.tif,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E012_Map.tif,f1416ec522d569acf994baff70865907d9d4b0e5c4e8ae4c8ba4e5ab747bb501
+wc15.tif,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E015_Map.tif,e18286cbd06ea220b8ebdecea3922ad7b6ca64e63bdbc7a7b39b6b216d5e8ee3
+wc18.tif,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E018_Map.tif,29dc9f517b44e00c705d210bd9e3d50dc90edffa69dacf19285af717576bfa0c

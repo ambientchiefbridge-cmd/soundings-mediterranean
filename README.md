@@ -6,11 +6,15 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Before 1200 BCE · Croatia](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html)** · [Study and prior work](PREHISTORY.md) · [Data](data/prehistory)
+
+Compare 245 aerial photographs from 45 locations. The [Neviđane reference](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html#N) has a Neolithic radiocarbon date. At [Šunj](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html#K067-L04) a 110 m dark band recurs in seven photo products. Its origin and age remain unresolved. The search found no new site with a secure pre-1200 BCE date.
+
 **[Compare historical and modern photographs](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html)** · [Results and limitations](ARCHIVE.md) · [Finer maps for all 26 leads](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/imagery.html)
 
 **[Explore the Catalan seabed](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html)** · [Research and reproducible checks](SEABED.md) · [Source manifest](data/seabed/imagery.csv)
 
-The latest search covered 104 new squares. Compare a 1 m coastal model with aerial photographs from 1945–46 to 2025 and inspect the measured profiles. The [Barcelona platforms](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G404-01) match a diving guide. The [Maresme groyne](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G415-C1) shows why the historical series matters. [One narrow line](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G701-01) remains unexplained. No finding meets the 95% threshold for a previously unknown ancient site.
+The Catalan search covered 104 new squares. Compare a 1 m coastal model with aerial photographs from 1945–46 to 2025 and inspect the measured profiles. The [Barcelona platforms](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G404-01) match a diving guide. The [Maresme groyne](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G415-C1) shows why the historical series matters. [One narrow line](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/seabed.html#G701-01) remains unexplained. No finding meets the 95% threshold for a previously unknown ancient site.
 
 ## Where to start
 
