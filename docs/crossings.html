@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soundings · Testing the crossings</title>
+<style>
+:root{color-scheme:dark;--bg:#08191f;--paper:#10272e;--soft:#a8c4c6;--mint:#8de4ca;--line:#29444b;--warm:#ffdb94}
+*{box-sizing:border-box}
+body{margin:0;color:#eaf5f1;background:var(--bg);font:15px/1.5 system-ui,sans-serif}
+a{color:var(--mint);text-underline-offset:4px;text-decoration-thickness:1px}
+main,header{width:min(1180px,94%);margin:auto}
+header,.row,nav,.tools,.panel,.meta,.status{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.panel,.meta{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:16px 0}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:650;color:#fff;text-decoration:none}
+nav{font-size:14px;gap:22px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(29px,4vw,48px);font-weight:500;letter-spacing:-.04em;line-height:1.15}
+.lead{padding:21px 0 19px;gap:8px}
+.eyebrow,small,.id,summary,dt{font:600 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.105em;text-transform:uppercase;color:var(--mint)}
+.lead p{max-width:490px;color:var(--soft);font-size:15px}
+select,button{border:1px solid #365960;color:#e8fff8;border-radius:6px;background:#15323a;padding:8px 12px;font:inherit;cursor:pointer;min-height:40px}
+button:hover,select:hover{border-color:var(--mint)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+button[aria-pressed=true]{background:#b3efd9;color:#0b2728;border-color:var(--mint)}
+#picker{max-width:100%;width:min(410px,56vw);font-weight:550}
+.panel{padding:11px 0;border-top:1px solid var(--line)}
+.tools{gap:6px;font-size:14px}
+#prev,#next{font-size:18px;padding:5px 13px}
+#number{font:13px ui-monospace,monospace;color:var(--soft);padding-left:4px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0;background:var(--paper)}
+.frame{position:relative;overflow:hidden;background:#102127;aspect-ratio:1.58}
+.layer{position:absolute;width:100%;aspect-ratio:1;left:0;top:0}
+img,svg.guide{display:block;position:absolute;inset:0;width:100%;height:100%}
+.frame.full{aspect-ratio:1}
+.frame select,.scale,.compass{position:absolute;background:#07191fe6;font-size:13px;top:12px;left:12px;padding:6px 9px;border-radius:5px}
+.frame select{min-height:34px;max-width:calc(100% - 76px)}
+.scale{bottom:12px;top:auto;font:12px monospace}
+.scale i{display:inline-block;border:solid white;border-width:0 1px 2px;height:6px;margin-right:8px}
+.compass{left:auto;right:12px;font:12px/1.5 monospace}
+.meta{padding:10px 14px;color:var(--soft);font-size:13px;font-variant-numeric:tabular-nums;gap:6px}
+.meta b{font-weight:600;color:#f6fcfa}
+.info{display:grid;grid-template-columns:1.45fr 1fr;gap:5%;padding:21px 0;color:#c7dcdb}
+h2{font-size:23px;letter-spacing:-.02em;font-weight:550;color:#fff}
+.status{gap:8px 15px;margin-bottom:8px}
+.id{color:var(--warm);letter-spacing:.05em}
+.info p{font-size:15px;line-height:1.55}
+#hab{color:#ebfffb;font-size:17px;line-height:1.5;margin:3px 0}
+#camera{color:var(--soft);font-size:14px}
+#link{display:inline-block;margin-top:7px;font-size:14px}
+details,footer{border-top:1px solid var(--line);padding:15px 0}
+summary{cursor:pointer;font-size:12px}
+details p,footer{color:var(--soft);font-size:13px;max-width:105ch}
+details p{margin-top:12px}
+table{margin-top:16px;border-collapse:collapse;width:100%;text-align:right;max-width:720px;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:5px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+footer{max-width:none;line-height:1.8;margin-bottom:16px}
+@media(max-width:840px){.lead p{max-width:unset}.frame{aspect-ratio:1.13}.info{gap:16px}.meta{padding:8px}.panel{gap:9px}.tools{font-size:13px}.lead{padding:15px 0}#number{display:none}}
+@media(max-width:660px){header{padding:12px 0}.logo{font-size:18px;gap:7px}nav{gap:10px;font-size:13px}.info,.pair{grid-template-columns:1fr}.pair{gap:10px}.frame{aspect-ratio:1.58}.lead p{font-size:13px}#picker{width:calc(94vw - 104px);font-size:14px}.panel{justify-content:center}.info{padding:15px 0}.info p{font-size:14px}select,button{padding:7px 9px}.meta{font-size:12px}.tools{justify-content:center}.panel .tools:first-child{width:100%}#picker{flex:1;min-width:0}.logo svg{width:28px}td,th{font-size:12px;padding:4px 2px}}
+#transect{padding:15px 0;border-top:1px solid var(--line)}
+#transect p{font-size:14px;color:var(--soft);max-width:94ch;margin:6px 0}
+#profile{display:grid;grid-template-columns:62px repeat(25,1fr);gap:3px;max-width:920px;font:12px/1.45 monospace;margin:12px 0}
+#profile i{border-radius:2px}
+@media(max-width:660px){#profile{gap:2px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/"><svg width="33" height="33" viewBox="0 0 36 36" fill="none" stroke="#8de4ca" stroke-width="1.3" aria-hidden="true"><circle cx="18" cy="18" r="16"/><path d="M18 0v8M18 28v8M0 18h8m20 0h8M8 13v5a10 10 0 0 0 20 0v-5m-5-1v6a5 5 0 0 1-10 0v-6M18 11v9"/></svg>Soundings</a><nav><a href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html">Earlier study ↗</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/CROSSINGS.md">Field report ↗</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/tree/main/data/crossings">Data ↗</a></nav></header>
+<main>
+<div class="row lead"><div><div class="eyebrow">Adriatic · Croatia &nbsp; / &nbsp; 80 new windows</div><h1>Testing the crossings</h1></div>
+<p>Does a survey reach the Pokrivenik alignment? Check the mapped gap below, then browse 20 new comparisons. No new mark has a secure pre-1200 BCE date.</p></div>
+<div class="panel">
+<div class="tools"><button id="prev" aria-label="Previous case">←</button><select id="picker" aria-label="Choose a location"></select><button id="next" aria-label="Next case">→</button><span id="number"></span></div>
+<div class="tools"><button id="guide" aria-pressed="true">Show guide</button><button id="full" aria-pressed="false">Full frame</button><button id="swap">Swap dates</button></div></div>
+<section class="pair" aria-label="Two aerial views"></section>
+<section class="info" aria-live="polite"><div><div class="status"><h2 id="title"></h2><span class="id" id="status"></span></div><p id="note"></p><a id="link">Read the source ↗</a></div>
+<div><small>Seabed at the centre · Bioportal 2023</small><p id="hab"></p><p id="camera"></p></div></section>
+<section id="transect">
+<small>Where the surveys stop · Hvar</small>
+<div class="mapgrid">
+<div style="position:relative;aspect-ratio:1;overflow:hidden;border-radius:8px">
+<img src="crossings/Hvar_2023.jpg" alt="Aerial photograph of Pokrivenik Bay. The alignment sits in a separate inlet northwest of both survey edges.">
+<svg viewBox="0 0 1470 1470" style="position:absolute;inset:0;width:100%;height:100%" aria-label="Nearest edges at 296 and 511 metres">
+<g fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="11 8"><path d="M750 675L572 438L966 764"/></g>
+<path stroke="#ffdc80" stroke-width="10" stroke-linecap="round" d="M498 478L572 438"/>
+<g stroke="#091c21" stroke-width="5" fill="#96f3d6"><circle cx="750" cy="675" r="18"/><circle cx="966" cy="764" r="18"/></g>
+<path d="M307 126L329 329L347 491L379 791" stroke="#ffb58c" fill="none" stroke-width="7"/>
+<path d="M347 491L498 478L329 329" stroke="#ffb58c" stroke-dasharray="9 7" stroke-width="4" fill="none"/>
+<g fill="#ffb58c" stroke="#091c21" stroke-width="4"><circle cx="347" cy="491" r="13"/><circle cx="329" cy="329" r="13"/></g>
+<path d="M861 712L855 645L850 584L842 513L836 449L829 384L821 307L814 232L807 168L803 124" stroke="#8bdcff" stroke-width="7" fill="none"/>
+<path d="M572 438L830 409" stroke="#8bdcff" stroke-width="4" stroke-dasharray="9 7"/><circle cx="830" cy="409" fill="#8bdcff" r="15"/>
+<g fill="white" font-family="system-ui" font-weight="600" font-size="38" stroke="#0a2026" stroke-width="12" paint-order="stroke"><text x="872" y="352" fill="#8bdcff">2021 · 260 m</text><text fill="#ffb58c" x="49" y="300">Water · 225 m</text><text fill="#ffb58c" x="68" y="549">Land · 151 m</text><text x="449" y="391">Alignment</text><text x="442" y="705">2022 · 296 m</text><text x="1004" y="791">1960 · 511 m</text><text x="73" y="1378">200 m</text><text x="1340" y="93">↑ N</text></g>
+<path d="M75 1393v17h200v-17" stroke="white" stroke-width="6" fill="none"/>
+</svg></div>
+<div><h2>Where the records end</h2>
+<p>Both catalogue entries name or cover parts of Pokrivenik. Neither mapped footprint reaches the 84.6 m line in Rosohatica.</p>
+<p><strong>2022 · OHI_2022_014</strong><br>Bathymetric survey of the west–east fibre link. The closest part of its footprint is 296 m away.</p>
+<p><strong>1960 · Lp027a</strong><br>The 1:2,000 sheet footprint ends 511 m away. The catalogue does not specify a sensor here.</p>
+<p><strong>2020 · ICESat-2</strong><br>The orange track is beam gt1r on 4 June 2020. Its nearest point falls on mapped trees. The nearest sample in a WorldCover water cell is 225 m away.</p><p><strong>2021 · ICESat-2</strong><br>The blue line follows beam gt2l on 2 June 2021. Its nearest sampled position was 260 m away. The response does not distinguish seabed points here.</p><p>Green dots mark the nearest places on the coverage boundaries. The dashed lines measure gaps. No sonar soundings are drawn.</p>
+<p><a href="https://geoadriatic.hhi.hr/en/">GeoAdriatic ↗</a> · <a href="https://nsidc.org/data/atl24/versions/2">NASA ATL24 ↗</a> · DGU 2023</p></div></div>
+<style>.mapgrid{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:4%;margin:14px 0}.mapgrid strong{color:white}#transect .mapgrid p{margin:15px 0}@media(max-width:700px){.mapgrid{display:block}.mapgrid h2{margin-top:16px}}</style>
+</section>
+<details id="results"><summary>Measurements across all series</summary>
+<table><thead><tr><th>Photo series</th><th>Contrast</th><th>Positive</th><th id="rank"></th></tr></thead><tbody></tbody></table>
+<p>Contrast is a difference in weighted green and blue brightness. A circle compares a broad rim with the inner patch along 72 rays. A line compares 41 points with both sides, allowing for the selected light or dark polarity. Positive is the share of sample differences above zero. Rank compares the line with 11 rotations, counting ties against it. These measurements have no calibrated link to age or probability.</p>
+<p>Each guide marks the fixed sampling geometry. The scale is approximate and grid north is up. Habitat polygons generalize an area. Camera records appear only within 150 m. Some products may share photographs.</p></details>
+<footer>Photography © <a href="https://dgu.gov.hr/print.aspx?id=5015&amp;url=print">Državna geodetska uprava</a> · Croatia, 2011–2024. Sadrži informacije tijela javne vlasti u skladu s <a href="https://www.data.gov.hr/hr/open-license">Otvorenom dozvolom</a>.<br>
+Habitat &amp; camera records · <a href="https://bioportal.hr/en/terms-of-use/">Bioportal, MEPGT–IEN</a> · 2023 marine habitat map and OPKK observations, accessed 16 December 2026 UTC. <a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/NOTICE.md">Credits and reuse</a></footer>
+</main>
+<script>
+
+const cases=[{"id":"K045-L05","title":"Rosohatica · Pokrivenik","status":"Coverage gap","note":"The same dark edge wins in all four photo products. Two nearby hydrographic records stop short. The map below shows the nearest points on their reported footprints. An occupation date for Badanj Cave cannot date the seabed here.","link":"https://geoadriatic.hhi.hr/en/","env":"algae","scale":"1:10000","near":"Nearest drop-camera record in this dataset is 660 m away.","frames":[{"series":"2014-16","file":"early/K045-L05_2014-16.jpg","contrast":"2.64","positive":"1.0","surpassed":"0"},{"series":"2017","file":"early/K045-L05_2017.jpg","contrast":"5.64","positive":"1.0","surpassed":"0"},{"series":"2021","file":"early/K045-L05_2021.jpg","contrast":"4.32","positive":"1.0","surpassed":"0"},{"series":"2023","file":"early/K045-L05_2023.jpg","contrast":"6.64","positive":"1.0","surpassed":"0"}],"width":360.0,"u":112.0,"v":118.0,"length":84.6,"flank":10.0,"polarity":-1.0,"angle":152.15},{"id":"Q014-L15","title":"Košljun · Krk","status":"Known archaeology","note":"The guide follows a short curved feature near the island. Look south for a separate, broad submerged crossing to Prniba. A bone associated with that crossing was dated to 731–399 BCE, after the cutoff. The curve has no such date.","link":"https://seadria.hr/en/bastina/prapovijesni-nasip-kosljun-prniba-uvala-trojna","env":"sand","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q014-L15_2011.jpg","contrast":"18.04","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q014-L15_2014-16.jpg","contrast":"22.08","positive":"1.0","surpassed":"0"},{"series":"2018","file":"crossings/Q014-L15_2018.jpg","contrast":"16.4","positive":"1.0","surpassed":"0"},{"series":"2022","file":"crossings/Q014-L15_2022.jpg","contrast":"16.36","positive":"1.0","surpassed":"0"},{"series":"2024","file":"crossings/Q014-L15_2024.jpg","contrast":"21.44","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":40.7,"angle":31.52,"flank":10.0,"polarity":-1.0},{"id":"Q037-L02","title":"Školjić · Privlački gaz","status":"Saltworks district","note":"A dark strip connects with other straight partitions. Published archaeology documents saltworks and roads here. The survey plan provides a strong later explanation. Individual walls remain undated.","link":"https://hrcak.srce.hr/en/file/335393#page=42","env":"algae / gravel","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q037-L02_2011.jpg","contrast":"17.76","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q037-L02_2014-16.jpg","contrast":"27.04","positive":"1.0","surpassed":"0"},{"series":"2018","file":"crossings/Q037-L02_2018.jpg","contrast":"11.08","positive":"1.0","surpassed":"0"},{"series":"2022","file":"crossings/Q037-L02_2022.jpg","contrast":"14.76","positive":"1.0","surpassed":"0"},{"series":"2024","file":"crossings/Q037-L02_2024.jpg","contrast":"25.12","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":71.3,"angle":119.77,"flank":10.0,"polarity":-1.0},{"id":"Q063-L02","title":"Podkujni · Unije","status":"Survey overlap","note":"A 2017 hydrographic survey footprint intersects the bright line. This is a coverage record. Its actual soundings were unavailable. A band of sand in the cove is plausible.","link":"https://geoadriatic.hhi.hr/en/","env":"sand","scale":"1:10000","near":"GeoAdriatic reference OHI_2017_037.","frames":[{"series":"2011","file":"crossings/Q063-L02_2011.jpg","contrast":"8.68","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q063-L02_2014-16.jpg","contrast":"9.36","positive":"1.0","surpassed":"0"},{"series":"2018","file":"crossings/Q063-L02_2018.jpg","contrast":"6.04","positive":"0.927","surpassed":"0"},{"series":"2022","file":"crossings/Q063-L02_2022.jpg","contrast":"15.0","positive":"1.0","surpassed":"0"},{"series":"2024","file":"crossings/Q063-L02_2024.jpg","contrast":"19.8","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":59.9,"angle":104.5,"flank":10.0,"polarity":-1.0},{"id":"Q048-L08","title":"Trnovica · Vinjerac","status":"Near camera station","note":"Contrast is weak. The 2014–16 product favours another direction. A biological sample gives local depth context without identifying the line.","link":"","env":"sand","scale":"1:10000","near":"Camera record 49.5 m away · Cystoseira corniculata at 5,25 m · 30 m coordinate uncertainty.","frames":[{"series":"2011","file":"crossings/Q048-L08_2011.jpg","contrast":"3.68","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q048-L08_2014-16.jpg","contrast":"2.36","positive":"0.951","surpassed":"1"},{"series":"2018","file":"crossings/Q048-L08_2018.jpg","contrast":"2.32","positive":"1.0","surpassed":"0"},{"series":"2022","file":"crossings/Q048-L08_2022.jpg","contrast":"1.36","positive":"0.878","surpassed":"0"},{"series":"2024","file":"crossings/Q048-L08_2024.jpg","contrast":"5.68","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":61.0,"angle":14.2,"flank":10.0,"polarity":1.0},{"id":"Q020-L01","title":"Zapuntel sector · Molat","status":"Undated projection","note":"A persistent pale tongue extends offshore. The dark sides and irregular tip are compatible with changes in rock, sand or vegetation. No verified wall fabric.","link":"","env":"sand / algae","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q020-L01_2011.jpg","contrast":"12.56","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q020-L01_2014-16.jpg","contrast":"27.32","positive":"0.976","surpassed":"0"},{"series":"2018","file":"crossings/Q020-L01_2018.jpg","contrast":"21.36","positive":"0.902","surpassed":"0"},{"series":"2022","file":"crossings/Q020-L01_2022.jpg","contrast":"20.56","positive":"0.902","surpassed":"0"},{"series":"2024","file":"crossings/Q020-L01_2024.jpg","contrast":"42.92","positive":"0.927","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":53.3,"angle":171.86,"flank":12.5,"polarity":1.0},{"id":"Q015-L11","title":"Škarda","status":"Undated edge","note":"All five products favour the narrow dark feature. It follows a change in substrate in a cove with mapped algae. There is no dated material.","link":"","env":"algae","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q015-L11_2011.jpg","contrast":"35.16","positive":"0.854","surpassed":"0"},{"series":"2014-16","file":"crossings/Q015-L11_2014-16.jpg","contrast":"21.44","positive":"0.854","surpassed":"0"},{"series":"2018","file":"crossings/Q015-L11_2018.jpg","contrast":"18.84","positive":"0.78","surpassed":"0"},{"series":"2022","file":"crossings/Q015-L11_2022.jpg","contrast":"13.76","positive":"0.78","surpassed":"0"},{"series":"2024","file":"crossings/Q015-L11_2024.jpg","contrast":"31.76","positive":"0.878","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":45.5,"angle":13.55,"flank":12.5,"polarity":-1.0},{"id":"Q006-L01","title":"Molat","status":"Variable visibility","note":"A light strip extends out from a pocket beach. The 2011 frame has heavy surface glare. Several other directions are competitive across products.","link":"","env":"sand","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q006-L01_2011.jpg","contrast":"0.64","positive":"0.561","surpassed":"4"},{"series":"2014-16","file":"crossings/Q006-L01_2014-16.jpg","contrast":"37.36","positive":"1.0","surpassed":"0"},{"series":"2018","file":"crossings/Q006-L01_2018.jpg","contrast":"18.4","positive":"1.0","surpassed":"1"},{"series":"2022","file":"crossings/Q006-L01_2022.jpg","contrast":"17.96","positive":"1.0","surpassed":"1"},{"series":"2024","file":"crossings/Q006-L01_2024.jpg","contrast":"27.32","positive":"1.0","surpassed":"1"}],"width":420.0,"u":134.0,"v":136.0,"length":50.2,"angle":92.65,"flank":12.5,"polarity":1.0},{"id":"Q012-L02","title":"Banjol · Rab","status":"Failed persistence","note":"A dark bend that is strong in 2024 reverses contrast in the earlier imagery.","link":"","env":"Cymodocea","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q012-L02_2011.jpg","contrast":"-4.04","positive":"0.317","surpassed":"1"},{"series":"2014-16","file":"crossings/Q012-L02_2014-16.jpg","contrast":"-0.04","positive":"0.488","surpassed":"3"},{"series":"2018","file":"crossings/Q012-L02_2018.jpg","contrast":"-2.68","positive":"0.024","surpassed":"8"},{"series":"2022","file":"crossings/Q012-L02_2022.jpg","contrast":"-1.36","positive":"0.0","surpassed":"8"},{"series":"2024","file":"crossings/Q012-L02_2024.jpg","contrast":"27.4","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":50.5,"angle":20.66,"flank":10.0,"polarity":-1.0},{"id":"Q025-L01","title":"Istria · Aquaculture","status":"False positive","note":"Circular pens and a line of equipment explain the 2024 response. Compare the earlier empty water.","link":"","env":"deeper sand","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q025-L01_2011.jpg","contrast":"-2.36","positive":"0.195","surpassed":"7"},{"series":"2014-16","file":"crossings/Q025-L01_2014-16.jpg","contrast":"-1.96","positive":"0.146","surpassed":"11"},{"series":"2018","file":"crossings/Q025-L01_2018.jpg","contrast":"-0.32","positive":"0.341","surpassed":"4"},{"series":"2022","file":"crossings/Q025-L01_2022.jpg","contrast":"-2.68","positive":"0.488","surpassed":"11"},{"series":"2024","file":"crossings/Q025-L01_2024.jpg","contrast":"38.12","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":116.2,"angle":37.02,"flank":5.0,"polarity":1.0},{"id":"Q058-L02","title":"Kvarner · Boat wake","status":"False positive","note":"The 2024 line follows a boat wake. In the other images its contrast disappears.","link":"","env":"Posidonia","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q058-L02_2011.jpg","contrast":"-0.64","positive":"0.317","surpassed":"7"},{"series":"2014-16","file":"crossings/Q058-L02_2014-16.jpg","contrast":"-0.32","positive":"0.22","surpassed":"7"},{"series":"2018","file":"crossings/Q058-L02_2018.jpg","contrast":"-0.32","positive":"0.244","surpassed":"6"},{"series":"2022","file":"crossings/Q058-L02_2022.jpg","contrast":"-0.36","positive":"0.146","surpassed":"9"},{"series":"2024","file":"crossings/Q058-L02_2024.jpg","contrast":"56.72","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":84.7,"angle":128.84,"flank":12.5,"polarity":1.0},{"id":"Q050-L01","title":"Kruščica reservoir","status":"Inland control","note":"The land-cover mask also accepts inland water. This detection is outside the marine search and has been excluded from the interpretation.","link":"","env":"Outside marine coverage","scale":"inland","near":"Excluded from coastal interpretation.","frames":[{"series":"2011","file":"crossings/Q050-L01_2011.jpg","contrast":"15.12","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q050-L01_2014-16.jpg","contrast":"-15.04","positive":"0.171","surpassed":"6"},{"series":"2018","file":"crossings/Q050-L01_2018.jpg","contrast":"-5.0","positive":"0.244","surpassed":"4"},{"series":"2022","file":"crossings/Q050-L01_2022.jpg","contrast":"8.8","positive":"1.0","surpassed":"0"},{"series":"2024","file":"crossings/Q050-L01_2024.jpg","contrast":"25.88","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":42.6,"angle":122.64,"flank":12.5,"polarity":1.0},{"id":"Q043-R03","title":"Q043 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Cymodocea","scale":"1:10000","near":"Camera record 114.0 m away · Cystoseira at 1 m · 30 m coordinate uncertainty.","frames":[{"series":"2011","file":"crossings/Q043-R03_2011.jpg","contrast":"9.95","positive":"0.861","surpassed":""},{"series":"2014-16","file":"crossings/Q043-R03_2014-16.jpg","contrast":"15.63","positive":"0.875","surpassed":""},{"series":"2018","file":"crossings/Q043-R03_2018.jpg","contrast":"7.04","positive":"0.833","surpassed":""},{"series":"2022","file":"crossings/Q043-R03_2022.jpg","contrast":"12.43","positive":"0.819","surpassed":""},{"series":"2024","file":"crossings/Q043-R03_2024.jpg","contrast":"17.23","positive":"0.944","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":25.0},{"id":"Q010-L01","title":"Q010 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"sand / algae / Posidonia","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q010-L01_2011.jpg","contrast":"15.04","positive":"1.0","surpassed":"0"},{"series":"2014-16","file":"crossings/Q010-L01_2014-16.jpg","contrast":"10.04","positive":"1.0","surpassed":"1"},{"series":"2018","file":"crossings/Q010-L01_2018.jpg","contrast":"14.44","positive":"0.951","surpassed":"1"},{"series":"2022","file":"crossings/Q010-L01_2022.jpg","contrast":"23.28","positive":"1.0","surpassed":"0"},{"series":"2024","file":"crossings/Q010-L01_2024.jpg","contrast":"39.36","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":57.2,"angle":50.7,"flank":12.5,"polarity":1.0},{"id":"Q015-L02","title":"Q015 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Posidonia","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q015-L02_2011.jpg","contrast":"47.04","positive":"0.927","surpassed":"0"},{"series":"2014-16","file":"crossings/Q015-L02_2014-16.jpg","contrast":"51.08","positive":"0.976","surpassed":"0"},{"series":"2018","file":"crossings/Q015-L02_2018.jpg","contrast":"43.76","positive":"0.902","surpassed":"0"},{"series":"2022","file":"crossings/Q015-L02_2022.jpg","contrast":"33.36","positive":"0.927","surpassed":"1"},{"series":"2024","file":"crossings/Q015-L02_2024.jpg","contrast":"77.96","positive":"1.0","surpassed":"0"}],"width":420.0,"u":134.0,"v":136.0,"length":67.4,"angle":178.04,"flank":10.0,"polarity":1.0},{"id":"Q038-R09","title":"Q038 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"sand","scale":"1:25000","near":"Camera record 50.9 m away · Cystoseira at 4,5 m · 30 m coordinate uncertainty.","frames":[{"series":"2011","file":"crossings/Q038-R09_2011.jpg","contrast":"1.13","positive":"0.556","surpassed":""},{"series":"2014-16","file":"crossings/Q038-R09_2014-16.jpg","contrast":"0.14","positive":"0.542","surpassed":""},{"series":"2018","file":"crossings/Q038-R09_2018.jpg","contrast":"0.43","positive":"0.542","surpassed":""},{"series":"2022","file":"crossings/Q038-R09_2022.jpg","contrast":"2.76","positive":"0.806","surpassed":""},{"series":"2024","file":"crossings/Q038-R09_2024.jpg","contrast":"9.4","positive":"0.931","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":35.0},{"id":"Q048-R02","title":"Q048 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Cymodocea","scale":"1:25000","near":"Camera record 106.0 m away · Tethya aurantium at 5,35 m · 30 m coordinate uncertainty.","frames":[{"series":"2011","file":"crossings/Q048-R02_2011.jpg","contrast":"4.77","positive":"0.597","surpassed":""},{"series":"2014-16","file":"crossings/Q048-R02_2014-16.jpg","contrast":"3.25","positive":"0.833","surpassed":""},{"series":"2018","file":"crossings/Q048-R02_2018.jpg","contrast":"19.5","positive":"0.944","surpassed":""},{"series":"2022","file":"crossings/Q048-R02_2022.jpg","contrast":"13.05","positive":"0.903","surpassed":""},{"series":"2024","file":"crossings/Q048-R02_2024.jpg","contrast":"15.92","positive":"0.931","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":55.0},{"id":"Q062-R01","title":"Q062 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Posidonia / sand / algae","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q062-R01_2011.jpg","contrast":"40.97","positive":"1.0","surpassed":""},{"series":"2014-16","file":"crossings/Q062-R01_2014-16.jpg","contrast":"27.71","positive":"1.0","surpassed":""},{"series":"2018","file":"crossings/Q062-R01_2018.jpg","contrast":"33.76","positive":"1.0","surpassed":""},{"series":"2022","file":"crossings/Q062-R01_2022.jpg","contrast":"37.85","positive":"1.0","surpassed":""},{"series":"2024","file":"crossings/Q062-R01_2024.jpg","contrast":"48.13","positive":"1.0","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":25.0},{"id":"Q063-R01","title":"Q063 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Posidonia","scale":"1:10000","near":"","frames":[{"series":"2011","file":"crossings/Q063-R01_2011.jpg","contrast":"24.47","positive":"1.0","surpassed":""},{"series":"2014-16","file":"crossings/Q063-R01_2014-16.jpg","contrast":"-1.35","positive":"0.444","surpassed":""},{"series":"2018","file":"crossings/Q063-R01_2018.jpg","contrast":"11.54","positive":"0.944","surpassed":""},{"series":"2022","file":"crossings/Q063-R01_2022.jpg","contrast":"15.63","positive":"0.958","surpassed":""},{"series":"2024","file":"crossings/Q063-R01_2024.jpg","contrast":"15.63","positive":"0.944","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":45.0},{"id":"Q077-R08","title":"Q077 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"sand / algae","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q077-R08_2011.jpg","contrast":"67.43","positive":"1.0","surpassed":""},{"series":"2014-16","file":"crossings/Q077-R08_2014-16.jpg","contrast":"26.89","positive":"1.0","surpassed":""},{"series":"2018","file":"crossings/Q077-R08_2018.jpg","contrast":"29.26","positive":"1.0","surpassed":""},{"series":"2022","file":"crossings/Q077-R08_2022.jpg","contrast":"30.63","positive":"0.986","surpassed":""},{"series":"2024","file":"crossings/Q077-R08_2024.jpg","contrast":"37.66","positive":"1.0","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":25.0},{"id":"Q078-R02","title":"Q078 · Northern survey","status":"Exploratory mark","note":"This geometric fit has no established archaeological identity. Compare the surrounding seabed in full-frame view.","link":"","env":"Posidonia","scale":"1:25000","near":"","frames":[{"series":"2011","file":"crossings/Q078-R02_2011.jpg","contrast":"21.2","positive":"0.861","surpassed":""},{"series":"2014-16","file":"crossings/Q078-R02_2014-16.jpg","contrast":"9.82","positive":"0.847","surpassed":""},{"series":"2018","file":"crossings/Q078-R02_2018.jpg","contrast":"16.25","positive":"0.875","surpassed":""},{"series":"2022","file":"crossings/Q078-R02_2022.jpg","contrast":"19.87","positive":"0.958","surpassed":""},{"series":"2024","file":"crossings/Q078-R02_2024.jpg","contrast":"25.53","positive":"0.931","surpassed":""}],"width":420.0,"u":134.0,"v":136.0,"radius":25.0}], embedded=/*PHOTOS*/null;
+const $=id=>document.getElementById(id);
+const label=r=>r.series==='lidar'?'2022–23 · DOF LiDAR':r.series==='2014-16'?'2014–16':r.series;
+const picker=$('picker');
+cases.forEach((c,i)=>picker.add(new Option(c.title+'  ·  '+c.id,i)));
+let pos=0,c,dates=[];
+const panes=['First','Second'].map((word,i)=>{
+  const a=document.createElement('article');
+  a.innerHTML='<div class="frame"><div class="layer"><img><svg class="guide" aria-hidden="true"></svg></div><select aria-label="'+word+' photo series"></select><span class="compass">↑ N</span><div class="scale"><i></i>25 m</div></div><div class="meta"></div>';
+  document.querySelector('.pair').append(a);
+  a.querySelector('select').onchange=e=>{dates[i]=Number(e.target.value);render(i)};
+  return q=>a.querySelector(q);
+});
+const enabled=k=>$(k).getAttribute('aria-pressed')==='true';
+function render(i){
+ const el=panes[i],r=c.frames[dates[i]],f=el('.frame'),layer=el('.layer'),im=el('img');
+ el('select').value=dates[i];
+ if(im.dataset.file!==r.file){
+   im.dataset.file=r.file;im.src=embedded?embedded[r.file]:r.file;
+   im.alt=c.title+' in the '+label(r)+' orthophoto';
+ }
+ const full=enabled('full');
+ f.classList.toggle('full',full);
+ const wide=f.offsetWidth,high=f.offsetHeight;
+ const span=c.radius?Math.max(153,c.radius*3.6):Math.max(162,c.length*2.35);
+ const ratio=full?1:Math.max(1,c.width/span);
+ const px=wide*ratio/c.width;
+ const shift=(z,size)=>Math.min(0,Math.max(size-wide*ratio,size*.5-z*px));
+ layer.style.transform='translate('+shift(c.u,wide)+'px,'+shift(c.v,high)+'px) scale('+ratio+')';
+ layer.style.transformOrigin='top left';
+ const svg=el('.guide');
+ svg.setAttribute('viewBox','0 0 '+c.width+' '+c.width);
+ const attr=' vector-effect="non-scaling-stroke" stroke-width="0.75" fill="none" stroke="#ffe399" stroke-dasharray="4 3"';
+ const geom=c.radius?'<circle r="'+c.radius+'" '+attr+'/>':'<g transform="rotate('+c.angle+')"><path d="M'+(-c.length/2)+' 0h'+c.length+'" '+attr+'/><path d="M'+(-c.length/2)+' -3v6m'+c.length+' -6v6" stroke="#ffe399" stroke-width="0.75" vector-effect="non-scaling-stroke"/></g>';
+ svg.innerHTML=enabled('guide')?'<g transform="translate('+c.u+' '+c.v+')">'+geom+'</g>':'';
+ el('.scale i').style.width=(px*25)+'px';
+ const fit=c.radius?'Radius '+c.radius+' m':'Line '+c.length+' m';
+ const metric=c.radius?Math.round(100*r.positive)+'% of rays positive':'Rank '+(+r.surpassed+1)+' of 12';
+ el('.meta').innerHTML='<span>'+fit+'</span><span>Contrast <b>'+Number(r.contrast).toFixed(2)+'</b></span><span>'+metric+'</span>';
+}
+const both=()=>{render(0);render(1)};
+function choose(n){
+ pos=(n+cases.length)%cases.length;c=cases[pos];picker.value=pos;
+ $('number').textContent=(pos+1)+' / '+cases.length;
+ $('title').textContent=c.title;$('status').textContent=c.status;
+ $('note').textContent=c.note;$('link').style.display=c.link?'inline-block':'none';$('link').href=c.link;
+ $('hab').textContent=c.env+'  ·  '+c.scale;
+ $('camera').textContent=c.near||'No nearby record within 150 m in the checked drop-camera dataset.';
+ const yrs=c.frames.map((r,j)=>r.series==='lidar'?-1:j).filter(j=>j>=0);
+ dates=[c.id==='cap'?2:0,yrs.at(-1)];
+ $('transect').hidden=c.id!=='K045-L05';
+ if(dates[0]===dates[1]) dates[1]=c.frames.length-1;
+ panes.forEach(el=>{
+  const sel=el('select');sel.replaceChildren();
+  c.frames.forEach((r,j)=>sel.add(new Option(label(r),j)));
+ });
+ $('rank').textContent=c.radius?'':'Rank';
+ document.querySelector('tbody').innerHTML=c.frames.map(r=>'<tr><td>'+label(r)+'</td><td>'+Number(r.contrast).toFixed(2)+'</td><td>'+Math.round(r.positive*100)+'%</td><td>'+(c.radius?'':(+r.surpassed+1)+' / 12')+'</td></tr>').join('');
+ if(location.hash.slice(1)!==c.id)history.replaceState(null,'','#'+c.id);
+ both();
+}
+$('prev').onclick=()=>choose(pos-1);$('next').onclick=()=>choose(pos+1);
+picker.onchange=()=>choose(Number(picker.value));
+$('swap').onclick=()=>{dates.reverse();both()};
+['guide','full'].forEach(id=>$(id).onclick=()=>{$(id).setAttribute('aria-pressed',String(!enabled(id)));both()});
+const go=()=>choose(Math.max(0,cases.findIndex(t=>t.id===location.hash.slice(1))));
+window.addEventListener('hashchange',go);window.addEventListener('resize',both);go();
+</script>
+</body>
+</html>

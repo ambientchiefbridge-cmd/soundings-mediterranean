@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Pokrivenik and the northern survey](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/crossings.html)** · [Hydrographic coverage and results](CROSSINGS.md) · [Measurements](data/crossings)
+
+Two nearby hydrographic records miss the Pokrivenik line. A June 2021 laser pass also falls short. The new survey tests 20 more marks, including an arc near the known Košljun crossing and a linear feature in the historic saltworks district of Privlački gaz. No new pre-1200 BCE site is confirmed.
+
 **[Before 1200 BCE · Croatia](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html)** · [Study and prior work](PREHISTORY.md) · [Data](data/prehistory)
 
 Compare 245 aerial photographs from 45 locations. The [Neviđane reference](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html#N) has a Neolithic radiocarbon date. At [Šunj](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/prehistory.html#K067-L04) a 110 m dark band recurs in seven photo products. Its origin and age remain unresolved. The search found no new site with a secure pre-1200 BCE date.
