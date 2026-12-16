@@ -1,5 +1,7 @@
 # Where could the Giens bowl have rested?
 
+[Follow-up on H12 with local videos, dive records and beach markers](CHANNELS.md)
+
 [Open the map](data/traces/giens.geojson) · [Examine the measurements](data/traces) · [Reproduce the tests](src/traces) · [Earlier regional survey](BANKS.md)
 
 **The position of the 1996 find remains unresolved.** The lead worth checking against the archive is H12, a patch of sand beside seagrass. A hydrographic survey measured roughly the reported depth there before the bowl was recovered. No artefact, habitation layer or building has been tied to H12. The older survey makes this a useful reference for comparing plans. It cannot identify the finder’s route.

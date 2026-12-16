@@ -1,0 +1,104 @@
+id,station,centre_m,spur_m,date,type,substrate,plants
+A,FR9301613_1602,30.78,8.55,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks,
+A,FR9301613_1603,52.54,6.32,23/05/2010,Lunette de Calpha,Matte morte,
+A,FR9301613_1599,75.4,91.78,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks larges,
+A,FR9301613_1600,106.6,110.87,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie
+A,FR9301613_1620,135.38,97.49,23/05/2010,Lunette de Calpha,Sable,Limite Herbier à posidonie franche
+A,FR9301613_1635,161.08,115.9,23/05/2010,Lunette de Calpha,Matte morte,
+A,FR9301613_1641,178.37,133.98,23/05/2010,Lunette de Calpha,Sable,Limite Herbier à posidonie franche
+A,FR9301613_1655,225.57,178.07,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks,
+A,FR9301613_1584,228.09,245.87,23/05/2010,Observation directe,,Cystoseira amentacea var. stricta de type 3
+A,FR9301613_1579,271.76,290.0,23/05/2010,Lunette de Calpha,,Herbier à posidonie
+A,FR9301613_1578,277.49,296.07,23/05/2010,Lunette de Calpha,Sable,
+A,FR9301613_1574,287.97,306.07,23/05/2010,Lunette de Calpha,Roche,
+B,FR9301996_745,53.7,59.44,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_742,65.94,70.59,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_744,71.21,76.93,03/06/2010,Lunette de calpha,Sable grossier,
+B,FR9301996_1031,78.78,19.49,03/06/2010,Observation directe,Roches médiolittorales et supra,
+B,FR9301996_741,80.18,83.62,03/06/2010,Lunette de calpha,Sable grossier avec ripple mark larges,
+B,FR9301996_740,100.23,101.77,03/06/2010,Lunette de calpha,Roche avec galets,
+B,FR9301996_746,114.36,120.89,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_743,117.28,122.56,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_747,119.55,127.5,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_748,140.22,148.22,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_751,141.03,153.18,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_750,147.91,158.77,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_749,151.9,161.32,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_739,164.44,107.49,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_738,166.01,108.23,03/06/2010,Lunette de calpha,Roche,Herbier posidonies 60%
+B,FR9301996_754,170.93,186.16,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_753,176.66,191.01,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_737,181.55,121.55,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_736,196.84,136.88,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_752,202.31,215.09,03/06/2010,Lunette de calpha,Roche avec galets,
+B,FR9301996_735,219.66,160.33,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_755,227.87,243.56,03/06/2010,Lunette de calpha,Roche,Limite herbier posidonies
+B,FR9301996_756,232.56,248.28,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_757,237.41,253.21,03/06/2010,Lunette de calpha,Roche,Limite herbier posidonies
+B,FR9301996_734,252.04,195.68,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_759,262.33,278.25,03/06/2010,Lunette de calpha,Tâche sable grossier,
+B,FR9301996_758,279.01,293.98,03/06/2010,Lunette de calpha,,Fin Cystoseira amentacea var.stricta type 4
+B,FR9301996_760,279.56,295.94,03/06/2010,Lunette de calpha,Roche,Limite herbier posidonies
+B,FR9301996_761,302.65,319.22,03/06/2010,Lunette de calpha,Roche,Limite herbier posidonies
+B,FR9301996_762,313.37,330.14,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_764,316.52,333.71,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_763,319.64,336.29,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_765,324.67,342.13,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_768,339.2,356.53,03/06/2010,Lunette de calpha,Sable grossier,
+B,FR9301996_769,348.6,365.83,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_766,352.53,369.4,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_767,362.94,379.57,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_770,373.04,389.96,03/06/2010,Lunette de calpha,Roche,
+B,FR9301996_771,392.98,410.44,03/06/2010,Lunette de calpha,,Limite herbier posidonies franche
+B,FR9301996_772,415.15,432.43,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_773,422.87,440.48,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+B,FR9301996_774,439.51,457.07,03/06/2010,Lunette de calpha,,Limite herbier posidonies
+C,FR9301995_036,221.76,206.82,02/06/2010,Transect plongeur audio tracté,matte morte,Limite inférieure posidonie
+C,FR9301995_038,264.43,241.14,02/06/2010,Transect plongeur audio tracté,détritique côtier,
+C,FR9301995_046,277.15,243.86,02/06/2010,Transect plongeur audio tracté,détritique côtier,
+C,FR9301995_056,287.53,240.55,02/06/2010,Transect plongeur audio tracté,matte morte,Limite inferieure Herbier à posidonie regressive
+C,FR9301995_057,289.17,241.63,02/06/2010,Transect plongeur audio tracté,,Herbier à posidonie
+C,FR9301995_047,296.5,259.31,02/06/2010,Transect plongeur audio tracté,détritique côtier,
+C,FR9301995_059,305.85,255.89,02/06/2010,Transect plongeur audio tracté,matte morte,Herbier à posidonie 100% de densite moyenne avec intermattes
+C,FR9301995_067,337.02,281.68,02/06/2010,Transect plongeur audio tracté,sable fin,Intermattes de posidonie
+C,FR9301995_073,371.53,313.75,02/06/2010,Transect plongeur audio tracté,sable,Herbier à posidonie 100% de plaine et de densité moyenne
+D,FR9301613_1624,60.38,12.01,23/05/2010,Lunette de Calpha,Roche,
+D,FR9301613_1621,67.62,7.67,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie
+D,FR9301613_1644,94.88,69.14,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie 70%
+D,FR9301613_1643,95.73,76.86,23/05/2010,Lunette de Calpha,Sable grossier,
+D,FR9301613_1637,100.19,99.02,23/05/2010,Lunette de Calpha,Sable grossier,
+D,FR9301613_1645,104.67,97.47,23/05/2010,Lunette de Calpha,Roche,
+D,FR9301613_1633,127.98,69.72,23/05/2010,Lunette de Calpha,Roche,
+D,FR9301613_1653,129.14,105.79,23/05/2010,Observation directe,,
+D,FR9301613_2659,149.12,159.86,21/05/2010,Transects plongeur audio,,Herbier à posidonie de plaine
+D,FR9301613_1648,151.5,91.56,23/05/2010,Lunette de Calpha,Matte morte,Herbier à posidonie 30%
+D,FR9301613_2658,165.84,175.58,21/05/2010,Transects plongeur audio,Sable grossier (tâche),Herbier à posidonie en collines
+D,FR9301613_1651,166.63,106.69,23/05/2010,Lunette de Calpha,Matte morte,Herbier à posidonie 30%
+D,FR9301613_1658,171.27,113.21,23/05/2010,Observation directe,,
+D,FR9301613_2656,182.76,201.78,21/05/2010,Transects plongeur audio,,Herbier à posidonie 100% de plaine
+D,FR9301613_1625,188.45,198.76,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie 70%
+D,FR9301613_2655,195.01,204.66,21/05/2010,Transects plongeur audio,Sable grossier,Herbier à posidonie
+D,FR9301613_1629,216.27,165.18,23/05/2010,Lunette de Calpha,,Herbier à posidonie
+D,FR9301613_1623,217.86,169.81,23/05/2010,Lunette de Calpha,Sable,
+D,FR9301613_2653,218.55,228.65,21/05/2010,Transects plongeur audio,,Herbier à posidonie 100% dense
+D,FR9301613_1639,221.4,167.07,23/05/2010,Lunette de Calpha,,Herbier à posidonie
+D,FR9301613_1640,278.95,226.68,23/05/2010,Lunette de Calpha,,Limite Herbier à posidonie
+D,FR9301613_1642,282.01,291.3,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks fines,
+D,FR9301613_1649,282.09,290.61,23/05/2010,Lunette de Calpha,Roche,Limite Herbier à posidonie franche
+D,FR9301613_1654,289.21,295.97,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie
+D,FR9301613_2645,290.67,303.08,21/05/2010,Transects plongeur audio,,Herbier à posidonie de plaine
+D,FR9301613_1652,298.06,305.6,23/05/2010,Lunette de Calpha,Sable,
+D,FR9301613_1619,327.61,282.59,23/05/2010,Lunette de Calpha,,Limite supérieure Herbier à posidonie
+D,FR9301613_2649,340.55,360.55,21/05/2010,Transects plongeur audio,,Herbier à posidonie dense de plaine
+E,FR9301613_1620,23.67,27.96,23/05/2010,Lunette de Calpha,Sable,Limite Herbier à posidonie franche
+E,FR9301613_1635,54.46,55.14,23/05/2010,Lunette de Calpha,Matte morte,
+E,FR9301613_1641,67.49,71.49,23/05/2010,Lunette de Calpha,Sable,Limite Herbier à posidonie franche
+E,FR9301613_1603,85.86,44.1,23/05/2010,Lunette de Calpha,Matte morte,
+E,FR9301613_1602,108.5,71.12,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks,
+E,FR9301613_1655,115.15,119.37,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks,
+E,FR9301613_1599,193.42,167.09,23/05/2010,Lunette de Calpha,Sable fin à ripple-marks larges,
+E,FR9301613_1600,214.61,169.54,23/05/2010,Lunette de Calpha,Roche,Herbier à posidonie
+E,FR9301613_1584,342.2,321.57,23/05/2010,Observation directe,,Cystoseira amentacea var. stricta de type 3
+E,FR9301613_1579,383.94,365.82,23/05/2010,Lunette de Calpha,,Herbier à posidonie
+E,FR9301613_1578,388.08,371.9,23/05/2010,Lunette de Calpha,Sable,
+E,FR9301613_1574,400.52,381.86,23/05/2010,Lunette de Calpha,Roche,

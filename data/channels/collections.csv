@@ -1,0 +1,4 @@
+key,records,sha256,url
+West,77,be57f62300fc12b36f1bfea2aceef6d0cdee2756975ceb70e79fde86a73cee50,https://wxs.ofb.fr/geoserver/habitat/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=habitat%3Aeco_med_n2000_dhff_fr9301613_observations_aamp_pt_3857&outputFormat=application%2Fjson&srsName=EPSG%3A2154&bbox=953200%2C6221580%2C956600%2C6224980%2CEPSG%3A2154
+inat,92,59a3d2f388f80183c8ec2cb01d044e748194142378429e7ce6cc15fa7d3b0afc,https://api.inaturalist.org/v1/observations?swlat=43.056&swlng=6.122&nelat=43.065&nelng=6.133&photos=true&per_page=200
+gbif,73,49d7c98a72da294e560f313867b4e308815a4aee524ef5d4cebdddba5d1bf05a,https://api.gbif.org/v1/occurrence/search?decimalLongitude=6.122%2C6.133&decimalLatitude=43.056%2C43.065&mediaType=StillImage&limit=300

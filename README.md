@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Was H12 filmed? Do any new seabed ridges run to shore?](CHANNELS.md)** · [Relief profiles](figures/channels/profiles.png) · [Measurements](data/channels) · [Reproduce](src/channels)
+
+Two beach markers help locate H12 in dive logs. The original findspot remains uncertain. Across another 53.04 km² of shallow seabed, five apparent connections to land warranted a closer look. At Cabuel the ridge fades near shore, and a 1980 dive study describes a natural shelf.
+
 **[Where could the Giens bowl have rested?](TRACES.md)** · [Open the map](data/traces/giens.geojson) · [Measurements](data/traces) · [Reproduce](src/traces)
 
 The 1997 report explains why the finder struggled to relocate the spot. Three historical depth surveys help test 27 possible sand hollows. A further 18.17 km² of new shallow seabed yielded no confirmed pre-1200 BCE settlement.

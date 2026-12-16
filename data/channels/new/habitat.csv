@@ -1,0 +1,22 @@
+id,site,tid,code,description,method,year,validation,fraction_disk,fraction_spur
+A,FR9301613,12156,1120-1,[Posidonia] beds,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.99,0.6435
+A,FR9301613,5676,1110-6,Mediterranean communities of well sorted fine sands,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique","2006/2008, 2009",NON,0.0044,0.0
+A,FR9301613,5893,1110-6,Mediterranean communities of well sorted fine sands,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique","2006/2008, 2009",NON,0.0021,0.0
+A,FR9301613,12115,1110-6,Mediterranean communities of well sorted fine sands,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.0036,0.0
+A,FR9301613,12196,Pas de correspondance,Facies of dead ''mattes'' of [Posidonia oceanica] without much epiflora,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.0,0.3565
+B,FR9301996,997,1120-1,[Posidonia] beds,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie bathymétrique","2009, 2007, 2007",NON,0.0221,0.0
+B,FR9301996,1179,1120-1,[Posidonia] beds,"Photo-interprétation, Extraction d'une donnée historique, Contour GPS","2009, 2007, 03/06/2010",OUI,0.3339,0.093
+B,FR9301996,1273,1120-1,[Posidonia] beds,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie bathymétrique, Interprétation d'imagerie sonar, Contour GPS","2009, 2007, 2007, 2007, 03/06/2010",OUI,0.0732,0.0
+B,FR9301996,1284,1120-1,[Posidonia] beds,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie bathymétrique, Interprétation d'imagerie sonar","2009, 2007, 2007, 2007",NON,0.0229,0.0
+B,FR9301996,1386,1120-1,[Posidonia] beds,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie sonar","2009, 2007, 2007",NON,0.4454,0.0
+B,FR9301996,2220,1170-13,Mediterranean and Pontic communities of infralittoral algae moderately exposed to wave action,"Photo-interprétation, Extraction d'une donnée historique, Contour GPS","2009, 2007, 03/06/2010",OUI,0.0,0.907
+B,FR9301996,2545,1170-13,Mediterranean and Pontic communities of infralittoral algae moderately exposed to wave action,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie bathymétrique, Interprétation d'imagerie sonar","2009, 2007, 2007, 2007",NON,0.0966,0.0
+B,FR9301996,2623,1170-13,Mediterranean and Pontic communities of infralittoral algae moderately exposed to wave action,"Photo-interprétation, Extraction d'une donnée historique, Interprétation d'imagerie sonar","2009, 2007, 2007",NON,0.0058,0.0
+D,FR9301613,6961,1110-7,Pas de correspondance,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique","2006/2008, 2009",NON,0.0019,0.0
+D,FR9301613,8790,1120-1,[Posidonia] beds,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique","2006/2008, 2009",NON,0.0,0.2554
+D,FR9301613,11723,1120-1,[Posidonia] beds,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 12/12/2012",OUI,0.9981,0.3972
+D,FR9301613,12057,1170-13,Mediterranean and Pontic communities of infralittoral algae moderately exposed to wave action,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.0,0.3474
+E,FR9301613,12156,1120-1,[Posidonia] beds,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.9446,0.8779
+E,FR9301613,11158,Pas de correspondance,Facies of dead ''mattes'' of [Posidonia oceanica] without much epiflora,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique","2006/2008, 2009",NON,0.0495,0.0
+E,FR9301613,12116,1110-6,Mediterranean communities of well sorted fine sands,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.0058,0.0873
+E,FR9301613,12196,Pas de correspondance,Facies of dead ''mattes'' of [Posidonia oceanica] without much epiflora,"Interprétation d'imagerie orthophotographique, Extraction d'une donnée historique, Contour GPS","2006/2008, 2009, 23/05/2010",OUI,0.0,0.0348
