@@ -101,6 +101,25 @@ def audit():
         im = cv2.imread(str(doc / "tiles" / (r["id"] + ".webp")))
         n = 161 if r["id"] == "L1" else 81
         assert im.shape == (n, n * (len(r["dates"]) + 1), 3), r["id"]
+    extra = rows("additional-tests.csv")
+    assert len(extra) == 400 and len({row["id"] for row in extra}) == 34
+    for r in web["items"]:
+        if not r.get("extra"):
+            continue
+        tests = [row for row in extra if row["id"] == r["id"]]
+        assert [
+            [
+                row["date"],
+                float(row["q"]) if row["q"] else None,
+                int(row["minimum_samples"]),
+            ]
+            for row in tests
+        ] == r["extra"]
+        im = cv2.imread(str(doc / "time" / (r["id"] + ".webp")))
+        assert im.shape == (81, 81 * len(tests), 3)
+        for row in tests:
+            assert bool(int(row["passed"])) == (float(row["q"] or 0) >= 8)
+    print(len(extra), "additional observations checked")
     print(len(ids), "entries checked")
 
 

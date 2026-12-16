@@ -1,4 +1,7 @@
 const sources={
+ quarry:["Russell · quarries","https://www.pure.ed.ac.uk/ws/portalfiles/portal/22121289/Stone_Quarries_Database_1.0.pdf#page=45"],
+ marble:["Thasos marble study","https://www.recercat.cat/bitstream/handle/2072/337437/53.81_Canteras.pdf?isAllowed=y&sequence=1#page=61"],
+ grass:["Habitat data","https://services7.arcgis.com/5pKbptIoe9eadvgQ/arcgis/rest/services/Posidonia_oceanica_2022/FeatureServer"],
  salt:["Fish processing study","https://books.openedition.org/pccj/pdf/1669#page=6"],
  mag:["Underwater study","https://www.archaeopress.com/Archaeopress/download/9781784918514#page=95"],
  ama:["University of Cyprus","https://www.ucy.ac.cy/marecyprium/case-studies/amathus-harbour/"],
@@ -34,9 +37,9 @@ const sources={
 const notes={
  M66:["Zarzis · Gergis","A 1906 report describes a possible jetty. Researchers later disputed an oil-storage interpretation of nearby basins. This fit lies 184 m from the town record and fails both older dates. No physical link to the report is established.","stone","salt"],
  M841:["Magydos","Inspect the dark arc enclosing paler water. Divers traced two breakwaters here, roughly 220 and 340 m long. This known harbour is a positive comparison. The dashed line shows the model fit.","mag"],
- M993:["Northern Cyprus","Two roughly parallel bands meet an angular edge on the right. The contrast holds at this bearing on both older dates and disappears at every tested rotation. Rock ledges or gaps in seagrass could produce the pattern. No exact historical match established."],
+ M993:["Northern Cyprus","Two roughly parallel bands meet an angular edge on the right. The contrast holds at this bearing on both older dates and disappears at every tested rotation. Rock ledges or gaps in seagrass could produce the pattern. Eight of 12 additional dates pass. The 1963 aerial mosaic stops short of the fit. Its age is unknown."],
  M425:["Capo Alfieri","A diagonal band breaks into patches. A local group preserved a 1996 diver’s report of two wreck assemblages south of the cape. The report went to the authorities. Its location is too broad to tie these pixels to either wreck.","cro","reef"],
- M1616:["Southern Attica","A dark line runs offshore and bends across the bay. A small working harbour is visible to the northeast. Check older charts for modern works before interpreting the angle."],
+ M1616:["Southern Attica","A dark line runs offshore and bends across the bay. A small working harbour is visible to the northeast. Nine of 27 edge samples cross mapped seagrass, an alternative explanation for some of the contrast.","grass"],
  M612:["Pointe Croisette","A pale streak crosses dark water south of the point. French orthophotography also shows it. The Lérins science council documents a subsea water line in this corridor. The exact route needs checking. Deprioritize this one.","cns"],
  M1107:["Pefki · Rhodes","A wedge with a straight edge stands out beside a small headland. Its edges merge into a larger mottled bed. Nearby M1339 and M1548 make a useful comparison."],
  M650:["Apollonia","The western basin passes in 2025 and fails both earlier tests. Look above and right of centre for Hammam Island. A 2026 paper flags unexamined rock cuttings on its north side. A basin there is only about one pixel wide. The fit is elsewhere.","apo"],
@@ -70,9 +73,9 @@ const notes={
  M536:["Sdot Yam coast","A string of clumps parallels the beach. Compare the nearby modern waterfront at M137. Both clear the time test."],
  M590:["Schinias · east","The fit follows a broken shore-parallel strip also seen at M1323. Coastal research describes seagrass formations here. A vegetation boundary is plausible.","sch"],
  M631:["Southern Istria · east","Mottled patches span the whole cove. The fitted edges continue beyond the overlay."],
- M716:["Thasos · west","The apparent corner dissolves into patchy dark water at the margin of the shallow shelf. Compare M809."],
- M809:["Thasos · east","The jagged band follows two small headlands. The water changes colour across a much longer stretch."],
- M849:["Costa Blanca · north","Several rocky-looking ribs run in the same direction. Compare M453 before interpreting one gap as an entrance."],
+ M716:["Papalimani · Thasos","All 17 dates pass. A separate quarry gazetteer places an ancient marble source 439 m away. A study discusses ship loading here. Finer imagery shows separated dark patches and two shore projections. There is no verified ancient quay at the fit.","quarry","marble"],
+ M809:["Thasos · east","The jagged band follows two small headlands. A third catalogue places the Glyfada quarry roughly 631 m away. Its connection with the colour change is unknown.","quarry","marble"],
+ M849:["Costa Blanca · north","Several dark ribs run in the same direction. All 27 edge samples overlap a mapped seagrass area. Compare M453 before interpreting one gap as an entrance.","grass"],
  M933:["Kaštela waterfront","Faint diagonal bands run offshore from a built-up coast. Check outfalls and beach works before assigning an age."],
  M944:["Famagusta coast","A weak streak runs along pale shallows. The point lies over 4 km from the nearest Salamis catalogue entry."],
  M1032:["Northeastern Sardinia","Dark patches encircle a pale shelf. Neither a straight wall nor a distinct opening is clear."],
@@ -88,5 +91,5 @@ const notes={
  M713:["Brijuni","A five-date repeat near a known harbour landscape. Its proximity is useful for comparison."],
  M756:["Cape Sounion","A repeat close to the catalogue point. The outline is a model fit and requires comparison with site plans."]
 };
-const paths=["M841","M993","M425","M1616","M612","M650","R3037.1","M302","L1","M522","M1107","R1908","R4007","R3935","R1234"];
-const archive=["M650","M66","R3037.1","L1","M425","M612","R4007","R4076","R3935","R1867","R1908","R1234","M590","M1482","M302","M841"];
+const paths=["M841","M716","M993","M425","M1616","M612","M650","R3037.1","M302","L1","M522","M1107","R1908","R4007","R3935","R1234"];
+const archive=["M650","M716","M66","R3037.1","L1","M425","M612","R4007","R4076","R3935","R1867","R1908","R1234","M590","M1482","M302","M841"];

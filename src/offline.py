@@ -13,9 +13,23 @@ imgs = {
     p.stem: base64.b64encode(p.read_bytes()).decode("ascii")
     for p in sorted((d / "tiles").glob("*.webp"))
 }
+more = {
+    p.stem: base64.b64encode(p.read_bytes()).decode("ascii")
+    for p in sorted((d / "time").glob("*.webp"))
+}
 for name in ["data.js", "notes.js", "atlas.js"]:
     s = read(name)
     if name == "atlas.js":
+        s = (
+            "const moreImages="
+            + json.dumps(more, separators=(",", ":"))
+            + ";\n"
+            + s.replace(
+                'const moreSrc=id=>"time/"+id+".webp";',
+                'const moreSrc=id=>"data:image/webp;base64,"+moreImages[id];',
+            )
+        )
+        assert "moreImages[id]" in s
         s = (
             "const images="
             + json.dumps(imgs, separators=(",", ":"))

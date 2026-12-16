@@ -1,5 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id), repo="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean";
+const moreSrc=id=>"time/"+id+".webp";
 const src=id=>"tiles/"+id+".webp";
 for(const [id,path] of Object.entries({git:"",paper:"/blob/main/FIELDNOTES.md",method:"/blob/main/METHODS.md",credit:"/blob/main/NOTICE.md",download:"/tree/main/data"}))$(id).href=repo+path;
 $("how").onclick=()=>$("help").showModal();$("close").onclick=()=>$("help").close();
@@ -46,11 +47,16 @@ canvas.onpointerup=e=>{if(mouse&&Math.hypot(e.clientX-mouse[0],e.clientY-mouse[1
 function link(text,url){const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent=text;return a}
 function showDay(i){
  day=i;const r=current,total=r.dates.length+1;
- $("scene").style.transform="translateX("+(-100*i/total)+"%)";
+ const j=i-total;
+ const display=j>=0?moreSrc(r.id):src(r.id);
+ if($("scene").getAttribute("src")!==display)$("scene").src=display;
+ $("scene").style.width=(j>=0?r.extra.length:total)*100+"%";
+ [...$("extra").children].forEach((el,k)=>{el.classList.toggle("active",k===j);el.setAttribute("aria-pressed",String(k===j))});
+ $("scene").style.transform="translateX("+(j>=0?-100*j/r.extra.length:-100*i/total)+"%)";
  [...$("dates").children].forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-pressed",String(j===i))});
- const s=r.scores?.[i];
- let t=!i?"2025 median · three scenes":r.dates[i-1];
- if(r.shape)t+=" · "+(i>=4&&r.samples[i-4]<7?"Too few water samples":s==null?"Weak or reversed edge":("Contrast "+s.toFixed(2)+(i>=4?(s>=8?" · pass":" · below 8"):"")));
+ const s=j>=0?r.extra[j][1]:r.scores?.[i];
+ let t=!i?"2025 median · three scenes":j>=0?r.extra[j][0]:r.dates[i-1];
+ if(r.shape)t+=" · "+(i>=4&&(j>=0?r.extra[j][2]:r.samples[i-4])<7?"Too few water samples":s==null?"Weak or reversed edge":("Contrast "+s.toFixed(2)+(i>=4?(s>=8?" · pass":" · below 8"):"")));
  $("status").textContent=t+" · 10 m/px";
 }
 function describe(r){
@@ -62,6 +68,12 @@ function describe(r){
  $("dates").replaceChildren();["Median",...r.dates].forEach((d,i)=>{const b=document.createElement("button");
  b.textContent=i?d.slice(8)+" "+["Jun","Jul","Aug","Sep","Oct"][+d.slice(5,7)-6]:d;
  const y=document.createElement("small");y.textContent=i?d.slice(0,4):"2025";b.append(y);b.onclick=()=>showDay(i);$("dates").append(b)});
+ $("timebox").hidden=!r.extra;$("timebox").open=false;$("extra").replaceChildren();
+ if(r.extra){
+  const n=r.extra.filter(d=>d[1]>=8).length, missing=r.extra.filter(d=>d[2]<7).length;
+  $("timehead").textContent="Extra dates · "+n+"/"+r.extra.length+" pass"+(missing?" · "+missing+" low coverage":"");
+  r.extra.forEach(([when,q,s],k)=>{const b=document.createElement("button");b.textContent=when;b.append(document.createElement("br"));let val=document.createElement(s<7?"small":q>=8?"span":"b");val.textContent=s<7?"—":q>=8?q.toFixed(1):"● "+(q==null?"weak":q.toFixed(1));b.append(val);b.onclick=()=>showDay(k+r.dates.length+1);$("extra").append(b)});
+ }
  showDay(0);
  $("note").textContent=notes[r.id]?.[1]||(r.shape?(r.five?"Both older scenes pass at the original position and bearing.":"The 2025 fit did not pass both older scenes.")+" Reefs, seagrass and modern structures can all give this pattern. The nearest catalogue entry is a distance reference only.":"The catalogue supplied the location. The image shows the surrounding coast. The screen may miss buried remains or features smaller than the template.");
  let detail=[];
@@ -72,6 +84,7 @@ function describe(r){
  $("details").replaceChildren(...detail.map(t=>{const div=document.createElement("div");div.textContent=t;return div}));
  const links=$("links");links.replaceChildren();
  for(const key of notes[r.id]?.slice(2)||[])links.append(link(...sources[key]));
+ if(r.extra)links.append(link("Follow-up ↗",repo+"/blob/main/FOLLOWUP.md"));
  if(r.port&&byId.has(r.port)){const a=link("See "+r.port,"#"+r.port);a.target="_self";links.append(a)}
  if(r.pid)links.append(link("Pleiades ↗","https://pleiades.stoa.org/places/"+r.pid));
  links.append(link("Satellite map ↗","https://www.google.com/maps/@?api=1&map_action=map&center="+r.lat+","+r.lon+"&zoom=17&basemap=satellite"));

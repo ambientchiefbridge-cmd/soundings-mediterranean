@@ -4,6 +4,8 @@
 
 These are leads from a targeted search of publications, local reports, museum and project sites, coastal ecology, civil engineering, diving pages and online discussions. None is a verified new site. A missing follow-up in this search is weak evidence. Unpublished field reports, local registers and the precise boundaries of older surveys matter. I found no documented case here in which lack of money alone established why work on a specific target stopped.
 
+See also the [six-year follow-up](FOLLOWUP.md) for 400 additional observations, a quarry gazetteer comparison and mapped seagrass checks.
+
 ## Strongest leads for archival research
 
 ### 1 · Apollonia, Libya — a defined gap in a recent field report

@@ -8,6 +8,7 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 ## Where to start
 
+* **[Papalimani, Thasos](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M716)** — the strongest repeat in a [400-observation follow-up](FOLLOWUP.md). A third catalogue places an ancient quarry nearby. No independent evidence dates the offshore pattern.
 * **[Magydos, Türkiye](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M841)** — turn off the outline and compare the five dates. The centre is 123 m from a documented ancient harbour. [Divers mapped two breakwaters here](https://www.archaeopress.com/Archaeopress/download/9781784918514#page=95).
 * **[Northern Cyprus](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M993)** — an unexplained pattern passes on five dates and at none of 23 alternative bearings in both older scenes. Compare it with [Cannes](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M612), where the same test also passes along a modern utility corridor.
 * **[Apollonia, Libya](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M650)** — a recent publication names particular features still awaiting direct examination. The 10 m imagery cannot resolve them. [Read the evidence trail](FIELDNOTES.md).
@@ -45,8 +46,13 @@ The last command downloads only the selected blocks for the Magydos window and w
 ```sh
 python src/replay.py --window 36-3-40-0-1
 python src/replay.py --iunca
+python src/longitudinal.py
+python src/habitat.py M1616 M849
+
 python src/offline.py scratch/Soundings-Atlas.html
 ```
+
+The optional longitudinal script downloads 281 additional window observations, about another gigabyte, and regenerates the follow-up table and strips. The habitat script queries a live service.
 
 For the full 387-window run, use `python src/replay.py --all`. Allow several GB of downloads, disk space and processing time. This also produces the globally spaced peaks. To recompute proximity and matched-water controls, supply `--ports AncientPorts.xlsx --gazetteer pleiades_gis_data.zip` with [the upstream datasets](NOTICE.md). Source updates can change the results. No raw catalogue download is needed for the detector or release audit.
 
@@ -54,4 +60,4 @@ The [CSV files and GeoJSON](data/) include weaker peaks, frozen scene manifests 
 
 ## Rights
 
-[CC0 1.0 Universal](LICENSE) applies to the original contributions. **Retain the [source credits and terms](NOTICE.md)** for included third-party materials. Contains modified Copernicus Sentinel data (2019, 2021, 2025) and, in the pilot, 2020–2025. Map by Natural Earth. Catalogue data by Arthur de Graauw et al. (CC BY 4.0), Pleiades contributors (CC BY 3.0) and pilot orthophotography by the Republic of Cyprus Department of Lands and Surveys (CC BY 4.0).
+[CC0 1.0 Universal](LICENSE) applies to the original contributions. **Retain the [source credits and terms](NOTICE.md)** for included third-party materials. Contains modified Copernicus Sentinel data (2018–2026) and, in the pilot, 2020–2025. Map by Natural Earth. Catalogue data by Arthur de Graauw et al. (CC BY 4.0), Pleiades contributors (CC BY 3.0) and pilot orthophotography by the Republic of Cyprus Department of Lands and Surveys (CC BY 4.0).
