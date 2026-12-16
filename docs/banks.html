@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soundings · The drowned lagoon</title>
+<style>
+:root{color-scheme:dark;--ink:#f9f4df;--pale:#accacc;--mint:#8aebd2;--gold:#ffc17a;--edge:#2a4651}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#071b25;font:16px/1.5 system-ui,sans-serif}
+a{color:var(--mint);text-underline-offset:4px}a:hover{color:white}main,header,footer{max-width:1230px;margin:auto;padding:0 clamp(16px,3vw,45px)}
+header,footer,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding-block:19px;border-bottom:1px solid var(--edge);font-size:14px}header a:first-child{font-size:19px;letter-spacing:.04em;text-decoration:none;font-weight:700}nav{justify-content:start;gap:20px}
+h1,h2{font:normal clamp(35px,4.3vw,61px)/1.09 Georgia,serif;margin:15px 0;letter-spacing:-.025em}
+h2{font-size:clamp(26px,2.8vw,41px);margin:9px 0 13px}p{margin:.55em 0}
+small,.small,footer{color:var(--pale);font-size:13px}footer{padding-block:18px;border-top:1px solid var(--edge);margin-top:26px;align-items:start}footer span{max-width:800px}
+.tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:var(--mint)}
+.intro{padding:22px 0 18px}.intro p{color:var(--pale);max-width:790px;margin:0}
+.grid{display:grid;grid-template-columns:minmax(340px,1fr) minmax(320px,.88fr);gap:clamp(18px,3vw,48px);align-items:start}
+select,button{border:1px solid #44646a;background:#0a2734;border-radius:6px;color:var(--ink);font:inherit;padding:9px 12px;cursor:pointer}
+button{font-size:14px}select{font-weight:600;max-width:100%;width:100%;margin-bottom:14px}
+button[aria-pressed=true]{color:#08252e;background:var(--mint);border-color:var(--mint)}
+button:hover{border-color:white}button:disabled{opacity:.35;cursor:default}
+#map{position:relative;aspect-ratio:1;width:100%;background:#0c2633;overflow:hidden;margin:12px 0 9px;border-radius:6px;cursor:crosshair}
+#map img,#guide{position:absolute;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#guide{filter:drop-shadow(0 1px 2px #05131d)}.scale{position:absolute;bottom:12px;left:14px;text-shadow:0 1px 3px #001;font-size:12px;font-weight:bold;color:white;text-align:center;border:2px solid white;border-top:none}
+.tools{display:flex;gap:6px;flex-wrap:wrap}.box{border:1px solid var(--edge);background:#0a232e;padding:17px;border-radius:9px;margin-top:18px}
+#position{color:var(--gold);font-variant-numeric:tabular-nums;font-size:13px}#profile{display:block;width:100%;margin:13px 0 8px;cursor:crosshair}
+input{width:100%;accent-color:var(--mint)}#evidence{color:var(--pale)}#take{padding-left:14px;border-left:2px solid var(--gold);margin:19px 0 12px}
+#marks{color:var(--gold);font-size:13px}#readout{font-variant-numeric:tabular-nums;color:var(--gold)}.coords{font-variant-numeric:tabular-nums}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.intro{padding-top:9px}nav{gap:13px}header{gap:8px}.box{padding:12px}select{padding:9px}h1{margin:8px 0}.grid section:nth-child(2){display:contents}.box{grid-row:2;margin-top:0}.note{grid-row:3}button{font-size:13px;padding:8px}}
+</style></head>
+<body>
+<header><a href="./">◉ &nbsp;Soundings</a><nav><a href="relief.html#1224_6048-20210331-001">Lavezzu ridge</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/BANKS.md">Field report ↗</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/tree/main/data/banks">Data ↗</a></nav></header>
+<main>
+<div class="intro"><div class="tag">Mainland France &nbsp; / &nbsp; 06 places</div><h1>The drowned lagoon</h1>
+<p>A late Neolithic bowl raised a question about a settlement off Giens. Explore the old shoreline and compare it with other features that can resemble construction. No new site is confirmed.</p></div>
+<div class="grid">
+<section>
+<select id="site" aria-label="Select a location"></select>
+<div class="tools"><button id="terrain">Shaded relief</button><button id="now">Current aerial</button><button id="old">1950–65</button></div>
+<div id="map"><img id="photo" alt=""><svg id="guide" aria-hidden="true"></svg><div id="scale" class="scale">100 m</div></div>
+<div id="marks"></div><p id="layerNote" class="small"></p>
+</section>
+<section>
+<div class="note"><div class="tag" id="kind"></div><h2 id="title"></h2>
+<p id="evidence"></p><p id="take"></p><a id="cite">Read the evidence ↗</a></div>
+<div class="box">
+<div class="row"><strong>West to east</strong><span id="position"></span></div>
+<svg id="profile" viewBox="0 0 480 180" role="img" aria-label="Ground elevation across the selected row"></svg>
+<div class="row"><label for="line" class="small">Move section south ↓</label><button id="reset">Reset section</button></div>
+<input id="line" type="range" min="0" step="1">
+<p id="readout"></p><div class="small">Tap the map to move the line or inspect the profile. Heights in metres relative to IGN69. The vertical scale is exaggerated. Gaps mean missing data.</div>
+</div>
+</section></div></main>
+<footer><span>Terrain derived from Litto3D® by Shom, IGN and partners. Aerial imagery © IGN France, Géoplateforme. Grid spacing 1 m. Profiles sample every 2 m. North is up. For research only. <a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/NOTICE.md">Sources and rights</a></span><a href="relief.html#podkujni">Podkujni survey →</a></footer>
+<script src="banks/frames.js"></script><script src="banks/viewer.js"></script>
+</body></html>

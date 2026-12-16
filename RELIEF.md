@@ -1,5 +1,7 @@
 # Podkujni and the ridge at Lavezzu
 
+[Follow-up on the data request, snorkeling films and field stations](BANKS.md#lavezzu-and-podkujni)
+
 [Move a cross-section across 12 ridges](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/relief.html) · [Podkujni overlay](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/relief.html#podkujni) · [Measurements](data/relief) · [Code](src/relief)
 
 **No new pre-1200 BCE archaeological site meets the requested 95% confidence threshold.** The most informative new observation is a measurable ridge across a narrow inlet at Cala della Chiesa on Lavezzu, Corsica. Two groups of laser returns show the same local rise. A natural rock outcrop remains plausible. At Podkujni the 2017 survey boundary contains the whole photographic feature, but the actual depth points remain unavailable.

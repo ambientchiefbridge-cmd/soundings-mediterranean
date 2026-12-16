@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[The drowned lagoon · Mainland France](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/banks.html)** · [Field report and Lavezzu footage](BANKS.md) · [Measurements](data/banks) · [Replay](src/banks)
+
+A Neolithic bowl led divers to search for a settlement off Giens. Explore the submerged ledge, three extraction pits, and repeat survey evidence from Agde. The new-area search covers 244 previously untested squares. No archaeological site is confirmed.
+
 **[Across the ridge · Podkujni and Corsica](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/relief.html)** · [Field report](RELIEF.md) · [Measurements](data/relief) · [Reproduce](src/relief)
 
 The whole Podkujni strip lies inside a documented survey. Its depths are still missing. In Corsica, move a section across 12 features from a new search of one-metre laser data. Two groups of returns support a real ridge at Lavezzu. The data do not establish construction or a date.
