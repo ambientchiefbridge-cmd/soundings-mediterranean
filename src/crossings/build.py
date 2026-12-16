@@ -39,7 +39,7 @@ notes = {
     "Q063-L02": (
         "Podkujni · Unije",
         "Survey overlap",
-        "A 2017 hydrographic survey footprint intersects the bright line. This is a coverage record. Its actual soundings were unavailable. A band of sand in the cove is plausible.",
+        "The entire dark strip lies inside the 2017 survey boundary. The depth points remain unavailable. The strip is visible in 2011, before the mooring plan.",
         "https://geoadriatic.hhi.hr/en/",
     ),
     "Q048-L08": (

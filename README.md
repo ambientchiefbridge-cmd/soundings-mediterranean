@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Across the ridge · Podkujni and Corsica](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/relief.html)** · [Field report](RELIEF.md) · [Measurements](data/relief) · [Reproduce](src/relief)
+
+The whole Podkujni strip lies inside a documented survey. Its depths are still missing. In Corsica, move a section across 12 features from a new search of one-metre laser data. Two groups of returns support a real ridge at Lavezzu. The data do not establish construction or a date.
+
 **[Pokrivenik and the northern survey](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/crossings.html)** · [Hydrographic coverage and results](CROSSINGS.md) · [Measurements](data/crossings)
 
 Two nearby hydrographic records miss the Pokrivenik line. A June 2021 laser pass also falls short. The new survey tests 20 more marks, including an arc near the known Košljun crossing and a linear feature in the historic saltworks district of Privlački gaz. No new pre-1200 BCE site is confirmed.
