@@ -1,5 +1,7 @@
 # Was H12 filmed? Do any new seabed ridges run to shore?
 
+[Follow-up with Cap Estel dive footage, four survey days at Cabuel and the new Corsica search](ARCS.md)
+
 [Watch the nearest named-beach lead](https://www.youtube.com/watch?v=k4AljeWPpes&t=26s) · [Inspect the measurements](data/channels) · [Reproduce the analysis](src/channels) · [Giens and the bowl](TRACES.md)
 
 **No footage located at H12 and no new site securely dated before about 1200 BCE.** The clearest new terrain observation is a ridge off Pointe de Cabuel. Original survey points resolve its middle section. The raised profile disappears near shore, and divers had described a rocky shelf in this area by 1980. A real ridge alone says little about who, if anyone, made it.

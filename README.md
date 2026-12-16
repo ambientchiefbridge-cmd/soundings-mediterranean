@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[A dive at Cap Estel and a 16-metre ring off Corsica](ARCS.md)** · [Corsican ring](figures/arcs/ring.png) · [Cabuel dive pins](figures/arcs/cabuel.png) · [Measurements](data/arcs) · [Reproduce](src/arcs)
+
+Four acquisition days confirm the raised middle of the Cabuel ridge. A new search across 32.40 km² of Corsican shallows finds a ring in two laser surveys. A gap in the seagrass offers a plausible explanation. No construction or date has been established.
+
 **[Was H12 filmed? Do any new seabed ridges run to shore?](CHANNELS.md)** · [Relief profiles](figures/channels/profiles.png) · [Measurements](data/channels) · [Reproduce](src/channels)
 
 Two beach markers help locate H12 in dive logs. The original findspot remains uncertain. Across another 53.04 km² of shallow seabed, five apparent connections to land warranted a closer look. At Cabuel the ridge fades near shore, and a 1980 dive study describes a natural shelf.
