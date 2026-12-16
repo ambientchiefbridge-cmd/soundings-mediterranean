@@ -85,6 +85,8 @@ function describe(r){
  const links=$("links");links.replaceChildren();
  for(const key of notes[r.id]?.slice(2)||[])links.append(link(...sources[key]));
  if(r.extra)links.append(link("Follow-up ↗",repo+"/blob/main/FOLLOWUP.md"));
+ if(["M536","M993","M944","M522","M404","R3037.1","R3092","R3091","R3469.1","M453","M849","M137","M911","M869","M302","M966","M1486","M1086","M1159","M1262","M1368","M1565","M1629","M235","M320","M365","M418","M459","M594","M595","M656","M768","M880","M901","M922","M931","R3057.3","R3458","R3467"].includes(r.id))links.append(link("Compare photographs ↗","https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html#"+r.id));
+ if(r.short)links.append(link("Finer imagery ↗","https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/imagery.html#"+r.id));
  if(r.port&&byId.has(r.port)){const a=link("See "+r.port,"#"+r.port);a.target="_self";links.append(a)}
  if(r.pid)links.append(link("Pleiades ↗","https://pleiades.stoa.org/places/"+r.pid));
  links.append(link("Satellite map ↗","https://www.google.com/maps/@?api=1&map_action=map&center="+r.lat+","+r.lon+"&zoom=17&basemap=satellite"));

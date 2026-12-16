@@ -2,6 +2,8 @@
 
 **No candidate reaches a defensible 95% confidence of being a previously undocumented ancient human structure.** The most persistent shape survived every acquired date. A separate historical gazetteer changed its archaeological context. Neither result dates the shape.
 
+**[The high-resolution follow-up](ARCHIVE.md)** compares declassified CORONA film, historical and recent aerial photography, finer satellite maps and an independent bathymetric chart. [Open the comparison viewer](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html).
+
 ## A second pass in six more years
 
 I held the 26 shortlisted fits and eight named comparisons fixed, added 400 observations from 257 distinct scene IDs in 24 windows, and inspected more detailed imagery for selected cases. Open **Extra dates** on [M716](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M716) or any shortlisted record to compare the new scenes. [Download all follow-up tests](data/additional-tests.csv).

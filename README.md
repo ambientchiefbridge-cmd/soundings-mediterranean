@@ -6,8 +6,12 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Compare historical and modern photographs](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html)** · [Results and limitations](ARCHIVE.md) · [Finer maps for all 26 leads](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/imagery.html)
+
 ## Where to start
 
+* **[La Fossa, Calp](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html#C1)** — compare four marks in 1956–57 with 22 other photographic products. The same lines appear in two versions of one flight. A local survey documented an unfinished search in the bay.
+* **[Sdot Yam](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html#M536)** — compare three CORONA dates, the modern fit and a 2013 depth chart. A local shoal may account for the bright white water.
 * **[Papalimani, Thasos](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M716)** — the strongest repeat in a [400-observation follow-up](FOLLOWUP.md). A third catalogue places an ancient quarry nearby. No independent evidence dates the offshore pattern.
 * **[Magydos, Türkiye](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M841)** — turn off the outline and compare the five dates. The centre is 123 m from a documented ancient harbour. [Divers mapped two breakwaters here](https://www.archaeopress.com/Archaeopress/download/9781784918514#page=95).
 * **[Northern Cyprus](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M993)** — an unexplained pattern passes on five dates and at none of 23 alternative bearings in both older scenes. Compare it with [Cannes](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/#M612), where the same test also passes along a modern utility corridor.
@@ -50,6 +54,8 @@ python src/longitudinal.py
 python src/habitat.py M1616 M849
 
 python src/offline.py scratch/Soundings-Atlas.html
+python src/archive.py
+python src/archive_offline.py scratch/Soundings-Archive.html
 ```
 
 The optional longitudinal script downloads 281 additional window observations, about another gigabyte, and regenerates the follow-up table and strips. The habitat script queries a live service.
@@ -59,5 +65,7 @@ For the full 387-window run, use `python src/replay.py --all`. Allow several GB 
 The [CSV files and GeoJSON](data/) include weaker peaks, frozen scene manifests and control counts. [The methods](METHODS.md) explain what can and cannot be inferred. For a correction, a dated image, engineering drawing, habitat map or primary publication is especially useful. Avoid posting sensitive artefact locations. Refer credible heritage concerns to the responsible authority.
 
 ## Rights
+
+The coastal archive includes CORONA crops credited to the Center for Advanced Spatial Technologies, University of Arkansas/U.S. Geological Survey (CC BY-SA 4.0), with aerial data from Generalitat Valenciana / ICV, Spain’s IGN / SCNE and Cyprus DLS (CC BY 4.0).
 
 [CC0 1.0 Universal](LICENSE) applies to the original contributions. **Retain the [source credits and terms](NOTICE.md)** for included third-party materials. Contains modified Copernicus Sentinel data (2018–2026) and, in the pilot, 2020–2025. Map by Natural Earth. Catalogue data by Arthur de Graauw et al. (CC BY 4.0), Pleiades contributors (CC BY 3.0) and pilot orthophotography by the Republic of Cyprus Department of Lands and Surveys (CC BY 4.0).

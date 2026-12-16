@@ -9,6 +9,10 @@ html = read("index.html").replace(
     'href="hunt.html"',
     'href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/hunt.html"',
 )
+html = html.replace(
+    'href="archive.html"',
+    'href="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/archive.html"',
+)
 imgs = {
     p.stem: base64.b64encode(p.read_bytes()).decode("ascii")
     for p in sorted((d / "tiles").glob("*.webp"))

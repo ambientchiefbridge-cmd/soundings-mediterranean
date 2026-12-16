@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soundings · The coastal archive</title>
+<style>
+:root{color-scheme:dark;--ink:#f9f3e5;--muted:#aec5c8;--green:#84e1ce;--line:#284955;--amber:#ffbb80;--box:#0d2b37}
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1260px);background:#071b25;color:var(--ink);font:15px/1.52 system-ui,sans-serif}
+header,nav,.bar,.tools,.foot,.meta,.subtitle{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+header,.foot,.meta,.subtitle{justify-content:space-between}header,footer{padding:18px 0;border-bottom:1px solid var(--line)}nav{gap:18px}a{color:var(--green);text-underline-offset:4px}a:hover{color:#fff}
+.brand{font:27px Georgia,serif;text-decoration:none;color:var(--ink)}.kicker{font:600 12px ui-monospace,Consolas,monospace;letter-spacing:1.5px;color:var(--green);text-transform:uppercase}
+h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(26px,3vw,38px)/1.18 Georgia,serif}h2{font-size:24px}
+.intro{display:grid;align-items:center;grid-template-columns:1fr auto;gap:12px;padding:20px 0 12px}.intro small{color:var(--muted);display:block;margin-top:5px}
+.bar{gap:6px;flex-wrap:nowrap;min-width:0}.bar select{max-width:350px}
+select,button{font:inherit;background:var(--box);padding:9px 12px;border-radius:6px;border:1px solid #355562;min-width:0;cursor:pointer}
+button:hover,select:hover{border-color:var(--green)}input{accent-color:var(--green);vertical-align:middle;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--amber)}
+.tools{font-size:14px;color:var(--muted);margin:14px 0}.tools label{white-space:nowrap}.tools b{font:500 13px ui-monospace,monospace;color:var(--green)}.tools input[type=range]{width:100px}.tools span{flex:1}
+#note{max-width:100ch;color:#dae7e6;min-height:46px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}figure{min-width:0}figure select{width:100%;border-radius:6px 6px 0 0;font-size:14px}
+canvas{display:block;width:100%;aspect-ratio:1;background:#041218;cursor:crosshair;touch-action:pan-y}.meta{margin-top:6px;font-size:13px;gap:6px}.meta span{color:var(--muted)}
+.foot{margin:16px 0 10px;border-block:1px solid var(--line);padding:13px 0;gap:12px}.foot span{font-size:13px;color:var(--muted)}#feature{color:var(--amber)}
+footer{font-size:13px;color:var(--muted);border:0;max-width:1150px;padding:6px 0 30px}footer p{margin:9px 0}footer b{color:var(--ink)}[hidden]{display:none!important}
+@media(max-width:840px){.intro{grid-template-columns:1fr}.bar select{max-width:100%;flex:1}.grid{gap:12px}.tools span{display:none}.tools{gap:9px}header,nav{gap:10px;font-size:13px}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.grid figure{max-width:490px;width:100%;margin:auto}.tools input[type=range]{width:78px}.intro{padding:13px 0 9px}.tools{font-size:13px}.meta{font-size:12px}.kicker{font-size:10px}body{font-size:14px}header{padding:12px 0}}
+</style></head>
+<body><header><div><a class="brand" href="index.html">Soundings</a> &nbsp; <span class="kicker">Coastal archive</span></div>
+<nav><a href="imagery.html">26 modern maps</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/ARCHIVE.md">Research notes ↗</a><a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/data/archive.csv">Image log ↗</a></nav></header>
+<main>
+<div class="intro"><div><h1 id="heading"></h1><small id="sub"></small></div>
+<div class="bar"><button id="prev" aria-label="Previous location">←</button><select id="place" aria-label="Location"></select><button id="next" aria-label="Next location">→</button></div></div>
+<p id="note" aria-live="polite"></p>
+<div class="tools"><label>Zoom <input id="zoom" type="range" min="1" max="6" step=".25" value="1"> <b id="factor">1×</b></label>
+<label>Brightness <input type="range" id="gain" min=".5" max="3.5" step=".1" value="1"></label>
+<label id="feature"><input id="trace" type="checkbox"> Mark 1956 lines</label>
+<button id="reset">Reset</button><span></span><small>Click either image to centre both views.</small></div>
+<div class="grid">
+<figure><select aria-label="First image" id="a"></select><canvas width="1152" height="1152" id="ca" aria-label="First aerial comparison"></canvas><figcaption class="meta" id="ma"></figcaption></figure>
+<figure><select aria-label="Second image" id="b"></select><canvas width="1152" height="1152" id="cb" aria-label="Second aerial comparison"></canvas><figcaption class="meta" id="mb"></figcaption></figure>
+</div>
+<div class="foot"><nav><a id="atlas">Original fit ↗</a><a id="modern" target="_blank" rel="noopener">Modern map ↗</a><a id="paper" target="_blank" rel="noopener">Local source ↗</a></nav><span>51 locations · 167 archive images · No confirmed new site</span></div>
+</main>
+<footer><p><b>Reading the comparison</b> &nbsp; North or grid north is up. Scale bars are approximate. The two windows show the same nominal area. Registration can vary by tens of metres or more on historical film. Aerial mosaics may contain seams or blank areas. Grid spacing refers to the displayed data, which may be finer than the sensor can resolve. Dates identify flights or product series. Two cameras or mosaics from one flight count as one occasion.</p>
+<p><b>Credits</b> &nbsp; CORONA crops from the <a href="https://corona.cast.uark.edu/">Center for Advanced Spatial Technologies, University of Arkansas/U.S. Geological Survey</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped aerial products from Generalitat Valenciana / Institut Cartogràfic Valencià, Spain’s IGN / SCNE and the Republic of Cyprus Department of Lands and Surveys under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Contains modified Copernicus Sentinel data (2025). External map imagery stays with its providers. <a href="https://github.com/ambientchiefbridge-cmd/soundings-mediterranean/blob/main/NOTICE.md">Full credits and terms ↗</a></p></footer>
+<script src="plates.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), base="https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/", keys=Object.keys(cases);
+const fileURL=path=>path;
+const providers={CAST:'CORONA',IGN:'IGN',ICV:'Valencia',DLS:'Cyprus DLS',S2:'Sentinel-2'};
+let key,site,options,span,x=0,y=0;
+const panes=['a','b'], rendered={}, requests={};
+function opt(sel,title,val){sel.add(new Option(title,val))}
+keys.forEach(id=>opt($('place'),id+' · '+cases[id].title,id));
+const label=q=>q.date+' · '+providers[q.src]+' / '+q.layer+(q.nz<90?' · partial frame':'');
+function choose(){
+ key=keys.includes(location.hash.slice(1))?location.hash.slice(1):'C1';
+ site=cases[key]; $('place').value=key; $('heading').textContent=site.head;
+ $('note').textContent=site.note;
+ $('sub').textContent=key+'  /  '+site.title+'  ·  '+(keys.indexOf(key)+1)+' of '+keys.length;
+ $('atlas').hidden=!site.atlas;$('atlas').href=base+'#'+site.atlas;
+ $('atlas').textContent=site.atlas?.startsWith('M')?'Sentinel fit ↗':'Atlas record ↗';
+ $('paper').hidden=!site.ref;$('paper').href=site.ref||'#';
+ $('modern').href=site.link;
+ $('feature').hidden=!site.lines.length;
+ options=site.plates.slice();span=options[0].span;
+ if(site.atlas===key)options.push({date:'2025',src:'S2',layer:'median · false colour',file:key+'.webp',span:810,grid:10,url:base+'#'+key,ref:'https://registry.opendata.aws/sentinel-2-l2a-cogs/'});
+ reset(false);
+ for(const id of panes){
+  const s=$(id);s.replaceChildren();options.forEach((q,i)=>opt(s,label(q),i));
+  s.selectedIndex=id==='a'?site.first:options.length-1;
+  if(id==='b'&&site.plates.some(q=>q.src==='DLS'))s.selectedIndex=site.plates.findIndex(q=>q.src==='DLS');
+  change(id);
+ }
+}
+function reset(run=true){x=y=0;$('zoom').value=key==='C1'?1.75:1;$('gain').value=1;$('trace').checked=false;$('factor').textContent=$('zoom').value+'×';if(run)drawAll()}
+function change(id){
+ const q=options[$(id).selectedIndex],img=new Image(),m=$('m'+id);
+ requests[id]=img;rendered[id]=null;m.textContent='Loading…';$('c'+id).setAttribute('aria-label',site.title+' · '+label(q));
+ $('c'+id).getContext('2d').clearRect(0,0,1152,1152);
+ img.onload=()=>{
+  if(requests[id]!==img)return;
+  rendered[id]={img,q};draw(id);
+  const note=document.createElement('span');note.textContent=q.grid+' m grid'+(q.nz<90?' · '+q.nz+'% nonzero':'');
+  m.replaceChildren(note);
+  for(const [title,url]of [[q.src==='CAST'?'Source TIFF ↗':'Source ↗',q.url],['Provider ↗',q.ref]]){
+   const a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener';m.append(a);
+  }
+ };
+ img.onerror=()=>{if(requests[id]===img)m.textContent='Image unavailable. Try another frame.'};
+ img.src=fileURL((q.src==='S2'?'tiles/':'plates/')+q.file);
+}
+function draw(id){
+ const z=rendered[id];if(!z)return;
+ const {q,img}=z, c=$('c'+id),g=c.getContext('2d'),w=c.width;
+ const px=w*+$('zoom').value/span,s=px*q.span,X=w/2-x*px-s/2,Y=w/2-y*px-s/2;
+ g.fillStyle='#04151c';g.fillRect(0,0,w,w);g.imageSmoothingEnabled=q.src!=='S2';
+ g.filter='brightness('+$('gain').value+')';
+ g.drawImage(img,0,0,q.src==='S2'?img.height:img.width,img.height,X,Y,s,s);
+ g.filter='none';
+ if($('trace').checked&&site.lines.length){
+  g.strokeStyle='#ffbc77';g.lineWidth=4;g.setLineDash([11,8]);
+  for(const [a,b]of site.lines){g.beginPath();g.moveTo(X+a[0]*s/1400,Y+a[1]*s/1400);g.lineTo(X+b[0]*s/1400,Y+b[1]*s/1400);g.stroke()}g.setLineDash([]);
+ }
+ const meters=[200,100,50,25,10,5].find(n=>n*px<=w*.245),L=meters*px;
+ g.fillStyle='#04151cc7';g.fillRect(18,w-105,L+44,87);g.fillStyle='#fff';g.fillRect(40,w-50,L,5);g.font='27px system-ui';g.textAlign='center';g.fillText(meters+' m',40+L/2,w-65);
+}
+function drawAll(){const n=+$('zoom').value;$('factor').textContent=n+'×';const lim=span*(1-1/n)/2; x=Math.max(-lim,Math.min(lim,x));y=Math.max(-lim,Math.min(lim,y));panes.forEach(draw)}
+panes.forEach(id=>{$(id).onchange=()=>change(id);$('c'+id).onclick=e=>{
+ const r=e.target.getBoundingClientRect(),extent=span/+$('zoom').value;
+ x+=((e.clientX-r.left)/r.width-.5)*extent;y+=((e.clientY-r.top)/r.height-.5)*extent;
+ if(+$('zoom').value===1)$('zoom').value=2;drawAll();
+}});
+for(const n of ['gain','trace','zoom'])$(n).oninput=drawAll;
+$('reset').onclick=()=>reset();$('place').onchange=e=>location.hash=e.target.value;
+$('next').onclick=()=>location.hash=keys[(keys.indexOf(key)+1)%keys.length];
+$('prev').onclick=()=>location.hash=keys[(keys.indexOf(key)+keys.length-1)%keys.length];
+window.addEventListener('hashchange',choose);choose();
+</script></body></html>
