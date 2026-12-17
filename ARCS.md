@@ -4,6 +4,8 @@
 
 **The new Corsican lead is a measurable ring in the seabed. Its age and origin remain open.** It appears in two 2018 laser surveys near the eastern side of the Gulf of Saint-Florent. A vegetation boundary provides a plausible explanation for its shape. At Pointe de Cabuel, a dive film shows the right kind of terrain, but I could not place the camera on the specific ridge. Neither feature qualifies as a newly established archaeological site older than about 1200 BCE.
 
+[Follow-up in Sardinia and France](TIDES.md) · [Fourteen more French aerial profiles](data/tides/french_profiles.csv)
+
 ## What the Cap Estel film shows
 
 [OCTOPUSSEA’s dive film](https://www.youtube.com/watch?v=jqa0VKi85aI) names Cap Estel, Èze, as the first dive and a wreck at Monaco as the second. [Local dive descriptions](https://zplongee.fr/spot/326/cap-estel-eze) identify Cap Estel with the headland at Pointe de Cabuel. The description gives a dive depth down to 32 m. It does not give the depth of each scene.

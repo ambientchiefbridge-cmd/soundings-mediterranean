@@ -1,0 +1,83 @@
+sample,phase,field,round,grade,edge,surface_cm2,rings,first_rel_BCE,last_rel_BCE,group,strict
+5,5a,Field_1,0,a,no,171.108192,119,1440,1322,103.3,0
+20,4a,Field_1,1,a,probably present / eroded,97.918114,48,1466,1419,103.1,0
+24,4a,Field_1,1,a,probably present / eroded,154.43307,57,1474,1418,103.1,0
+43,4a,Field_1,1,a,no,109.930359,48,1461,1414,103.1,0
+57,4a,Field_1,1,a,autumn/winter,127.888914,42,1463,1422,103.1,1
+62,4a,Field_1,1,a,spring/summer,128.784602,45,1459,1415,103.1,1
+73,5a,Field_1,1,a,no,167.184996,136,1426,1291,103.2,0
+93,5a,Field_1,1,a,probably present / eroded,273.162807,174,1476,1303,103.3,0
+107,4a,Field_1,1,a,present,73.960533,39,1454,1416,103.1,1
+109,4a,Field_1,1,a,spring/summer,81.007581,42,1438,1397,103.1,1
+111,4a,Field_1,1,a,autumn/winter,98.255935,48,1462,1415,103.1,1
+112,4a,Field_1,1,a,spring/summer,81.34582,50,1464,1415,103.1,1
+113,4a,Field_1,1,a,spring/summer,87.952462,46,1462,1417,103.1,1
+120,4a,Field_1,1,a,no,88.072135,52,1471,1420,103.1,0
+144,4a,Field_1,0,a,Spring,106.782758,53,1467,1415,103.1,0
+168,5a,Field_1,1,a,autumn/winter,75.536819,104,1391,1288,103.2,1
+170,5a,Field_1,1,a,autumn/winter,221.03429,121,1396,1276,103.2,1
+171,5a,Field_1,1,b,no,109.069695,115,1387,1273,,0
+178,4a,Field_1,1,a,autumn/winter,143.93146,67,1463,1397,103.1,1
+182,4a,Field_1,1,a,Spring,73.861325,49,1464,1416,103.1,1
+186,4a,Field_1,1,a,present,103.511228,68,1483,1416,103.1,1
+192,4a,Field_1,0,a,autumn/winter,53.452699,55,1471,1417,103.1,0
+193,4a,Field_1,1,a,probably present / eroded,117.8725,46,1461,1416,103.1,0
+201,5a,Field_1,1,a,autumn/winter,261.854927,104,1406,1303,103.2,1
+224,4a,Field_1,1,a,probably present / eroded,87.453888,45,1463,1419,103.1,0
+229,4a,Field_1,1,a,spring/summer,86.756055,46,1460,1415,103.1,1
+237,4a,Field_1,1,a,present,92.750105,65,1472,1408,103.1,1
+239,4a,Field_1,1,a,Spring,32.217312,44,1461,1418,103.1,1
+1011,5a,Field_1,0,a,autumn/winter,72,117,1391,1275,103.2,0
+1015,5a,Field_1,1,b,present,227,184,1459,1276,,0
+1022,4a,Field_1,1,a,spring/summer,79,40,1454,1415,103.1,1
+1023,4a,Field_1,1,a,autumn/winter,133,46,1466,1421,103.1,1
+1032,5a,Field_1,1,a,no,154,94,1393,1300,103.2,0
+1036,4a,Field_1,1,a,autumn/winter,177,68,1479,1412,103.1,1
+1039,4a,Field_1,1,a,present,64,41,1453,1413,103.1,1
+1086,4a,Field_1,1,a,Spring,65,39,1461,1423,103.1,1
+1103,4a,Field_1,1,a,spring/summer,57,40,1462,1423,103.1,1
+1110,5a,Field_1,1,b,spring/summer,143,152,1426,1275,,0
+1118,4a,Field_1,1,a,autumn/winter,79,37,1459,1423,103.1,1
+1122,4a,Field_1,1,a,autumn/winter,85,51,1462,1412,103.1,1
+1138,4a,Field_1,1,a,autumn/winter,64,47,1462,1416,103.1,1
+1153,4a,Field_1,1,a,Spring,71,43,1457,1415,103.1,1
+1169,4a,Field_1,1,a,Spring,95,50,1461,1412,103.1,1
+1177,4b,Field_1,1,a,autumn/winter,189,78,1440,1363,103.1,1
+1186,4a,Field_1,1,a,Spring,64,39,1461,1423,103.1,1
+1192,5a,Field_1,1,a,probably present / eroded,64,75,1344,1270,103.2,0
+1208,5a,Field_1,1,a,probably present / eroded,180,102,1391,1290,103.2,0
+1210,5a,Field_1,1,b,present,227,173,1446,1274,,0
+1211,5a,Field_1,1,a,autumn/winter,227,111,1385,1275,103.2,1
+1215,5a,Field_1,1,a,present,214,57,1369,1313,103.2,1
+1219,5a,Field_1,1,a,probably present / eroded,200,177,1450,1274,103.3,0
+1228,4a,Field_1,1,a,autumn/winter,104,73,1480,1408,103.1,1
+1232,4a,Field_1,1,a,Spring,143,53,1467,1415,103.1,1
+1241,4a,Field_1,1,a,probably present / eroded,72,31,1453,1423,103.1,0
+1249,4a,Field_1,1,a,Spring,33,31,1453,1423,103.1,1
+1259,4a,Field_1,1,a,Spring,79,55,1456,1402,103.1,1
+1268,5a,Field_1,1,b,probably present / eroded,177,146,1440,1295,,0
+1290,4a,Field_2,1,a,probably present / eroded,227,66,1459,1394,103.1,0
+1305,4a,Field_2,1,a,autumn/winter,44,37,1458,1422,103.1,0
+1312,4a,Field_2,1,a,Spring,44,42,1462,1421,103.1,0
+1319,5a,Field_2,1,a,autumn/winter,154,85,1371,1287,103.2,0
+1342,5a,Field_1,1,a,no,177,97,1422,1326,103.3,0
+1382,4a,Field_1,1,a,autumn/winter,64,54,1474,1421,103.1,1
+1383,4a,Field_1,1,a,spring/summer,64,40,1462,1423,103.1,1
+1386,4a,Field_1,1,a,spring/summer,50,32,1454,1423,103.1,1
+1388,4a,Field_1,1,a,spring/summer,64,38,1460,1423,103.1,1
+1400,4a,Field_1,1,a,autumn/winter,125,70,1466,1397,103.1,1
+1404,4a,Field_1,1,a,autumn/winter,110,55,1446,1392,103.1,1
+1411,5a,Field_1,1,a,no,284,131,1473,1343,103.3,0
+1421,5a,Field_1,1,a,present,201,127,1421,1295,103.3,1
+1424,4a,Field_2,1,a,spring/summer,64,41,1436,1396,103.1,0
+1449,4a,Field_1,1,a,spring/summer,64,64,1456,1393,103.1,1
+1458,5a,Field_1,1,a,Spring,201,106,1400,1295,103.2,1
+1467,4a,Field_1,1,a,spring/summer,64,51,1473,1423,103.1,1
+1470,4a,Field_1,1,a,spring/summer,64,40,1462,1423,103.1,1
+1472,4a,Field_1,1,a,spring/summer,79,36,1458,1423,103.1,1
+1475,4a,Field_1,1,a,spring/summer,95,78,1474,1397,103.1,1
+1482,5a,Field_1,1,a,autumn/winter,177,184,1458,1275,103.3,1
+1485,5a,Field_1,1,a,autumn/winter,227,55,1369,1315,103.2,1
+1495,5a,Field_1,1,a,no,177,91,1365,1275,103.2,0
+1511,5a,Field_1,1,a,autumn/winter,95,79,1365,1287,103.2,1
+1514,5a,Field_1,1,a,autumn/winter,154,89,1363,1275,103.2,1

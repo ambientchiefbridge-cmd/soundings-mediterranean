@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Punta Molentis and the Lake Ohrid oak piles](TIDES.md)** · [Paired profiles](figures/tides/pair.png) · [Oak comparison](figures/tides/oak.png) · [Data](data/tides) · [Reproduce](src/tides)
+
+Two bands off Sardinia recur in seven aerial series. Nearby rock follows almost the same direction. At a known inland settlement, a separate comparison finds larger oak piles in a later Bronze Age phase. Neither result establishes a newly discovered pre-1200 BCE settlement.
+
 **[A dive at Cap Estel and a 16-metre ring off Corsica](ARCS.md)** · [Corsican ring](figures/arcs/ring.png) · [Cabuel dive pins](figures/arcs/cabuel.png) · [Measurements](data/arcs) · [Reproduce](src/arcs)
 
 Four acquisition days confirm the raised middle of the Cabuel ridge. A new search across 32.40 km² of Corsican shallows finds a ring in two laser surveys. A gap in the seagrass offers a plausible explanation. No construction or date has been established.

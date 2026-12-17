@@ -1,0 +1,78 @@
+id,layer,within1500,distance_m,feature,name,kind
+S01_04,archeologici,0,,,,
+S03_01,archeologici,0,,,,
+S05_06,archeologici,0,,,,
+S01_04,paesaggistici,0,,,,
+S03_01,paesaggistici,0,,,,
+S05_06,paesaggistici,1,1032.92,rep2017_beni_paesaggistici.6279,TORRE DI CALA D'OLIVA,TORRE
+S16_16,archeologici,1,917.3,rep2017_beni_archeologici.153,RUDERI DI CENTRO ABITATO CON NECROPOLI - PORTO GIUNCO,ABITATO
+S16_16,paesaggistici,3,391.21,rep2017_beni_paesaggistici.6300,TORRE DI PORTO GIUNCO,TORRE
+S16_16,paesaggistici,3,957.25,rep2017_beni_paesaggistici.6303,TORRE DI CALA CATERINA,TORRE
+S16_16,paesaggistici,3,1427.34,rep2017_beni_paesaggistici.8195,INSEDIAMENTO,INSEDIAMENTO
+S36_03,archeologici,0,,,,
+S38_01,archeologici,0,,,,
+S39_01,archeologici,0,,,,
+S39_07,archeologici,0,,,,
+S40_01,archeologici,0,,,,
+S40_02,archeologici,0,,,,
+S42_05,archeologici,0,,,,
+S36_03,paesaggistici,0,,,,
+S38_01,paesaggistici,0,,,,
+S39_01,paesaggistici,2,266.31,rep2017_beni_paesaggistici.350,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S39_01,paesaggistici,2,921.4,rep2017_beni_paesaggistici.355,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S39_07,paesaggistici,3,210.38,rep2017_beni_paesaggistici.350,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S39_07,paesaggistici,3,889.03,rep2017_beni_paesaggistici.355,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S39_07,paesaggistici,3,1479.58,rep2017_beni_paesaggistici.349,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S40_01,paesaggistici,1,595.26,rep2017_beni_paesaggistici.349,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S40_02,paesaggistici,1,604.93,rep2017_beni_paesaggistici.349,FORTIFICAZIONE,CASTELLO FORTIFICAZIONI
+S42_05,paesaggistici,0,,,,
+S22_16,archeologici,0,,,,
+S23_03,archeologici,0,,,,
+S24_03,archeologici,0,,,,
+S26_01,archeologici,0,,,,
+S26_03,archeologici,0,,,,
+S26_07,archeologici,0,,,,
+S27_06,archeologici,0,,,,
+S27_10,archeologici,0,,,,
+S27_13,archeologici,0,,,,
+S28_05,archeologici,0,,,,
+S22_16,paesaggistici,0,,,,
+S23_03,paesaggistici,0,,,,
+S24_03,paesaggistici,0,,,,
+S26_01,paesaggistici,0,,,,
+S26_03,paesaggistici,0,,,,
+S26_07,paesaggistici,0,,,,
+S27_06,paesaggistici,0,,,,
+S27_10,paesaggistici,0,,,,
+S27_13,paesaggistici,0,,,,
+S28_05,paesaggistici,0,,,,
+S30_06,archeologici,0,,,,
+S30_07,archeologici,0,,,,
+S31_06,archeologici,0,,,,
+S34_01,archeologici,0,,,,
+S35_01,archeologici,1,1466.02,rep2017_beni_archeologici.37,NURAGHE S'OMU 'E S'ORCU,NURAGHE
+S30_P,archeologici,0,,,,
+S30_06,paesaggistici,2,432.17,rep2017_beni_paesaggistici.6955,NURAGHE LOCALITA' MOLENTIS,NURAGHE
+S30_06,paesaggistici,2,1141.63,rep2017_beni_paesaggistici.8424,INSEDIAMENTO,INSEDIAMENTO
+S30_07,paesaggistici,2,447.47,rep2017_beni_paesaggistici.6955,NURAGHE LOCALITA' MOLENTIS,NURAGHE
+S30_07,paesaggistici,2,1143.16,rep2017_beni_paesaggistici.8424,INSEDIAMENTO,INSEDIAMENTO
+S31_06,paesaggistici,0,,,,
+S34_01,paesaggistici,4,621.21,rep2017_beni_paesaggistici.7585,NURAGHE,NURAGHE
+S34_01,paesaggistici,4,1217.03,rep2017_beni_paesaggistici.8653,TOMBA DEI GIGANTI BAU S'ARENA,TOMBA DEI GIGANTI
+S34_01,paesaggistici,4,1258.34,rep2017_beni_paesaggistici.6620,TOMBA BAU S'ARENA,TOMBA DEI GIGANTI
+S34_01,paesaggistici,4,1460.71,rep2017_beni_paesaggistici.8256,INSEDIAMENTO SUSALEI,INSEDIAMENTO
+S35_01,paesaggistici,5,815.35,rep2017_beni_paesaggistici.7581,NURAGHE LOCALITA' SU CANNISONI,NURAGHE
+S35_01,paesaggistici,5,1131.8,rep2017_beni_paesaggistici.7580,NURAGHE MONTE TURNU,NURAGHE
+S35_01,paesaggistici,5,1466.43,rep2017_beni_paesaggistici.6937,NURAGHE S'OMU' E S'ORCU,NURAGHE
+S35_01,paesaggistici,5,1491.2,rep2017_beni_paesaggistici.6942,NURAGHE GIBE TRUTTIRI,NURAGHE
+S30_P,paesaggistici,5,435.96,rep2017_beni_paesaggistici.6955,NURAGHE LOCALITA' MOLENTIS,NURAGHE
+S30_P,paesaggistici,5,850.89,rep2017_beni_paesaggistici.8424,INSEDIAMENTO,INSEDIAMENTO
+S30_P,paesaggistici,5,1194.75,rep2017_beni_paesaggistici.8029,NURAGHE MANUNZAS,NURAGHE
+S30_P,paesaggistici,5,1355.8,rep2017_beni_paesaggistici.6504,NECROPOLI ACCU IS TRAIAS,NECROPOLI
+S10_03,archeologici,0,,,,
+S10_04,archeologici,0,,,,
+S11_F,archeologici,0,,,,
+S10_03,paesaggistici,0,,,,
+S10_04,paesaggistici,0,,,,
+S11_F,paesaggistici,2,663.18,rep2017_beni_paesaggistici.8252,INSEDIAMENTO BRUNCU TEULA,INSEDIAMENTO
+S11_F,paesaggistici,2,1199.8,rep2017_beni_paesaggistici.8253,INSEDIAMENTO,INSEDIAMENTO

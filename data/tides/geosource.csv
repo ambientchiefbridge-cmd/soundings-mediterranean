@@ -1,0 +1,2 @@
+url,items,feature_sha256
+https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dbu%3Ageologiaareali&srsName=EPSG%3A7791&bbox=545902%2C4329980%2C549502%2C4333580%2CEPSG%3A7791&outputFormat=application%2Fjson,62,28062ac187bc1d1f0c4326db295ed095562cb76e2be1d20230be0a524ef130b6
