@@ -1,0 +1,267 @@
+id,part,method,distance_m,source_id,taxon,depth,uncertainty_m,survey,sector,date,sample,unit
+J001,axis,diving,102343.6,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J001,axis,camera,7670.5,HRBIF-Anonymous2023e-001417,Cymodocea nodosa (Ucria) Asch.,"10,5 m",30,DDK_P04_20230614_IOR_NejJel_34,Sektor 5,2023-06-14,30.25154867,m
+J002,axis,diving,97030.2,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J002,axis,camera,4301.7,HRBIF-Anonymous2023e-000355,"Caulerpa cylindracea Sonder, 1845",9 m,30,DDK_P02_20220620_IOR_NejJel_14,Sektor 10,2022-06-20,8.332436029,m
+J003,axis,diving,81663.2,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J003,axis,camera,3888.5,HRBIF-Anonymous2023e-001402,"Cystoseira corniculata (Turner) Zanardini, 1841",8 m,30,DDK_P06_20230614_IOR_NejJel_08,Sektor 2,2023-06-14,44.6512886,m
+J004,axis,diving,81289.8,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J004,axis,camera,3784.8,HRBIF-Anonymous2023e-001392,"Cystoseira corniculata (Turner) Zanardini, 1841",9 m,30,DDK_P04_20230613_IOR_NejJel_53,Sektor 3,2023-06-13,48.11227386,m
+J005,axis,diving,58653.4,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J005,axis,camera,5696.7,HRBIF-Anonymous2023e-001193,"Cystoseira C.Agardh, 1820","6,5 m",30,DDK_P06_20230422_IOR_NejJel_16,Sektor 2,2023-04-22,5.552917112,m
+J006,axis,diving,55482.4,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J006,axis,camera,3452.8,HRBIF-Anonymous2023e-001378,Cymodocea nodosa (Ucria) Asch.,"4,15 m",30,DDK_P09_20230612_IOR_NejJel_33,Sektor 3,2023-06-12,43.82024231,m
+J007,axis,diving,53891.1,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J007,axis,camera,958.1,HRBIF-Anonymous2023e-001192,"Cystoseira C.Agardh, 1820",8 m,30,DDK_P06_20230420_IOR_NejJel_39,Sektor 2,2023-04-20,28.17744737,m
+J008,axis,diving,10168.8,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J008,axis,camera,791.6,HRBIF-Anonymous2023e-000622,"Axinella cannabina (Esper, 1794)","32,6 m",30,DDK_P16_20221012_IOR_CviIva_62,Sektor 4,2022-10-12,38.16271412,m
+J009,axis,diving,4218.8,HRBIF-Anonymous2023e-001593,"Eunicella cavolini (Koch, 1887)",,,RON_P16_20221012_IOR_ZulAnt_01,Sektor 5,2022-10-12,40.31632,m
+J009,axis,camera,230.3,HRBIF-Anonymous2023e-000474,"Axinella cannabina (Esper, 1794)","27,1 m",30,DDK_P17_20220922_HGI_KorBra_13,Sektor 4,2022-09-22,19.42273878,m
+J010,axis,diving,6131.8,HRBIF-Anonymous2023e-001594,"Axinella cannabina (Esper, 1794)",,,RON_P16_20221012_IOR_ZulAnt_02,Sektor 6,2022-10-12,14.75291,m
+J010,axis,camera,1427.7,HRBIF-Anonymous2023e-000457,"Cystoseira C.Agardh, 1820","25,4 m",30,DDK_P17_20220921_HGI_KorBra_04,Sektor 5,2022-09-21,71.39737902,m
+J011,axis,diving,8931.4,HRBIF-Anonymous2023e-001594,"Axinella cannabina (Esper, 1794)",,,RON_P16_20221012_IOR_ZulAnt_02,Sektor 6,2022-10-12,14.75291,m
+J011,axis,camera,3028.2,HRBIF-Anonymous2023e-000455,"Cystoseira C.Agardh, 1820",18 m,30,DDK_P17_20220920_HGI_KorBra_14,Sektor 3,2022-09-20,121.8938904,m
+J012,axis,diving,9196.7,HRBIF-Anonymous2023e-001594,"Axinella cannabina (Esper, 1794)",,,RON_P16_20221012_IOR_ZulAnt_02,Sektor 6,2022-10-12,14.75291,m
+J012,axis,camera,3402.5,HRBIF-Anonymous2023e-000455,"Cystoseira C.Agardh, 1820",18 m,30,DDK_P17_20220920_HGI_KorBra_14,Sektor 3,2022-09-20,121.8938904,m
+J013,axis,diving,13359.8,HRBIF-Anonymous2023e-001594,"Axinella cannabina (Esper, 1794)",,,RON_P16_20221012_IOR_ZulAnt_02,Sektor 6,2022-10-12,14.75291,m
+J013,axis,camera,297.3,HRBIF-Anonymous2023e-000534,"Cystoseira C.Agardh, 1820","2,25 m",30,DDK_P17_20221011_IOR_NejJel_53,Sektor 2,2022-10-11,8.711705596,m
+J014,axis,diving,18117.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J014,axis,camera,3786.1,HRBIF-Anonymous2023e-001089,"Axinella cannabina (Esper, 1794)",32 m,30,DDK_P17_20230221_IOR_ZulAnt_25,Sektor 4,2023-02-21,23.2654627,m
+J015,axis,diving,17333.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J015,axis,camera,3142.2,HRBIF-Anonymous2023e-001089,"Axinella cannabina (Esper, 1794)",32 m,30,DDK_P17_20230221_IOR_ZulAnt_25,Sektor 4,2023-02-21,23.2654627,m
+J016,axis,diving,15459.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J016,axis,camera,1944.2,HRBIF-Anonymous2023e-001089,"Axinella cannabina (Esper, 1794)",32 m,30,DDK_P17_20230221_IOR_ZulAnt_25,Sektor 4,2023-02-21,23.2654627,m
+J017,axis,diving,12950.5,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J017,axis,camera,2640.4,HRBIF-Anonymous2023e-001090,"Axinella cannabina (Esper, 1794)","33,5 m",30,DDK_P17_20230221_IOR_ZulAnt_31,Sektor 5,2023-02-21,44.10811497,m
+J018,axis,diving,10816.7,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J018,axis,camera,402.7,HRBIF-Anonymous2023e-001090,"Axinella cannabina (Esper, 1794)","33,5 m",30,DDK_P17_20230221_IOR_ZulAnt_31,Sektor 5,2023-02-21,44.10811497,m
+J019,axis,diving,21235.4,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J019,axis,camera,97.7,HRBIF-Anonymous2023e-001180,"Cladocora caespitosa (Linnaeus, 1767)","1,65 m",30,DDK_P16_20230324_IOR_NejJel_35,Sektor 2,2023-03-24,56.40345391,m
+J020,axis,diving,20783.1,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J020,axis,camera,1652.3,HRBIF-Anonymous2023e-001180,"Cladocora caespitosa (Linnaeus, 1767)","1,65 m",30,DDK_P16_20230324_IOR_NejJel_35,Sektor 2,2023-03-24,56.40345391,m
+J021,axis,diving,18458.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J021,axis,camera,2852.2,HRBIF-Anonymous2023e-001178,Cymodocea nodosa (Ucria) Asch.,"16,4 m",30,DDK_P16_20230324_IOR_NejJel_16,Sektor 6,2023-03-24,40.38903366,m
+J022,axis,diving,19002.4,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J022,axis,camera,1342.6,HRBIF-Anonymous2023e-001094,"Cystoseira C.Agardh, 1820","1,75 m",30,DDK_P16_20230222_IOR_NejJel_02,Sektor 2,2023-02-22,27.37059351,m
+J023,axis,diving,10525.2,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J023,axis,camera,3960.4,HRBIF-Anonymous2023e-001091,"Axinella cannabina (Esper, 1794)",42 m,30,DDK_P17_20230221_IOR_ZulAnt_33,Sektor 2,2023-02-21,34.97826104,m
+J024,axis,diving,19556.7,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J024,axis,camera,436.8,HRBIF-Anonymous2023e-001100,"Caulerpa cylindracea Sonder, 1845",5 m,30,DDK_P16_20230222_IOR_NejJel_09,Sektor 4,2023-02-22,60.6261242,m
+J025,axis,diving,18117.6,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J025,axis,camera,2044.0,HRBIF-Anonymous2023e-001100,"Caulerpa cylindracea Sonder, 1845",5 m,30,DDK_P16_20230222_IOR_NejJel_09,Sektor 4,2023-02-22,60.6261242,m
+J026,axis,diving,10628.7,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J026,axis,camera,3297.6,HRBIF-Anonymous2023e-001154,"Caulerpa cylindracea Sonder, 1845","16,65 m",30,DDK_P16_20230321_IOR_NejJel_22,Sektor 5,2023-03-21,39.77222144,m
+J027,axis,diving,10846.9,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J027,axis,camera,3954.8,HRBIF-Anonymous2023e-000681,"Caulerpa cylindracea Sonder, 1845",17 m,30,DDK_P18_20221010_IOR_NejJel_10,Sektor 5,2022-10-10,23.40522858,m
+J028,axis,diving,10139.8,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J028,axis,camera,3757.3,HRBIF-Anonymous2023e-000681,"Caulerpa cylindracea Sonder, 1845",17 m,30,DDK_P18_20221010_IOR_NejJel_10,Sektor 5,2022-10-10,23.40522858,m
+J029,axis,diving,6138.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J029,axis,camera,1502.4,HRBIF-Anonymous2023e-000527,"Axinella cannabina (Esper, 1794)","37,5 m",30,DDK_P17_20221011_IOR_NejJel_21,Sektor 4,2022-10-11,56.19232337,m
+J030,axis,diving,720.8,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J030,axis,camera,164.1,HRBIF-Anonymous2023e-000503,"Cystoseira C.Agardh, 1820","12,5 m",30,DDK_P17_20221011_IOR_CviIva_20,Sektor 3,2022-10-11,107.6306593,m
+J031,axis,diving,9004.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J031,axis,camera,2325.8,HRBIF-Anonymous2023e-000681,"Caulerpa cylindracea Sonder, 1845",17 m,30,DDK_P18_20221010_IOR_NejJel_10,Sektor 5,2022-10-10,23.40522858,m
+J032,axis,diving,8114.9,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J032,axis,camera,2073.0,HRBIF-Anonymous2023e-000527,"Axinella cannabina (Esper, 1794)","37,5 m",30,DDK_P17_20221011_IOR_NejJel_21,Sektor 4,2022-10-11,56.19232337,m
+J033,axis,diving,8339.3,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J033,axis,camera,2198.4,HRBIF-Anonymous2023e-000527,"Axinella cannabina (Esper, 1794)","37,5 m",30,DDK_P17_20221011_IOR_NejJel_21,Sektor 4,2022-10-11,56.19232337,m
+J034,axis,diving,20436.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J034,axis,camera,489.5,HRBIF-Anonymous2023e-001113,"Cladocora caespitosa (Linnaeus, 1767)","4,55 m",30,DDK_P16_20230222_IOR_NejJel_26,Sektor 3,2023-02-22,29.2985269,m
+J035,axis,diving,20390.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J035,axis,camera,9.9,HRBIF-Anonymous2023e-001113,"Cladocora caespitosa (Linnaeus, 1767)","4,55 m",30,DDK_P16_20230222_IOR_NejJel_26,Sektor 3,2023-02-22,29.2985269,m
+J036,axis,diving,15323.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J036,axis,camera,3308.0,HRBIF-Anonymous2023e-001134,"Cladocora caespitosa (Linnaeus, 1767)","4,8 m",30,DDK_P16_20230217_IOR_NejJel_21,Sektor 3,2023-02-17,13.99597106,m
+J037,axis,diving,15826.8,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J037,axis,camera,2752.6,HRBIF-Anonymous2023e-001134,"Cladocora caespitosa (Linnaeus, 1767)","4,8 m",30,DDK_P16_20230217_IOR_NejJel_21,Sektor 3,2023-02-17,13.99597106,m
+J038,axis,diving,17493.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J038,axis,camera,190.1,HRBIF-Anonymous2023e-001115,"Cladocora caespitosa (Linnaeus, 1767)","7,75 m",30,DDK_P19_20230222_IOR_NejJel_32,Sektor 4,2023-02-22,17.08063614,m
+J039,axis,diving,7022.0,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+J039,axis,camera,1508.1,HRBIF-Anonymous2023e-000453,"Axinella cannabina (Esper, 1794)",36 m,30,DDK_P17_20220923_HGI_KorBra_18,Sektor 4,2022-09-23,13.3021688,m
+J040,axis,diving,17138.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J040,axis,camera,237.4,HRBIF-Anonymous2023e-001115,"Cladocora caespitosa (Linnaeus, 1767)","7,75 m",30,DDK_P19_20230222_IOR_NejJel_32,Sektor 4,2023-02-22,17.08063614,m
+J041,axis,diving,17943.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J041,axis,camera,125.6,HRBIF-Anonymous2023e-001133,"Caulerpa cylindracea Sonder, 1845","3,75 m",30,DDK_P16_20230217_IOR_NejJel_19,Sektor 13,2023-02-17,26.910927,m
+J042,axis,diving,5698.2,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J042,axis,camera,712.7,HRBIF-Anonymous2023e-000694,"Caulerpa cylindracea Sonder, 1845","32,6 m",30,DDK_P17_20221011_IOR_CviIva_08,Sektor 4,2022-10-11,55.37719151,m
+J043,axis,diving,6300.9,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J043,axis,camera,120.4,HRBIF-Anonymous2023e-000694,"Caulerpa cylindracea Sonder, 1845","32,6 m",30,DDK_P17_20221011_IOR_CviIva_08,Sektor 4,2022-10-11,55.37719151,m
+J044,axis,diving,4286.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J044,axis,camera,443.7,HRBIF-Anonymous2023e-000619,"Caulerpa cylindracea Sonder, 1845",10 m,30,DDK_P18_20221010_IOR_NejJel_54,Sektor 8,2022-10-10,68.02781923,m
+J045,axis,diving,3964.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J045,axis,camera,255.9,HRBIF-Anonymous2023e-000619,"Caulerpa cylindracea Sonder, 1845",10 m,30,DDK_P18_20221010_IOR_NejJel_54,Sektor 8,2022-10-10,68.02781923,m
+J046,axis,diving,5720.1,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J046,axis,camera,289.2,HRBIF-Anonymous2023e-000693,"Caulerpa cylindracea Sonder, 1845","35,95 m",30,DDK_P17_20221011_IOR_CviIva_07,Sektor 6,2022-10-11,47.32015183,m
+J047,axis,diving,4051.1,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J047,axis,camera,344.8,HRBIF-Anonymous2023e-000619,"Caulerpa cylindracea Sonder, 1845",10 m,30,DDK_P18_20221010_IOR_NejJel_54,Sektor 8,2022-10-10,68.02781923,m
+J048,axis,diving,16332.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J048,axis,camera,1872.0,HRBIF-Anonymous2023e-001136,"Cladocora caespitosa (Linnaeus, 1767)","12,5 m",30,DDK_P16_20230217_IOR_NejJel_26,Sektor 3,2023-02-17,52.48990874,m
+J049,axis,diving,16331.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J049,axis,camera,1786.8,HRBIF-Anonymous2023e-001133,"Caulerpa cylindracea Sonder, 1845","3,75 m",30,DDK_P16_20230217_IOR_NejJel_19,Sektor 13,2023-02-17,26.910927,m
+J050,axis,diving,15757.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J050,axis,camera,1941.3,HRBIF-Anonymous2023e-001133,"Caulerpa cylindracea Sonder, 1845","3,75 m",30,DDK_P16_20230217_IOR_NejJel_19,Sektor 13,2023-02-17,26.910927,m
+J051,axis,diving,15241.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J051,axis,camera,1532.9,HRBIF-Anonymous2023e-001137,"Axinella cannabina (Esper, 1794)","28,75 m",30,DDK_P16_20230217_IOR_NejJel_27,Sektor 4,2023-02-17,27.70419199,m
+J052,axis,diving,15022.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J052,axis,camera,1186.1,HRBIF-Anonymous2023e-001136,"Cladocora caespitosa (Linnaeus, 1767)","12,5 m",30,DDK_P16_20230217_IOR_NejJel_26,Sektor 3,2023-02-17,52.48990874,m
+J053,axis,diving,4059.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J053,axis,camera,1876.1,HRBIF-Anonymous2023e-000619,"Caulerpa cylindracea Sonder, 1845",10 m,30,DDK_P18_20221010_IOR_NejJel_54,Sektor 8,2022-10-10,68.02781923,m
+J054,axis,diving,3512.2,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J054,axis,camera,1720.9,HRBIF-Anonymous2023e-000619,"Caulerpa cylindracea Sonder, 1845",10 m,30,DDK_P18_20221010_IOR_NejJel_54,Sektor 8,2022-10-10,68.02781923,m
+J055,axis,diving,3104.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J055,axis,camera,1856.6,HRBIF-Anonymous2023e-000617,"Axinella cannabina (Esper, 1794)",32 m,30,DDK_P18_20221010_IOR_NejJel_52,Sektor 7,2022-10-10,53.75894761,m
+J056,axis,diving,14801.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J056,axis,camera,298.7,HRBIF-Anonymous2023e-001136,"Cladocora caespitosa (Linnaeus, 1767)","12,5 m",30,DDK_P16_20230217_IOR_NejJel_26,Sektor 3,2023-02-17,52.48990874,m
+J057,axis,diving,4745.9,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J057,axis,camera,848.8,HRBIF-Anonymous2023e-000613,"Axinella cannabina (Esper, 1794)",33 m,30,DDK_P18_20221010_IOR_NejJel_47,Sektor 4,2022-10-10,26.39677608,m
+J058,axis,diving,6362.0,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J058,axis,camera,1918.6,HRBIF-Anonymous2023e-000610,Cymodocea nodosa (Ucria) Asch.,"14,5 m",30,DDK_P18_20221010_IOR_NejJel_41,Sektor 5,2022-10-10,31.20619349,m
+J059,axis,diving,8390.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J059,axis,camera,796.5,HRBIF-Anonymous2023e-000610,Cymodocea nodosa (Ucria) Asch.,"14,5 m",30,DDK_P18_20221010_IOR_NejJel_41,Sektor 5,2022-10-10,31.20619349,m
+J060,axis,diving,9739.4,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J060,axis,camera,1745.1,HRBIF-Anonymous2023e-000509,"Cystoseira C.Agardh, 1820",34 m,30,DDK_P18_20221010_IOR_CviIva_57,Sektor 1,2022-10-10,41.20110579,m
+J061,axis,diving,8717.7,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J061,axis,camera,2352.0,HRBIF-Anonymous2023e-000610,Cymodocea nodosa (Ucria) Asch.,"14,5 m",30,DDK_P18_20221010_IOR_NejJel_41,Sektor 5,2022-10-10,31.20619349,m
+J062,axis,diving,9651.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J062,axis,camera,2464.4,HRBIF-Anonymous2023e-000610,Cymodocea nodosa (Ucria) Asch.,"14,5 m",30,DDK_P18_20221010_IOR_NejJel_41,Sektor 5,2022-10-10,31.20619349,m
+J063,axis,diving,13088.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J063,axis,camera,1496.6,HRBIF-Anonymous2023e-000606,"Cystoseira C.Agardh, 1820",33 m,30,DDK_P18_20221010_IOR_NejJel_35,Sektor 8,2022-10-10,70.99841874,m
+J064,axis,diving,14876.6,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J064,axis,camera,2000.0,HRBIF-Anonymous2023e-000608,"Caulerpa cylindracea Sonder, 1845","37,5 m",30,DDK_P18_20221010_IOR_NejJel_37,Sektor 6,2022-10-10,31.22607896,m
+J065,axis,diving,14793.0,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J065,axis,camera,1695.0,HRBIF-Anonymous2023e-000608,"Caulerpa cylindracea Sonder, 1845","37,5 m",30,DDK_P18_20221010_IOR_NejJel_37,Sektor 6,2022-10-10,31.22607896,m
+J066,axis,diving,12435.7,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J066,axis,camera,943.3,HRBIF-Anonymous2023e-000604,"Cystoseira C.Agardh, 1820",20 m,30,DDK_P18_20221010_IOR_NejJel_35,Sektor 6,2022-10-10,8.931262201,m
+J067,axis,diving,13369.6,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J067,axis,camera,727.7,HRBIF-Anonymous2023e-000604,"Cystoseira C.Agardh, 1820",20 m,30,DDK_P18_20221010_IOR_NejJel_35,Sektor 6,2022-10-10,8.931262201,m
+J068,axis,diving,14147.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J068,axis,camera,706.6,HRBIF-Anonymous2023e-000608,"Caulerpa cylindracea Sonder, 1845","37,5 m",30,DDK_P18_20221010_IOR_NejJel_37,Sektor 6,2022-10-10,31.22607896,m
+J069,axis,diving,14619.0,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+J069,axis,camera,437.4,HRBIF-Anonymous2023e-000607,"Caulerpa cylindracea Sonder, 1845",41 m,30,DDK_P18_20221010_IOR_NejJel_36,Sektor 5,2022-10-10,12.06855635,m
+J070,axis,diving,719.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J070,axis,camera,1789.7,HRBIF-Anonymous2023e-000664,"Axinella cannabina (Esper, 1794)","27,75 m",30,DDK_P19_20221009_IOR_CviIva_32,Sektor 4,2022-10-09,13.61241834,m
+J071,axis,diving,9959.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J071,axis,camera,1192.7,HRBIF-Anonymous2023e-000657,"Caulerpa cylindracea Sonder, 1845",34 m,30,DDK_P18_20221009_IOR_CviIva_25,Sektor 6,2022-10-09,17.62055629,m
+J072,axis,diving,14544.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J072,axis,camera,404.1,HRBIF-Anonymous2023e-000679,"Caulerpa cylindracea Sonder, 1845","22,5 m",30,DDK_P18_20221009_IOR_NejJel_47,Sektor 11,2022-10-09,67.70056744,m
+J073,axis,diving,14104.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J073,axis,camera,474.9,HRBIF-Anonymous2023e-000679,"Caulerpa cylindracea Sonder, 1845","22,5 m",30,DDK_P18_20221009_IOR_NejJel_47,Sektor 11,2022-10-09,67.70056744,m
+J074,axis,diving,707.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J074,axis,camera,431.2,HRBIF-Anonymous2023e-000664,"Axinella cannabina (Esper, 1794)","27,75 m",30,DDK_P19_20221009_IOR_CviIva_32,Sektor 4,2022-10-09,13.61241834,m
+J075,axis,diving,12228.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J075,axis,camera,668.5,HRBIF-Anonymous2023e-000659,"Eunicella cavolini (Koch, 1887)",33 m,30,DDK_P18_20221009_IOR_CviIva_27,Sektor 4,2022-10-09,46.84035074,m
+J076,axis,diving,11909.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J076,axis,camera,906.0,HRBIF-Anonymous2023e-000658,"Caulerpa cylindracea Sonder, 1845","41,5 m",30,DDK_P18_20221009_IOR_CviIva_26,Sektor 5,2022-10-09,1.605268118,m
+J077,axis,diving,12026.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J077,axis,camera,1031.1,HRBIF-Anonymous2023e-000658,"Caulerpa cylindracea Sonder, 1845","41,5 m",30,DDK_P18_20221009_IOR_CviIva_26,Sektor 5,2022-10-09,1.605268118,m
+J078,axis,diving,7508.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J078,axis,camera,2154.7,HRBIF-Anonymous2023e-000653,"Axinella cannabina (Esper, 1794)",34 m,30,DDK_P18_20221009_IOR_CviIva_24,Sektor 4,2022-10-09,31.412345,m
+J079,axis,diving,10295.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J079,axis,camera,2724.9,HRBIF-Anonymous2023e-000653,"Axinella cannabina (Esper, 1794)",34 m,30,DDK_P18_20221009_IOR_CviIva_24,Sektor 4,2022-10-09,31.412345,m
+J080,axis,diving,9663.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J080,axis,camera,3159.7,HRBIF-Anonymous2023e-000601,"Caulerpa cylindracea Sonder, 1845","36,5 m",30,DDK_P22_20221009_IOR_NejJel_60,Sektor 5,2022-10-09,33.57558662,m
+J081,axis,diving,10708.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J081,axis,camera,3708.4,HRBIF-Anonymous2023e-000601,"Caulerpa cylindracea Sonder, 1845","36,5 m",30,DDK_P22_20221009_IOR_NejJel_60,Sektor 5,2022-10-09,33.57558662,m
+J082,axis,diving,23008.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J082,axis,camera,6843.4,HRBIF-Anonymous2023e-001062,"Cladocora caespitosa (Linnaeus, 1767)",12 m,30,DDK_P20_20230105_IOR_NejJel_22,Sektor 3,2023-01-05,22.687392,m
+J083,axis,diving,8673.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J083,axis,camera,1875.4,HRBIF-Anonymous2023e-001063,"Sargassum C.Agardh, 1820","13,6 m",30,DDK_P19_20230112_IOR_NejJel_04,Sektor 5,2023-01-12,90.89258837,m
+J084,axis,diving,7269.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J084,axis,camera,508.9,HRBIF-Anonymous2023e-001063,"Sargassum C.Agardh, 1820","13,6 m",30,DDK_P19_20230112_IOR_NejJel_04,Sektor 5,2023-01-12,90.89258837,m
+J085,axis,diving,6883.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J085,axis,camera,1240.7,HRBIF-Anonymous2023e-001141,"Caulerpa cylindracea Sonder, 1845",12 m,30,DDK_P19_20230217_IOR_NejJel_38,Sektor 3,2023-02-17,30.99810704,m
+J086,axis,diving,4634.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J086,axis,camera,953.7,HRBIF-Anonymous2023e-000652,"Sargassum C.Agardh, 1820","33,4 m",30,DDK_P19_20221009_IOR_CviIva_19,Sektor 5,2022-10-09,92.72712748,m
+J087,axis,diving,4964.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J087,axis,camera,374.1,HRBIF-Anonymous2023e-000652,"Sargassum C.Agardh, 1820","33,4 m",30,DDK_P19_20221009_IOR_CviIva_19,Sektor 5,2022-10-09,92.72712748,m
+J088,axis,diving,15254.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J088,axis,camera,576.7,HRBIF-Anonymous2023e-000644,"Caulerpa cylindracea Sonder, 1845","40,25 m",30,DDK_P19_20221009_IOR_CviIva_08,Sektor 4,2022-10-09,126.1187131,m
+J089,axis,diving,24686.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J089,axis,camera,1266.4,HRBIF-Anonymous2023e-000582,"Axinella cannabina (Esper, 1794)","18,8 m",30,DDK_P21_20221016_IOR_CviIva_04,Sektor 3,2022-10-16,48.43139694,m
+J090,axis,diving,19615.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J090,axis,camera,2506.4,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30,DDK_P19_20220923_IOR_NejJel_13,Sektor 6,2022-09-23,10.06116304,m
+J091,axis,diving,20299.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J091,axis,camera,2463.8,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30,DDK_P19_20220923_IOR_NejJel_13,Sektor 6,2022-09-23,10.06116304,m
+J092,axis,diving,26455.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J092,axis,camera,1316.2,HRBIF-Anonymous2023e-000587,"Caulerpa cylindracea Sonder, 1845","36,75 m",30,DDK_P21_20221016_IOR_CviIva_32,Sektor 6,2022-10-16,56.48740331,m
+J093,axis,diving,26027.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J093,axis,camera,855.7,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30,DDK_P21_20221016_IOR_CviIva_32,Sektor 5,2022-10-16,16.90428987,m
+J094,axis,diving,28276.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J094,axis,camera,2353.4,HRBIF-Anonymous2023e-000583,"Caulerpa cylindracea Sonder, 1845","26,5 m",30,DDK_P23_20221016_IOR_CviIva_09,Sektor 2,2022-10-16,210.6621145,m
+J095,axis,diving,42092.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J095,axis,camera,5343.2,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30,DDK_P24_20221016_IOR_CviIva_21,Sektor 4,2022-10-16,43.88171209,m
+J096,axis,diving,54213.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J096,axis,camera,308.3,HRBIF-Anonymous2023e-000494,"Axinella cannabina (Esper, 1794)","28,25 m",30,DDK_P24_20221027_IOR_NejJel_16,Sektor 6,2022-10-27,36.39167901,m
+J097,axis,diving,53988.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J097,axis,camera,1047.0,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30,DDK_P24_20221016_IOR_CviIva_50,Sektor 5,2022-10-16,31.45874268,m
+J098,axis,diving,49200.5,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J098,axis,camera,80.5,HRBIF-Anonymous2023e-000631,"Caulerpa cylindracea Sonder, 1845","18,3 m",30,DDK_P29_20221007_IOR_NejJel_54,Sektor 3,2022-10-07,230.5559343,m
+J099,axis,diving,49355.1,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J099,axis,camera,238.3,HRBIF-Anonymous2023e-000633,"Caulerpa cylindracea Sonder, 1845","38,75 m",30,DDK_P29_20221007_IOR_NejJel_56,Sektor 4,2022-10-07,108.2222795,m
+J100,axis,diving,49653.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J100,axis,camera,176.7,HRBIF-Anonymous2023e-000634,"Caulerpa cylindracea Sonder, 1845","36,5 m",30,DDK_P29_20221007_IOR_NejJel_58,Sektor 5,2022-10-07,29.35930437,m
+J101,axis,diving,45456.7,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J101,axis,camera,851.0,HRBIF-Anonymous2023e-001491,"Caulerpa cylindracea Sonder, 1845",36 m,30,DDK_P28_20230509_IOR_ZulAnt_62,Sektor 1,2023-05-09,29.77053452,m
+J102,axis,diving,36186.4,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J102,axis,camera,134.1,HRBIF-Anonymous2023e-000210,"Caulerpa cylindracea Sonder, 1845",28 m,30,DDK_P30_20220712_IOR_NejJel_20,Sektor 4,2022-07-12,66.49452572,m
+J103,axis,diving,36350.3,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J103,axis,camera,236.1,HRBIF-Anonymous2023e-000210,"Caulerpa cylindracea Sonder, 1845",28 m,30,DDK_P30_20220712_IOR_NejJel_20,Sektor 4,2022-07-12,66.49452572,m
+J104,axis,diving,38371.5,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J104,axis,camera,3088.2,HRBIF-Anonymous2023e-000210,"Caulerpa cylindracea Sonder, 1845",28 m,30,DDK_P30_20220712_IOR_NejJel_20,Sektor 4,2022-07-12,66.49452572,m
+J105,axis,diving,27972.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J105,axis,camera,177.5,HRBIF-Anonymous2023e-000175,"Caulerpa cylindracea Sonder, 1845","9,15 m",30,DDK_P32_20220711_IOR_NejJel_22,Sektor 2,2022-07-11,46.06219246,m
+J106,axis,diving,73942.4,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J106,axis,camera,304.1,HRBIF-Anonymous2023e-000260,"Caulerpa cylindracea Sonder, 1845","16,5 m",30,DDK_P32_20220716_IOR_NejJel_07,Sektor 2,2022-07-16,59.43304837,m
+J107,axis,diving,41240.0,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J107,axis,camera,60.1,HRBIF-Anonymous2023e-000780,"Caulerpa cylindracea Sonder, 1845",35 m,30,DDK_P33_20221005_IOR_NejJel_10,Sektor 2,2022-10-05,134.0009271,m
+J108,axis,diving,40825.8,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J108,axis,camera,482.5,HRBIF-Anonymous2023e-000780,"Caulerpa cylindracea Sonder, 1845",35 m,30,DDK_P33_20221005_IOR_NejJel_10,Sektor 2,2022-10-05,134.0009271,m
+J109,axis,diving,93984.6,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J109,axis,camera,860.3,HRBIF-Anonymous2023e-000710,"Caulerpa cylindracea Sonder, 1845",28 m,30,DDK_P34_20221004_IOR_NejJel_13,Sektor 5,2022-10-04,15.11300625,m
+J110,axis,diving,90813.7,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J110,axis,camera,158.6,HRBIF-Anonymous2023e-001562,"Sargassum C.Agardh, 1820","22,25 m",30,DDK_P34_20230412_IOR_CviIva_11,Sektor 3,2023-04-12,63.57020852,m
+J111,axis,diving,128777.3,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J111,axis,camera,244.8,HRBIF-Anonymous2023e-000049,Cymodocea nodosa (Ucria) Asch.,15 m,30,DDK_P35_20220628_IOR_NejJel_34,Sektor 4,2022-06-28,16.92190312,m
+J112,axis,diving,162626.8,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J112,axis,camera,557.3,HRBIF-Anonymous2023e-000012,Cymodocea nodosa (Ucria) Asch.,"5,7 m",30,DDK_P35_20220627_IOR_NejJel_07,Sektor 2,2022-06-27,14.32625861,m
+J113,axis,diving,163142.7,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,,RON_P33_20221006_IOR_ZulAnt_01,Sektor 2,2022-10-06,228.84504,m
+J113,axis,camera,606.4,HRBIF-Anonymous2023e-000009,"Cystoseira C.Agardh, 1820","15,85 m",30,DDK_P35_20220627_IOR_NejJel_05,Sektor 2,2022-06-27,80.16509105,m
+Pasman,axis,diving,17406.6,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+Pasman,axis,camera,1942.0,HRBIF-Anonymous2023e-001124,"Cystoseira C.Agardh, 1820","2,45 m",30,DDK_P16_20230222_IOR_NejJel_47,Sektor 2,2023-02-22,14.08048537,m
+Babuljas,axis,diving,20722.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+Babuljas,axis,camera,415.2,HRBIF-Anonymous2023e-001112,"Cystoseira C.Agardh, 1820","0,75 m",30,DDK_P16_20230222_IOR_NejJel_23,Sektor 4,2023-02-22,47.08334096,m
+Ricul,axis,diving,19945.4,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+Ricul,axis,camera,563.7,HRBIF-Anonymous2023e-001100,"Caulerpa cylindracea Sonder, 1845",5 m,30,DDK_P16_20230222_IOR_NejJel_09,Sektor 4,2023-02-22,60.6261242,m
+Galesnjak,axis,diving,19841.5,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+Galesnjak,axis,camera,333.3,HRBIF-Anonymous2023e-001100,"Caulerpa cylindracea Sonder, 1845",5 m,30,DDK_P16_20230222_IOR_NejJel_09,Sektor 4,2023-02-22,60.6261242,m
+J012,60/1,diving,9204.5,HRBIF-Anonymous2023e-001594,"Axinella cannabina (Esper, 1794)",,,RON_P16_20221012_IOR_ZulAnt_02,Sektor 6,2022-10-12,14.75291,m
+J012,60/1,camera,3375.0,HRBIF-Anonymous2023e-000455,"Cystoseira C.Agardh, 1820",18 m,30,DDK_P17_20220920_HGI_KorBra_14,Sektor 3,2022-09-20,121.8938904,m
+J034,60/1,diving,20522.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J034,60/1,camera,489.6,HRBIF-Anonymous2023e-001113,"Cladocora caespitosa (Linnaeus, 1767)","4,55 m",30,DDK_P16_20230222_IOR_NejJel_26,Sektor 3,2023-02-22,29.2985269,m
+J041,-60/1,diving,17997.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J041,-60/1,camera,73.2,HRBIF-Anonymous2023e-001133,"Caulerpa cylindracea Sonder, 1845","3,75 m",30,DDK_P16_20230217_IOR_NejJel_19,Sektor 13,2023-02-17,26.910927,m
+J041,-60/-1,diving,18014.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J041,-60/-1,camera,61.1,HRBIF-Anonymous2023e-001133,"Caulerpa cylindracea Sonder, 1845","3,75 m",30,DDK_P16_20230217_IOR_NejJel_19,Sektor 13,2023-02-17,26.910927,m
+J048,0/1,diving,16397.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J048,0/1,camera,1931.6,HRBIF-Anonymous2023e-001136,"Cladocora caespitosa (Linnaeus, 1767)","12,5 m",30,DDK_P16_20230217_IOR_NejJel_26,Sektor 3,2023-02-17,52.48990874,m
+J070,0/1,diving,749.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J070,0/1,camera,1836.6,HRBIF-Anonymous2023e-000664,"Axinella cannabina (Esper, 1794)","27,75 m",30,DDK_P19_20221009_IOR_CviIva_32,Sektor 4,2022-10-09,13.61241834,m
+J080,0/1,diving,9689.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J080,0/1,camera,3171.9,HRBIF-Anonymous2023e-000601,"Caulerpa cylindracea Sonder, 1845","36,5 m",30,DDK_P22_20221009_IOR_NejJel_60,Sektor 5,2022-10-09,33.57558662,m
+J082,60/-1,diving,22973.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J082,60/-1,camera,7020.0,HRBIF-Anonymous2023e-001062,"Cladocora caespitosa (Linnaeus, 1767)",12 m,30,DDK_P20_20230105_IOR_NejJel_22,Sektor 3,2023-01-05,22.687392,m
+J089,-120/1,diving,24788.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J089,-120/1,camera,1272.6,HRBIF-Anonymous2023e-000582,"Axinella cannabina (Esper, 1794)","18,8 m",30,DDK_P21_20221016_IOR_CviIva_04,Sektor 3,2022-10-16,48.43139694,m
+J092,120/1,diving,26536.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+J092,120/1,camera,1426.1,HRBIF-Anonymous2023e-000587,"Caulerpa cylindracea Sonder, 1845","36,75 m",30,DDK_P21_20221016_IOR_CviIva_32,Sektor 6,2022-10-16,56.48740331,m
+Pasman,0/1,diving,17552.6,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+Pasman,0/1,camera,1989.6,HRBIF-Anonymous2023e-001124,"Cystoseira C.Agardh, 1820","2,45 m",30,DDK_P16_20230222_IOR_NejJel_47,Sektor 2,2023-02-22,14.08048537,m
+Pasman,0/-1,diving,17542.1,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+Pasman,0/-1,camera,1975.5,HRBIF-Anonymous2023e-001124,"Cystoseira C.Agardh, 1820","2,45 m",30,DDK_P16_20230222_IOR_NejJel_47,Sektor 2,2023-02-22,14.08048537,m
+Pasman,-60/1,diving,17634.8,HRBIF-Anonymous2023e-001592,"Axinella cannabina (Esper, 1794)",,,RON_P17_20221011_IOR_ZulAnt_01,Sektor 2,2022-10-11,53.32896,m
+Pasman,-60/1,camera,1995.1,HRBIF-Anonymous2023e-001124,"Cystoseira C.Agardh, 1820","2,45 m",30,DDK_P16_20230222_IOR_NejJel_47,Sektor 2,2023-02-22,14.08048537,m
+Babuljas,0/1,diving,20784.4,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+Babuljas,0/1,camera,409.6,HRBIF-Anonymous2023e-001112,"Cystoseira C.Agardh, 1820","0,75 m",30,DDK_P16_20230222_IOR_NejJel_23,Sektor 4,2023-02-22,47.08334096,m
+Babuljas,0/-1,diving,20791.3,HRBIF-Anonymous2023e-001591,"Axinella cannabina (Esper, 1794)",,,RON_P18_20221010_IOR_ZulAnt_04,Sektor 4,2022-10-10,102.38323,m
+Babuljas,0/-1,camera,397.6,HRBIF-Anonymous2023e-001112,"Cystoseira C.Agardh, 1820","0,75 m",30,DDK_P16_20230222_IOR_NejJel_23,Sektor 4,2023-02-22,47.08334096,m
+Nozdra,arc centre,diving,9962.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,,RON_P19_20221009_IOR_ZulAnt_03,Sektor 3,2022-10-09,42.71364,m
+Nozdra,arc centre,camera,1129.4,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30,DDK_P19_20221009_IOR_CviIva_17,Sektor 4,2022-10-09,44.99645041,m

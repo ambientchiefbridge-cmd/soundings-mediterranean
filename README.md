@@ -8,6 +8,8 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[113 island crossings in Croatia](docs/reports/island-crossings.md)** · [Stipanac and Lagnići](figures/spans/crossings.png) · [Artina camera record](figures/spans/artina.png) · [Methods, controls and replay](src/spans)
+
 **[Vela Nozdra and 56 new coastal squares](docs/reports/nozdra-and-shoals.md)** · [Chain reach](figures/drift/nozdra.png) · [Known sites](figures/drift/calibration.png) · [Five-product check](figures/drift/detail.png) · [Reproduce](src/drift)
 
 The county’s equipment description limits what a single chain could have swept at Vela Nozdra. In southern Dalmatia, 15 strips repeat in five image products. Their origin and age remain unresolved.
