@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[A swimmer at Cala sa Figu and a 1905 drawing of Marceddì](TRAIL.md)** · [Location tests](figures/trail/locations.png) · [Video sources](data/trail/videos.csv) · [Reproduce](src/trail)
+
+A surface view from a snorkelling film fits rocks east of the original circles. On the opposite coast, a survey of 37 new squares tests an image anomaly against two sketches published in a study of a Roman villa. Three evenly spaced points complicate the identification.
+
 **[A missing vessel and three apparent rings at Capo Ferrato](CAPE.md)** · [Image comparison](figures/cape/figu.png) · [Measurements](data/cape) · [Reproduce](src/cape)
 
 A researcher reported examining a stone vessel from a submerged village. A new search of 55 coastal squares found a group off Cala sa Figu. Matching against exposed rocks weakens the case for three distinct structures. The report also revisits the Cala del Vino sightline using lidar at both tower locations.
