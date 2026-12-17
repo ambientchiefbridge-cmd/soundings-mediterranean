@@ -4,7 +4,13 @@
 
 A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
 
+[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence and the separate CC BY-SA material.
+
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+**[Mala Rina and an arc off Kaprije](docs/reports/central-dalmatia.md)** · [Image comparison](figures/shoals/survey.png) · [Mooring plans](figures/shoals/mooring.png) · [Measurements](data/shoals) · [Reproduce](src/shoals)
+
+A search of 50 new squares in central Dalmatia led back to a possible pier described in 2000. At Kaprije, the older of two published mooring boundaries crosses the fitted circle at its opening. Both leads remain inconclusive.
 
 **[A swimmer at Cala sa Figu and a 1905 drawing of Marceddì](TRAIL.md)** · [Location tests](figures/trail/locations.png) · [Video sources](data/trail/videos.csv) · [Reproduce](src/trail)
 

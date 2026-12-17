@@ -1,0 +1,3 @@
+id,series,sha256,url
+S11,TK25,6c9c44cd740cbcec101aefb1aad2be0366f3ce11af4ee06a17e0d60baf6fd740,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=431763%2C4830856%2C435763%2C4834856&width=1600&height=1600&format=image%2Fjpeg
+S07,TK25,072c73e63b0269b0f2e2d50fc2d000ce843d5b7e6c7ef0b70663d8ebdb1bde59,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=435461%2C4837400%2C439461%2C4841400&width=1600&height=1600&format=image%2Fjpeg

@@ -1,0 +1,511 @@
+id,method,metres,record,taxon,depth,uncertainty_m
+D02_01,diving,22902.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_02,diving,22928.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_03,diving,23501.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_04,diving,23586.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_05,diving,23895.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_06,diving,22898.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_07,diving,23156.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_08,diving,23540.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_09,diving,22986.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_10,diving,23153.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_01,diving,7899.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_02,diving,7939.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_03,diving,7937.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_04,diving,8586.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_05,diving,8013.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_06,diving,8533.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_07,diving,8509.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_08,diving,8508.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_09,diving,8011.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D03_10,diving,8442.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_01,diving,11847.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_02,diving,11890.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_03,diving,12313.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_04,diving,12273.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_05,diving,12690.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_06,diving,11928.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_07,diving,12065.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_08,diving,12673.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_09,diving,12004.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D04_10,diving,12246.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_01,diving,11971.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_02,diving,11596.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_03,diving,11966.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_04,diving,11437.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_05,diving,11422.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_06,diving,11463.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_07,diving,11482.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D05_08,diving,11571.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D06_01,diving,27159.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D06_02,diving,27152.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D06_03,diving,26882.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_01,diving,9942.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_02,diving,9225.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_03,diving,9718.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_04,diving,9767.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_05,diving,10124.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_06,diving,10033.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_07,diving,9777.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_08,diving,10022.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_09,diving,10036.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D07_10,diving,10125.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_01,diving,6325.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_02,diving,6255.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_03,diving,6328.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_04,diving,6129.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_05,diving,6608.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D09_06,diving,6224.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_01,diving,11187.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_02,diving,11075.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_03,diving,11247.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_04,diving,11085.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_05,diving,11098.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_06,diving,11483.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_07,diving,11035.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_08,diving,11368.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_09,diving,11238.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D11_10,diving,10780.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D12_01,diving,11403.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D13_01,diving,35036.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D13_02,diving,35277.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D13_03,diving,35225.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D13_04,diving,35677.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D13_05,diving,35691.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D14_01,diving,31439.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D14_02,diving,31423.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D14_03,diving,31415.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_01,diving,38890.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_02,diving,38935.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_03,diving,38865.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_04,diving,38956.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_05,diving,39223.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_06,diving,38859.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_07,diving,38921.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_08,diving,39315.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_09,diving,39200.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D16_10,diving,39309.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D17_01,diving,28577.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D17_02,diving,28538.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D19_01,diving,32464.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D19_02,diving,32715.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_01,diving,27982.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_02,diving,27493.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_03,diving,27823.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_04,diving,27423.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_05,diving,28056.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_06,diving,27912.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_07,diving,27785.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_08,diving,27957.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_09,diving,27557.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D20_10,diving,28018.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_01,diving,43560.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_02,diving,44485.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_03,diving,44031.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_04,diving,44205.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_05,diving,43831.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_06,diving,44482.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_07,diving,44003.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D21_08,diving,43962.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D22_01,diving,52343.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D22_02,diving,52602.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D22_03,diving,52426.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D22_04,diving,52840.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_01,diving,55200.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_02,diving,54971.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_03,diving,55254.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_04,diving,55256.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_05,diving,55268.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_06,diving,55422.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_07,diving,55049.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_08,diving,55105.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_09,diving,55163.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D23_10,diving,55218.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D24_01,diving,51507.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D24_02,diving,52125.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D25_01,diving,56642.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D25_02,diving,56971.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D25_03,diving,56461.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D25_04,diving,56910.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D25_05,diving,56448.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D27_01,diving,49824.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D27_02,diving,49798.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D27_03,diving,50109.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D27_04,diving,49863.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D27_05,diving,50154.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_01,diving,47568.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_02,diving,47545.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_03,diving,47451.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_04,diving,47529.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_05,diving,47417.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_06,diving,47488.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_07,diving,47527.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_08,diving,47503.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D28_09,diving,47421.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_01,diving,49708.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_02,diving,49655.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_03,diving,49542.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_04,diving,49651.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_05,diving,49723.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_06,diving,49527.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_07,diving,49661.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_08,diving,49599.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_09,diving,49863.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D29_10,diving,50039.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D31_01,diving,48453.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D31_02,diving,48820.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D31_03,diving,49111.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D31_04,diving,49337.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D31_05,diving,49283.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D32_01,diving,56631.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D32_02,diving,56507.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D33_01,diving,66713.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D33_02,diving,67584.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D34_01,diving,61642.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D34_02,diving,62043.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D34_03,diving,62003.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D34_04,diving,61857.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D34_05,diving,61933.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_01,diving,74174.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_02,diving,74227.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_03,diving,74676.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_04,diving,74280.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_05,diving,75010.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_06,diving,74188.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_07,diving,74720.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_08,diving,74174.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D35_09,diving,74315.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D36_01,diving,76725.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D36_02,diving,77308.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D38_01,diving,64044.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D38_02,diving,64089.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D38_03,diving,64055.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D38_04,diving,64107.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D38_05,diving,65130.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D39_01,diving,68723.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D39_02,diving,67597.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D39_03,diving,68671.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D39_04,diving,68594.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D39_05,diving,67738.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_01,diving,67135.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_02,diving,67174.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_03,diving,67181.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_04,diving,66965.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_05,diving,67107.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_06,diving,67156.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_07,diving,67165.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_08,diving,66890.2,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_09,diving,67313.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D40_10,diving,66893.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D41_01,diving,58757.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D41_02,diving,58724.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D41_03,diving,58314.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D41_04,diving,58296.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D41_05,diving,58556.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D42_01,diving,66873.3,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D42_02,diving,66906.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D42_03,diving,67146.6,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D43_01,diving,63639.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_02,diving,64345.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_03,diving,64243.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_04,diving,64313.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_05,diving,64326.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_06,diving,64354.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_07,diving,63769.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_08,diving,64298.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_09,diving,64336.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D43_10,diving,63474.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D44_01,diving,51414.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D44_02,diving,51975.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D44_03,diving,52163.8,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D45_01,diving,70416.2,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_02,diving,69599.2,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_03,diving,70437.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_04,diving,70177.4,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_05,diving,69554.5,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_06,diving,69645.8,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_07,diving,69912.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_08,diving,69811.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D45_09,diving,70402.8,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D46_01,diving,53588.9,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_02,diving,53473.7,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_03,diving,53248.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_04,diving,53703.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_05,diving,53459.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_06,diving,53514.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_07,diving,53761.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_08,diving,53628.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D46_09,diving,53648.6,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D47_01,diving,70605.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D47_02,diving,70316.8,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D47_03,diving,70528.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D48_01,diving,55459.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D48_02,diving,55698.1,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D48_03,diving,55586.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D48_04,diving,55632.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D49_01,diving,63945.0,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D49_02,diving,63324.5,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D49_03,diving,63291.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D49_04,diving,63487.4,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D50_01,diving,70453.7,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D50_02,diving,70410.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D50_03,diving,70580.0,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D50_04,diving,70539.3,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D50_05,diving,70568.2,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+D50_06,diving,70476.9,HRBIF-Anonymous2023e-001589,"Paramuricea clavata (Risso, 1827)",,
+O,diving,9962.3,HRBIF-Anonymous2023e-001590,"Axinella cannabina (Esper, 1794)",,
+D02_01,camera,1502.8,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_02,camera,1535.9,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_03,camera,2091.2,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_04,camera,2166.0,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_05,camera,1926.6,HRBIF-Anonymous2023e-000582,"Axinella cannabina (Esper, 1794)","18,8 m",30
+D02_06,camera,1488.1,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_07,camera,1773.5,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_08,camera,2135.7,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_09,camera,1590.2,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D02_10,camera,1759.9,HRBIF-Anonymous2023e-000409,"Caulerpa cylindracea Sonder, 1845","34,25 m",30
+D03_01,camera,1407.9,HRBIF-Anonymous2023e-000665,"Caulerpa cylindracea Sonder, 1845","32,05 m",30
+D03_02,camera,1407.4,HRBIF-Anonymous2023e-000665,"Caulerpa cylindracea Sonder, 1845","32,05 m",30
+D03_03,camera,1410.7,HRBIF-Anonymous2023e-000651,"Caulerpa cylindracea Sonder, 1845","2,05 m",30
+D03_04,camera,1611.7,HRBIF-Anonymous2023e-000665,"Caulerpa cylindracea Sonder, 1845","32,05 m",30
+D03_05,camera,1375.7,HRBIF-Anonymous2023e-000651,"Caulerpa cylindracea Sonder, 1845","2,05 m",30
+D03_06,camera,1570.8,HRBIF-Anonymous2023e-000665,"Caulerpa cylindracea Sonder, 1845","32,05 m",30
+D03_07,camera,1013.1,HRBIF-Anonymous2023e-000651,"Caulerpa cylindracea Sonder, 1845","2,05 m",30
+D03_08,camera,1098.4,HRBIF-Anonymous2023e-000651,"Caulerpa cylindracea Sonder, 1845","2,05 m",30
+D03_09,camera,1425.5,HRBIF-Anonymous2023e-000665,"Caulerpa cylindracea Sonder, 1845","32,05 m",30
+D03_10,camera,1165.6,HRBIF-Anonymous2023e-000651,"Caulerpa cylindracea Sonder, 1845","2,05 m",30
+D04_01,camera,989.5,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_02,camera,937.3,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_03,camera,583.8,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_04,camera,607.2,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_05,camera,530.2,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_06,camera,901.9,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_07,camera,784.4,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_08,camera,513.1,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_09,camera,833.0,HRBIF-Anonymous2023e-000637,"Caulerpa cylindracea Sonder, 1845","32,25 m",30
+D04_10,camera,558.0,HRBIF-Anonymous2023e-000638,"Caulerpa cylindracea Sonder, 1845","45,9 m",30
+D05_01,camera,2746.2,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_02,camera,2523.9,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_03,camera,2703.8,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_04,camera,2080.3,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_05,camera,1912.8,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_06,camera,2259.8,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_07,camera,2427.8,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D05_08,camera,2477.0,HRBIF-Anonymous2023e-000418,"Cystoseira C.Agardh, 1820",17 m,30
+D06_01,camera,603.8,HRBIF-Anonymous2023e-000406,"Cystoseira C.Agardh, 1820","2,7 m",30
+D06_02,camera,645.3,HRBIF-Anonymous2023e-000406,"Cystoseira C.Agardh, 1820","2,7 m",30
+D06_03,camera,860.1,HRBIF-Anonymous2023e-000406,"Cystoseira C.Agardh, 1820","2,7 m",30
+D07_01,camera,1073.5,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_02,camera,738.7,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_03,camera,1320.2,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_04,camera,1351.2,HRBIF-Anonymous2023e-000642,"Caulerpa cylindracea Sonder, 1845","39,7 m",30
+D07_05,camera,1102.4,HRBIF-Anonymous2023e-000670,"Caulerpa cylindracea Sonder, 1845","16,4 m",30
+D07_06,camera,1183.4,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_07,camera,1295.7,HRBIF-Anonymous2023e-000642,"Caulerpa cylindracea Sonder, 1845","39,7 m",30
+D07_08,camera,1207.7,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_09,camera,1115.7,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D07_10,camera,1280.5,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
+D09_01,camera,1097.3,HRBIF-Anonymous2023e-000647,"Cystoseira C.Agardh, 1820","11,75 m",30
+D09_02,camera,1025.6,HRBIF-Anonymous2023e-000647,"Cystoseira C.Agardh, 1820","11,75 m",30
+D09_03,camera,1070.9,HRBIF-Anonymous2023e-000647,"Cystoseira C.Agardh, 1820","11,75 m",30
+D09_04,camera,878.8,HRBIF-Anonymous2023e-000647,"Cystoseira C.Agardh, 1820","11,75 m",30
+D09_05,camera,1286.0,HRBIF-Anonymous2023e-000649,"Caulerpa cylindracea Sonder, 1845","42,5 m",30
+D09_06,camera,920.0,HRBIF-Anonymous2023e-000649,"Caulerpa cylindracea Sonder, 1845","42,5 m",30
+D11_01,camera,426.6,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_02,camera,150.5,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_03,camera,491.4,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_04,camera,140.7,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_05,camera,212.0,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_06,camera,641.7,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_07,camera,94.8,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_08,camera,556.3,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_09,camera,438.5,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D11_10,camera,668.9,HRBIF-Anonymous2023e-000603,"Cladocora caespitosa (Linnaeus, 1767)","2,2 m",30
+D12_01,camera,1030.6,HRBIF-Anonymous2023e-000670,"Caulerpa cylindracea Sonder, 1845","16,4 m",30
+D13_01,camera,4485.7,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D13_02,camera,4790.6,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D13_03,camera,4711.7,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D13_04,camera,4933.5,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D13_05,camera,4915.6,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D14_01,camera,1046.5,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D14_02,camera,1352.5,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D14_03,camera,1310.1,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_01,camera,8002.1,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_02,camera,8027.3,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_03,camera,7967.8,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_04,camera,7967.6,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_05,camera,8402.2,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_06,camera,7968.4,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_07,camera,7906.9,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_08,camera,8428.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D16_09,camera,8407.9,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D16_10,camera,8384.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D17_01,camera,1157.3,HRBIF-Anonymous2023e-000583,"Caulerpa cylindracea Sonder, 1845","26,5 m",30
+D17_02,camera,1197.3,HRBIF-Anonymous2023e-000583,"Caulerpa cylindracea Sonder, 1845","26,5 m",30
+D19_01,camera,1470.4,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D19_02,camera,1754.9,HRBIF-Anonymous2023e-000584,"Caulerpa cylindracea Sonder, 1845","36,75 m",30
+D20_01,camera,3080.0,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_02,camera,2591.2,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_03,camera,2919.2,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_04,camera,2523.7,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_05,camera,3155.8,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_06,camera,2986.8,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_07,camera,2867.8,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_08,camera,3031.5,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_09,camera,2664.3,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D20_10,camera,3191.7,HRBIF-Anonymous2023e-000586,"Caulerpa cylindracea Sonder, 1845","31,75 m",30
+D21_01,camera,3971.4,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_02,camera,3033.0,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_03,camera,3486.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_04,camera,3315.0,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_05,camera,3687.6,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_06,camera,3066.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_07,camera,3516.0,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D21_08,camera,3555.9,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D22_01,camera,430.3,HRBIF-Anonymous2023e-000496,"Caulerpa cylindracea Sonder, 1845","27,5 m",30
+D22_02,camera,370.9,HRBIF-Anonymous2023e-000496,"Caulerpa cylindracea Sonder, 1845","27,5 m",30
+D22_03,camera,281.7,HRBIF-Anonymous2023e-000496,"Caulerpa cylindracea Sonder, 1845","27,5 m",30
+D22_04,camera,223.0,HRBIF-Anonymous2023e-000496,"Caulerpa cylindracea Sonder, 1845","27,5 m",30
+D23_01,camera,3618.1,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_02,camera,3773.3,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_03,camera,3587.0,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_04,camera,3586.1,HRBIF-Anonymous2023e-000495,"Axinella cannabina (Esper, 1794)",20 m,30
+D23_05,camera,3462.0,HRBIF-Anonymous2023e-000495,"Axinella cannabina (Esper, 1794)",20 m,30
+D23_06,camera,3326.7,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_07,camera,3678.6,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_08,camera,3693.5,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_09,camera,3638.6,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D23_10,camera,3349.4,HRBIF-Anonymous2023e-000495,"Axinella cannabina (Esper, 1794)",20 m,30
+D24_01,camera,684.9,HRBIF-Anonymous2023e-000487,"Sargassum C.Agardh, 1820","10,25 m",30
+D24_02,camera,800.2,HRBIF-Anonymous2023e-000493,"Sargassum C.Agardh, 1820","25,75 m",30
+D25_01,camera,1773.8,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D25_02,camera,1614.1,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D25_03,camera,2009.3,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D25_04,camera,1652.9,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D25_05,camera,2089.4,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D27_01,camera,1262.8,HRBIF-Anonymous2023e-000498,"Axinella cannabina (Esper, 1794)","27,25 m",30
+D27_02,camera,1301.5,HRBIF-Anonymous2023e-000498,"Axinella cannabina (Esper, 1794)","27,25 m",30
+D27_03,camera,912.9,HRBIF-Anonymous2023e-000498,"Axinella cannabina (Esper, 1794)","27,25 m",30
+D27_04,camera,1247.2,HRBIF-Anonymous2023e-000498,"Axinella cannabina (Esper, 1794)","27,25 m",30
+D27_05,camera,963.3,HRBIF-Anonymous2023e-000498,"Axinella cannabina (Esper, 1794)","27,25 m",30
+D28_01,camera,798.8,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_02,camera,741.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_03,camera,830.0,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_04,camera,803.1,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_05,camera,835.5,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_06,camera,829.0,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_07,camera,407.7,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_08,camera,473.4,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D28_09,camera,160.3,HRBIF-Anonymous2023e-000585,"Caulerpa cylindracea Sonder, 1845",34 m,30
+D29_01,camera,1694.9,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_02,camera,1727.2,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_03,camera,1782.1,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_04,camera,1739.6,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_05,camera,1701.9,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_06,camera,1789.8,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_07,camera,1691.4,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_08,camera,1746.6,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_09,camera,1489.9,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D29_10,camera,1279.2,HRBIF-Anonymous2023e-000590,"Caulerpa cylindracea Sonder, 1845","42,35 m",30
+D31_01,camera,615.3,HRBIF-Anonymous2023e-000486,"Cystoseira C.Agardh, 1820","2,6 m",30
+D31_02,camera,967.3,HRBIF-Anonymous2023e-000486,"Cystoseira C.Agardh, 1820","2,6 m",30
+D31_03,camera,1257.4,HRBIF-Anonymous2023e-000486,"Cystoseira C.Agardh, 1820","2,6 m",30
+D31_04,camera,1495.9,HRBIF-Anonymous2023e-000486,"Cystoseira C.Agardh, 1820","2,6 m",30
+D31_05,camera,1440.6,HRBIF-Anonymous2023e-000486,"Cystoseira C.Agardh, 1820","2,6 m",30
+D32_01,camera,196.5,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D32_02,camera,78.8,HRBIF-Anonymous2023e-000489,"Cystoseira C.Agardh, 1820",4 m,30
+D33_01,camera,682.3,HRBIF-Anonymous2023e-000999,"Cystoseira C.Agardh, 1820","7,25 m",30
+D33_02,camera,1565.6,HRBIF-Anonymous2023e-000999,"Cystoseira C.Agardh, 1820","7,25 m",30
+D34_01,camera,1270.4,HRBIF-Anonymous2023e-000904,"Caulerpa cylindracea Sonder, 1845",31 m,30
+D34_02,camera,892.0,HRBIF-Anonymous2023e-000904,"Caulerpa cylindracea Sonder, 1845",31 m,30
+D34_03,camera,933.0,HRBIF-Anonymous2023e-000904,"Caulerpa cylindracea Sonder, 1845",31 m,30
+D34_04,camera,1074.7,HRBIF-Anonymous2023e-000904,"Caulerpa cylindracea Sonder, 1845",31 m,30
+D34_05,camera,1002.9,HRBIF-Anonymous2023e-000904,"Caulerpa cylindracea Sonder, 1845",31 m,30
+D35_01,camera,168.9,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D35_02,camera,110.3,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D35_03,camera,324.3,HRBIF-Anonymous2023e-000363,"Cystoseira C.Agardh, 1820","7,65 m",30
+D35_04,camera,54.3,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D35_05,camera,663.2,HRBIF-Anonymous2023e-000363,"Cystoseira C.Agardh, 1820","7,65 m",30
+D35_06,camera,146.6,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D35_07,camera,369.1,HRBIF-Anonymous2023e-000363,"Cystoseira C.Agardh, 1820","7,65 m",30
+D35_08,camera,172.6,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D35_09,camera,20.5,HRBIF-Anonymous2023e-000362,"Caulerpa cylindracea Sonder, 1845","7,7 m",30
+D36_01,camera,152.9,HRBIF-Anonymous2023e-000372,"Caulerpa cylindracea Sonder, 1845","8,85 m",30
+D36_02,camera,447.1,HRBIF-Anonymous2023e-000371,"Caulerpa cylindracea Sonder, 1845","7,4 m",30
+D38_01,camera,77.5,HRBIF-Anonymous2023e-001016,"Cystoseira C.Agardh, 1820","3,85 m",30
+D38_02,camera,127.5,HRBIF-Anonymous2023e-001016,"Cystoseira C.Agardh, 1820","3,85 m",30
+D38_03,camera,122.2,HRBIF-Anonymous2023e-001016,"Cystoseira C.Agardh, 1820","3,85 m",30
+D38_04,camera,162.7,HRBIF-Anonymous2023e-001016,"Cystoseira C.Agardh, 1820","3,85 m",30
+D38_05,camera,74.4,HRBIF-Anonymous2023e-001003,"Cystoseira C.Agardh, 1820","4,55 m",30
+D39_01,camera,916.9,HRBIF-Anonymous2023e-001039,"Caulerpa cylindracea Sonder, 1845","14,25 m",30
+D39_02,camera,516.7,HRBIF-Anonymous2023e-001038,"Caulerpa cylindracea Sonder, 1845","0,75 m",30
+D39_03,camera,701.9,HRBIF-Anonymous2023e-001039,"Caulerpa cylindracea Sonder, 1845","14,25 m",30
+D39_04,camera,1036.3,HRBIF-Anonymous2023e-001039,"Caulerpa cylindracea Sonder, 1845","14,25 m",30
+D39_05,camera,811.0,HRBIF-Anonymous2023e-001039,"Caulerpa cylindracea Sonder, 1845","14,25 m",30
+D40_01,camera,188.7,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_02,camera,47.3,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_03,camera,172.7,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_04,camera,182.5,HRBIF-Anonymous2023e-001046,"Caulerpa cylindracea Sonder, 1845","35,65 m",30
+D40_05,camera,207.3,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_06,camera,3.6,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_07,camera,63.8,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_08,camera,61.8,HRBIF-Anonymous2023e-001046,"Caulerpa cylindracea Sonder, 1845","35,65 m",30
+D40_09,camera,399.0,HRBIF-Anonymous2023e-001045,"Caulerpa cylindracea Sonder, 1845","29,95 m",30
+D40_10,camera,26.5,HRBIF-Anonymous2023e-001046,"Caulerpa cylindracea Sonder, 1845","35,65 m",30
+D41_01,camera,1384.8,HRBIF-Anonymous2023e-001516,"Caulerpa cylindracea Sonder, 1845","31,95 m",30
+D41_02,camera,1419.1,HRBIF-Anonymous2023e-001516,"Caulerpa cylindracea Sonder, 1845","31,95 m",30
+D41_03,camera,1887.1,HRBIF-Anonymous2023e-001516,"Caulerpa cylindracea Sonder, 1845","31,95 m",30
+D41_04,camera,1882.1,HRBIF-Anonymous2023e-001516,"Caulerpa cylindracea Sonder, 1845","31,95 m",30
+D41_05,camera,1605.9,HRBIF-Anonymous2023e-001516,"Caulerpa cylindracea Sonder, 1845","31,95 m",30
+D42_01,camera,1916.9,HRBIF-Anonymous2023e-000870,"Caulerpa cylindracea Sonder, 1845",16 m,30
+D42_02,camera,2175.4,HRBIF-Anonymous2023e-000870,"Caulerpa cylindracea Sonder, 1845",16 m,30
+D42_03,camera,2637.8,HRBIF-Anonymous2023e-000870,"Caulerpa cylindracea Sonder, 1845",16 m,30
+D43_01,camera,1563.8,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_02,camera,747.0,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_03,camera,960.7,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_04,camera,777.8,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_05,camera,750.6,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_06,camera,728.6,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_07,camera,1368.1,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_08,camera,776.2,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_09,camera,795.6,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D43_10,camera,1672.3,HRBIF-Anonymous2023e-001048,"Caulerpa cylindracea Sonder, 1845","34,1 m",30
+D44_01,camera,200.8,HRBIF-Anonymous2023e-000589,"Caulerpa cylindracea Sonder, 1845","31,25 m",30
+D44_02,camera,634.8,HRBIF-Anonymous2023e-000589,"Caulerpa cylindracea Sonder, 1845","31,25 m",30
+D44_03,camera,830.3,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D45_01,camera,350.5,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_02,camera,1016.0,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_03,camera,387.1,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_04,camera,185.3,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_05,camera,672.7,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_06,camera,985.4,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_07,camera,240.8,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_08,camera,333.1,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D45_09,camera,321.2,HRBIF-Anonymous2023e-000864,"Sargassum C.Agardh, 1820",26 m,30
+D46_01,camera,2336.5,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_02,camera,1519.7,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_03,camera,1278.0,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_04,camera,2409.2,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_05,camera,1545.1,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_06,camera,1570.2,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_07,camera,2377.3,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_08,camera,2342.3,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D46_09,camera,2360.5,HRBIF-Anonymous2023e-000588,"Caulerpa cylindracea Sonder, 1845","35,75 m",30
+D47_01,camera,204.9,HRBIF-Anonymous2023e-001042,"Caulerpa cylindracea Sonder, 1845",30 m,30
+D47_02,camera,609.9,HRBIF-Anonymous2023e-001042,"Caulerpa cylindracea Sonder, 1845",30 m,30
+D47_03,camera,169.6,HRBIF-Anonymous2023e-001042,"Caulerpa cylindracea Sonder, 1845",30 m,30
+D48_01,camera,3277.6,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D48_02,camera,3041.4,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D48_03,camera,3145.5,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D48_04,camera,3081.2,HRBIF-Anonymous2023e-001056,"Caulerpa cylindracea Sonder, 1845","37,5 m",30
+D49_01,camera,3147.9,HRBIF-Anonymous2023e-001055,"Caulerpa cylindracea Sonder, 1845",33 m,30
+D49_02,camera,2389.7,HRBIF-Anonymous2023e-001055,"Caulerpa cylindracea Sonder, 1845",33 m,30
+D49_03,camera,2393.9,HRBIF-Anonymous2023e-001055,"Caulerpa cylindracea Sonder, 1845",33 m,30
+D49_04,camera,2605.8,HRBIF-Anonymous2023e-001055,"Caulerpa cylindracea Sonder, 1845",33 m,30
+D50_01,camera,2008.5,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+D50_02,camera,2048.1,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+D50_03,camera,2324.4,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+D50_04,camera,2269.4,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+D50_05,camera,1626.8,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+D50_06,camera,1886.9,HRBIF-Anonymous2023e-000914,"Caulerpa cylindracea Sonder, 1845",10 m,30
+O,camera,1129.4,HRBIF-Anonymous2023e-000650,"Caulerpa cylindracea Sonder, 1845","1,4 m",30
