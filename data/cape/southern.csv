@@ -1,0 +1,3 @@
+zone,layer,count,sha256,url
+south,toponimippr,5,aeef4df0504033c7e3cf071ba673300268e9a96a27269ae2439b3cd7a2059e27,https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dbu%3Atoponimippr&srsName=EPSG%3A7791&bbox=551000%2C4346000%2C556000%2C4350000%2CEPSG%3A7791&outputFormat=application%2Fjson
+south,dbgt_10k_22_v05_04_linea_costa_marina,26,a79376b54dfdb489fef882eb52424f89af43f62979494cdfb5cd2960c082dfb3,https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dbu%3Adbgt_10k_22_v05_04_linea_costa_marina&srsName=EPSG%3A7791&bbox=551000%2C4346000%2C556000%2C4350000%2CEPSG%3A7791&outputFormat=application%2Fjson

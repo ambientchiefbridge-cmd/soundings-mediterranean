@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[A missing vessel and three apparent rings at Capo Ferrato](CAPE.md)** · [Image comparison](figures/cape/figu.png) · [Measurements](data/cape) · [Reproduce](src/cape)
+
+A researcher reported examining a stone vessel from a submerged village. A new search of 55 coastal squares found a group off Cala sa Figu. Matching against exposed rocks weakens the case for three distinct structures. The report also revisits the Cala del Vino sightline using lidar at both tower locations.
+
 **[Two towers and a shoal at Cala del Vino](STRAITS.md)** · [Sightlines](figures/straits/cove.png) · [Punta Molentis detail](figures/straits/filament.png) · [Measurements](data/straits) · [Reproduce](src/straits)
 
 A new coastal search led back to a 2008 paper. Aerials from 1997 and 2025 place breaking water close to a line through two possible tower locations. A lidar test shows how the nearer tower could have blocked the view. The identification, date and purpose remain open.
