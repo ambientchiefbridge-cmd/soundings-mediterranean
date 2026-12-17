@@ -6,6 +6,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Two towers and a shoal at Cala del Vino](STRAITS.md)** · [Sightlines](figures/straits/cove.png) · [Punta Molentis detail](figures/straits/filament.png) · [Measurements](data/straits) · [Reproduce](src/straits)
+
+A new coastal search led back to a 2008 paper. Aerials from 1997 and 2025 place breaking water close to a line through two possible tower locations. A lidar test shows how the nearer tower could have blocked the view. The identification, date and purpose remain open.
+
 **[Punta Molentis and the Lake Ohrid oak piles](TIDES.md)** · [Paired profiles](figures/tides/pair.png) · [Oak comparison](figures/tides/oak.png) · [Data](data/tides) · [Reproduce](src/tides)
 
 Two bands off Sardinia recur in seven aerial series. Nearby rock follows almost the same direction. At a known inland settlement, a separate comparison finds larger oak piles in a later Bronze Age phase. Neither result establishes a newly discovered pre-1200 BCE settlement.

@@ -1,0 +1,3 @@
+layer,records,sha256,url
+archeologici,30,dc63b90371e0f3c8d1b69ad42c184d291f1dc447f3cc26b58c932e34ac49bfc3,https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dbu%3Arep2017_beni_archeologici&srsName=EPSG%3A7791&cql_filter=tipologia+ILIKE+%27%25NURAG%25%27&outputFormat=application%2Fjson
+paesaggistici,4372,639455980a36ea219c380dc6dfef5c1ff3f92a667a5e4674c4875e466a3b2d13,https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dbu%3Arep2017_beni_paesaggistici&srsName=EPSG%3A7791&cql_filter=tipologia+ILIKE+%27%25NURAG%25%27&outputFormat=application%2Fjson
