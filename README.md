@@ -8,6 +8,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[A swimmer at Mala Rina and a new Adriatic search](docs/reports/adriatic-followup.md)** · [Comparison](figures/isola/comparison.png) · [Videos](data/isola/videos.csv) · [Measurements](data/isola) · [Reproduce](src/isola)
+
+A 2013 swim shows stones at Mala Rina. Oblique photographs place a buoy beside the open arc at Vela Nozdra. Across 34 usable new coastal squares, no pattern could be tied securely to a previously undocumented site before 1200 BCE.
+
 **[Mala Rina and an arc off Kaprije](docs/reports/central-dalmatia.md)** · [Image comparison](figures/shoals/survey.png) · [Mooring plans](figures/shoals/mooring.png) · [Measurements](data/shoals) · [Reproduce](src/shoals)
 
 A search of 50 new squares in central Dalmatia led back to a possible pier described in 2000. At Kaprije, the older of two published mooring boundaries crosses the fitted circle at its opening. Both leads remain inconclusive.

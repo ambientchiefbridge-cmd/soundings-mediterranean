@@ -136,3 +136,11 @@ The [Croatian credits above](#croatian-prehistory-comparison) apply to the DGU p
 Državna geodetska uprava, Republic of Croatia. Sadrži informacije tijela javne vlasti u skladu s [Otvorenom dozvolom](https://www.data.gov.hr/hr/open-license). Ten JPEG responses in [figures/shoals](figures/shoals) preserve the original provider marks. The two PNG plates show derived intensity maps with local scaling, smoothing, colour mapping and project annotations. The source licence remains applicable. Other imagery is referenced by URL and digest. Water comparisons contain modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.
 
 Šibenik-Knin County official gazettes 8/2011, p. 17 and 5/2021, pp. 29–30 supplied the mooring coordinates. The report links to the primary archaeological and environmental sources. No third-party paper, chart scan, dive footage or field archive is bundled. CC0 covers the original software, writing and original measurements subject to the underlying data terms.
+
+## Northern Adriatic and Dalmatian footage
+
+The [Croatian credits](#croatian-prehistory-comparison) apply to the DGU orthophotography, TK25 maps, Bioportal habitat queries and ESA WorldCover v200 inputs linked in the [methods](src/isola/README.md). Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium. Sources checked 17 December 2026.
+
+Državna geodetska uprava, Republic of Croatia. Sadrži informacije tijela javne vlasti u skladu s [Otvorenom dozvolom](https://www.data.gov.hr/hr/open-license). The seven original DGU JPEG responses in [figures/isola](figures/isola) retain the provider marks. The comparison plate uses cropped, smoothed, locally scaled green-channel data and includes a previously released Kaprije view. Source terms remain applicable.
+
+The [video index](data/isola/videos.csv) credits each publisher. The [Nozdra Vela gallery](https://enavtika.si/hr/galerija/sidrisce-nozdra-vela--) is by eNavtika. Its entries are linked by URL and digest. No gallery photos, video frames, article scans or archival materials are bundled. Their respective rightsholders retain copyright. The [report](docs/reports/adriatic-followup.md) credits the publications, field surveys and institutional records. Original software, text and measurements are dedicated under CC0 subject to underlying source terms.

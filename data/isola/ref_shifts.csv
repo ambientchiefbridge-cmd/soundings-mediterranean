@@ -1,0 +1,5 @@
+id,column,row,observed,tried,matched,median,max,at_least_observed,at_least_reference
+Soline,507,541,0,96,5,0.0,0,5,0
+D28,785,877,48,96,1,32.0,32,0,0
+D07,815,914,19,96,23,0.0,0,0,0
+D46,177,795,17,96,35,0.0,6,0,0

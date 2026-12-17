@@ -1,0 +1,5 @@
+id,series,sha256,url
+I30_04,TK25,132bf4b26d2bcc693861a33fed16853668ced159576ab16cea88abccd84653d3,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=353957%2C4958072%2C357957%2C4962072&width=1600&height=1600&format=image%2Fjpeg
+I35_01,TK25,204a589ce86b622b7f0aaaad8a69ac616ab85f7193f283aa71b3ac34c4dcfbc2,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=331947%2C4948826%2C335947%2C4952826&width=1600&height=1600&format=image%2Fjpeg
+I31_06,TK25,94019206b35bfdd5822133a8663c11cb7d46b28e189e107b0d93382e21ec557d,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=325505%2C4959864%2C329505%2C4963864&width=1600&height=1600&format=image%2Fjpeg
+I27_02,TK25,835fe7f4540d2ce8e96a61967b13f64dbd060e170a036ca047f659a908a4e3cf,https://geoportal.dgu.hr/services/tk/wms?service=WMS&version=1.3.0&request=GetMap&layers=TK25&styles=&crs=EPSG%3A3765&bbox=340175%2C4941096%2C344175%2C4945096&width=1600&height=1600&format=image%2Fjpeg
