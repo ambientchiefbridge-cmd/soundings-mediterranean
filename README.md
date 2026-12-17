@@ -8,6 +8,10 @@ A public experiment in finding persistent, harbour-sized patterns in shallow coa
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
 
+**[Vela Nozdra and 56 new coastal squares](docs/reports/nozdra-and-shoals.md)** · [Chain reach](figures/drift/nozdra.png) · [Known sites](figures/drift/calibration.png) · [Five-product check](figures/drift/detail.png) · [Reproduce](src/drift)
+
+The county’s equipment description limits what a single chain could have swept at Vela Nozdra. In southern Dalmatia, 15 strips repeat in five image products. Their origin and age remain unresolved.
+
 **[A swimmer at Mala Rina and a new Adriatic search](docs/reports/adriatic-followup.md)** · [Comparison](figures/isola/comparison.png) · [Videos](data/isola/videos.csv) · [Measurements](data/isola) · [Reproduce](src/isola)
 
 A 2013 swim shows stones at Mala Rina. Oblique photographs place a buoy beside the open arc at Vela Nozdra. Across 34 usable new coastal squares, no pattern could be tied securely to a previously undocumented site before 1200 BCE.
