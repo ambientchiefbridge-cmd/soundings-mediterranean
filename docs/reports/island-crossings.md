@@ -32,6 +32,8 @@ Two other shifted strips intersect known zones. Z-35 covers ancient harbour rema
 
 ## Artina and the camera record
 
+**[Follow-up on the Artina strip](artina-and-menorca.md)** · The separate habitat point layer marks a seagrass patch at one end. Historical mapping documents a former natural connection. The 2016 swim remains unlocated at strip scale.
+
 ![Aerials from 2011, 2022–23 and 2024 with the nearest reported camera point and its 30 m uncertainty radius](../../figures/spans/artina.png)
 
 **J041, shifted band, qualitative lead / unvalidated.** All 17 stations remained dark relative to both flanks in five eligible products. Two extra products failed the water-colour mask. Relaxing only that mask in the follow-up images gave 15 common stations across seven products. The longer 96 m dark test passed in just one of three eligible follow-ups. The 48 m test does not imply a continuous crossing.

@@ -1,0 +1,9 @@
+name,url,sha256
+shore.json,https://ideib.caib.es/geoserveis/rest/services/public/2021BTIB5000/MapServer/18/query?f=json&where=NOMBRE_OG%3D%27btib%2Ftm2_0013_lineacosta_l%27&geometry=565000%2C4399000%2C623000%2C4452000&inSR=25831&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outSR=25831&outFields=OBJECTID%2CILLA%2CNOMBRE_OG&returnGeometry=true&geometryPrecision=2,ea07438e8dc9ff6d28fadd0251ac01cf9e4f4555e11afd7d21c40908e35cd66f
+depth.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/Batimetría%20(Menorca)_tcm30-288168.zip,625a83656c5289040cffaae6417fb3ec067b4be191cc4755766f7071029b37a1
+marine22.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/COMUNIDADES%20MARINAS%20(1%20DE%203)_tcm30-288336.zip,a51a607172d5a17e55a30e06ad1c6b366b675fa7088582e0aa7db6b16dc61f7b
+marine23.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/COMUNIDADES%20MARINAS%20(2%20DE%203)_tcm30-288337.zip,2eceb40c7d2807f5f441f51abfd6dab6095afa52984969f003805bff2a0c8643
+marine24.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/COMUNIDADES%20MARINAS%20(3%20DE%203)_tcm30-288338.zip,c36acde4bdd48a5ca85826db647bbff0568b57b0d671c859c1f4c52e4562e3bb
+marine26.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/MORFOLOGIA%20MARINA%20(1%20DE%203)_tcm30-288335.zip,4c9a55bd7d0870b7d140caea8d0f001749eb33027c4da937e9c2dc954717243a
+marine27.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/MORFOLOGIA%20MARINA%20(2%20DE%203)_tcm30-288334.zip,295bac34eb13499399587d06474e098536fb331601a7ebe77303f27daaab5816
+marine28.zip,https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-costa/MORFOLOGIA%20MARINA%20(3%20DE%203)_tcm30-288333.zip,c32d02137b218d653d71f9eee522eff3423b1ce5c490f79af312b07c841af4a2

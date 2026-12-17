@@ -4,9 +4,11 @@
 
 A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
 
-[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence and the separate CC BY-SA material.
+[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), and the separate CC BY-SA material.
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+**[Artina’s former land bridge and 55 Menorcan headlands](docs/reports/artina-and-menorca.md)** · [Swim area](figures/wake/swim.jpg) · [Menorca comparisons](figures/wake/menorca.jpg) · [Film index](data/wake/video.csv) · [Methods and replay](src/wake)
 
 **[113 island crossings in Croatia](docs/reports/island-crossings.md)** · [Stipanac and Lagnići](figures/spans/crossings.png) · [Artina camera record](figures/spans/artina.png) · [Methods, controls and replay](src/spans)
 

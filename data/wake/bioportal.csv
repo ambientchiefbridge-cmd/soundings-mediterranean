@@ -1,0 +1,2 @@
+name,features_sha256,url
+points.json,c486f02259cbf763224fb2ac5d2615c81c5b8791cf7ba9539887ba9a878deafe,https://services.bioportal.hr/wfs?service=WFS&version=1.0.0&request=GetFeature&typeName=dzzpnpis%3Amorska_stanista_pt_1_1&outputFormat=application%2Fjson&srsName=EPSG%3A3765&bbox=419221%2C4857970%2C420221%2C4858970%2CEPSG%3A3765
