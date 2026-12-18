@@ -91,10 +91,10 @@ def grid(folder):
     return rows(folder / "grid.csv")
 
 
-def acquire(folder, jobs, table, download=False):
+def acquire(folder, jobs, table, download=False, *, link=url):
     def take(job):
         name, year, x, y, span, n = job
-        u = url(year, x, y, span, n)
+        u = link(year, x, y, span, n)
         p = folder / name
         p.parent.mkdir(exist_ok=True)
         if not p.exists() and download:

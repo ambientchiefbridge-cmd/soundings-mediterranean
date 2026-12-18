@@ -8,3 +8,4 @@ shapely==2.2.0
 rasterio==1.5.2
 Pillow>=10
 pypdf>=6.13.2
+pyshp==3.2.0

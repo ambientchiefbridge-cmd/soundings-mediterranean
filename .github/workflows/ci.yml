@@ -31,4 +31,5 @@ jobs:
           python src/straits/run.py
           python src/tides/run.py
           python -m src.brink.run
+          python -m src.furno.run
       - run: git diff --exit-code

@@ -4,9 +4,11 @@
 
 A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
 
-[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including [Cyprus aerial imagery](NOTICE.md#eastern-cyprus), Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), [short-edge map adaptations](NOTICE.md#short-coastal-edges), and the separate CC BY-SA material.
+[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including [Puglia survey data and EMODnet (CC BY 4.0)](NOTICE.md#puglia), [Cyprus aerial imagery](NOTICE.md#eastern-cyprus), Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), [short-edge map adaptations](NOTICE.md#short-coastal-edges), and the separate CC BY-SA material.
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+**[Ice Age cave search in Puglia](docs/reports/ice-age-puglia.md)** · [Drowned shelf](figures/furno/shelf.png) · [19 cave checks](data/furno/validation.csv) · [Open bathymetry](data/furno) · [Reproduce](src/furno)
 
 **[63 coastal squares in Cyprus and the Nissia dive survey](docs/reports/cyprus-coves.md)** · [Survey extent](figures/brink/coves.jpg) · [1963–2014 comparisons](figures/brink/checks.jpg) · [Data](data/brink) · [Reproduce](src/brink)
 

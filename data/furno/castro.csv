@@ -1,0 +1,4 @@
+file,year,x,y,span,pixels,sha256,url
+Castro2006.jpg,2006,792000,4433100,1400,2800,2cbcc2493ae614c5d14f16afbd0a7279dcc7f4c67a4bffd2641245c82b8c7013,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2006/ImageServer/exportImage?bbox=792000,4433100,793400,4434500&bboxSR=32633&imageSR=32633&size=2800,2800&format=jpg&f=image"
+Castro2019.jpg,2019,792000,4433100,1400,2800,f4b684eacff23c86ddf50bea31cf299493711b9d46670e52380dc6d3451cbd93,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer/exportImage?bbox=792000,4433100,793400,4434500&bboxSR=32633&imageSR=32633&size=2800,2800&format=jpg&f=image"
+Castro2022.jpg,2022,792000,4433100,1400,2800,1caa1e2d13d4ad2648f13c0065f47ab081b746a69100fba8fd551d53473ed249,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2022/ImageServer/exportImage?bbox=792000,4433100,793400,4434500&bboxSR=32633&imageSR=32633&size=2800,2800&format=jpg&f=image"

@@ -1,0 +1,4 @@
+file,year,x,y,span,pixels,sha256,url
+Ion.jpg,2019,732000,4452000,16000,4000,9cec0d9f8baf4649256c3c6a82268259bfd50163c1f1562342b918329d6d811e,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer/exportImage?bbox=732000,4452000,748000,4468000&bboxSR=32633&imageSR=32633&size=4000,4000&format=jpg&f=image"
+West.jpg,2019,716000,4452000,16000,4000,8a5a587e475df02aada99e8de158ede9d15f76311cc07a437091f1633cb2c6f4,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer/exportImage?bbox=716000,4452000,732000,4468000&bboxSR=32633&imageSR=32633&size=4000,4000&format=jpg&f=image"
+Adr.jpg,2019,726000,4500000,16000,4000,5208f6e995f5877a96ab32d3f592021fe5eb7a077c40608d56e451e80332c0c5,"https://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer/exportImage?bbox=726000,4500000,742000,4516000&bboxSR=32633&imageSR=32633&size=4000,4000&format=jpg&f=image"
