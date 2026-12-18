@@ -1,0 +1,4 @@
+file,year,x,y,span,pixels,sha256,url
+img/NCS.jpg,2014,597320,3873460,400,1600,82743bae3306ff600e7b966046577241232516ebd71d51343e8c5cea9cec3817,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Imagery_Orthophoto_2014_10cm/MapServer/export?bbox=597320,3873460,597720,3873860&bboxSR=32636&imageSR=32636&size=1600,1600&format=jpg&f=image"
+img/NCS-1963.jpg,1963,597320,3873460,400,800,1d7c976552080b198af10f4366cebb080c48cad13b4b340402f25d3803e51c09,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Imagery_Orthophoto_1963/MapServer/export?bbox=597320,3873460,597720,3873860&bboxSR=32636&imageSR=32636&size=800,800&format=jpg&f=image"
+img/NCS-2019.jpg,2019,597320,3873460,400,800,1e7d3125120b9f1ac01ec5eb2dede7eae482108a4352780955193d745137a251,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Orthoimagery_2019_WebMercator/MapServer/export?bbox=597320,3873460,597720,3873860&bboxSR=32636&imageSR=32636&size=800,800&format=jpg&f=image"

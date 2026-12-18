@@ -30,4 +30,5 @@ jobs:
           python src/seabed/replay.py
           python src/straits/run.py
           python src/tides/run.py
+          python -m src.brink.run
       - run: git diff --exit-code

@@ -4,9 +4,11 @@
 
 A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
 
-[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), [short-edge map adaptations](NOTICE.md#short-coastal-edges), and the separate CC BY-SA material.
+[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including [Cyprus aerial imagery](NOTICE.md#eastern-cyprus), Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), [short-edge map adaptations](NOTICE.md#short-coastal-edges), and the separate CC BY-SA material.
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+**[63 coastal squares in Cyprus and the Nissia dive survey](docs/reports/cyprus-coves.md)** · [Survey extent](figures/brink/coves.jpg) · [1963–2014 comparisons](figures/brink/checks.jpg) · [Data](data/brink) · [Reproduce](src/brink)
 
 **[Why the Menorca detector missed two sites](docs/reports/short-edges.md)** · [Four site checks](figures/sill/controls.jpg) · [192 additional coastal squares](figures/sill/cases.jpg) · [Data](data/sill) · [Reproduce](src/sill)
 

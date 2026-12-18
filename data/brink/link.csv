@@ -1,0 +1,2 @@
+file,year,x,y,span,pixels,sha256,url
+link.jpg,2014,596300,3872800,2000,3200,2498b9d0ffbd80e908f0c36b3ffc911666fd7ede113ab11619ad0b8cd83f9ef7,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Imagery_Orthophoto_2014_10cm/MapServer/export?bbox=596300,3872800,598300,3874800&bboxSR=32636&imageSR=32636&size=3200,3200&format=jpg&f=image"

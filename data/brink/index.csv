@@ -1,0 +1,3 @@
+file,year,x,y,span,pixels,sha256,url
+west.jpg,2014,570000,3867000,16000,4000,c33b8c513f57c899d7c7c0d3b142882e5cc42e9366380261e4fd233554f68cf6,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Imagery_Orthophoto_2014_10cm/MapServer/export?bbox=570000,3867000,586000,3883000&bboxSR=32636&imageSR=32636&size=4000,4000&format=jpg&f=image"
+east.jpg,2014,586000,3867000,16000,4000,9bb27e3bc765b4f8727a3f6614abad530cc26c1a577a1661e1c80b165f4bbaaf,"https://eservices.dls.moi.gov.cy/arcgis/rest/services/BASEMAPS/Imagery_Orthophoto_2014_10cm/MapServer/export?bbox=586000,3867000,602000,3883000&bboxSR=32636&imageSR=32636&size=4000,4000&format=jpg&f=image"
