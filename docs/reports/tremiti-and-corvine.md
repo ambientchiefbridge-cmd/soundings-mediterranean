@@ -1,0 +1,75 @@
+# What was sampled at Corvine, and where did the pottery lie?
+
+**Status · inconclusive for Ice Age occupation.** An account of the Grotta dei Cocci scatter and two biological sampling stations in Grotta delle Corvine turned up in different literatures. Neither supplies a dated occupation layer. A separate search at Gargano and the Tremiti Islands recovered a previously described pool missing from our coordinate selection. No new archaeological site meets a 95% standard.
+
+## Three caves, three different records
+
+| Register | What the source actually places there | What remains unverified |
+| --- | --- | --- |
+| Grotta dei Cocci, PU 1722 | Many amphora fragments outside the entrance on the seabed at about 15 m water depth. The divers report no necks. | Collection, present custody, inventory number, age and origin of this scatter. |
+| Grotta delle Corvine, PU 994 | Two biological sampling stations in the cave at 15–16 m water depth in the June 2005 study. | Position on the floor plan, penetration below the bed, stratigraphy and survival of untreated sediment. |
+| Venere del Pirata, PU 1624 | One piece attributed to the Neolithic and another to the Roman period, in cemented material about 15 m **inside** at 11 m water depth. | How they arrived. The investigators suggest transport through a roof fissure. |
+
+### Grotta dei Cocci
+
+[Onorato, Belmonte and Costantini, Thalassia Salentina 29 supplement (2006), p. 44](https://ese-journals.unisalento.it/index.php/thalassiasal/article/download/i15910725v29supp39/1971#page=6) explain how the cave got its name. They also describe a slot partly obstructed by a mud dune. They could see into a second chamber but could not enter it during that survey. The [underwater photographs on p. 52, plate 1b and 1d](https://ese-journals.unisalento.it/index.php/thalassiasal/article/download/i15910725v29supp39/1971#page=14) show the slit and cave formations. Neither shows a diagnostic sherd. The text gives no recovery log or date for the amphorae.
+
+The [Federazione Speleologica Pugliese GIS entry for PU 1722](https://wms.qgiscloud.com/catasto_fsp/Catasto_Cavita_Puglia_2025?SERVICE=WFS&VERSION=1.1.0&REQUEST=GetFeature&TYPENAME=naturali&OUTPUTFORMAT=GeoJSON&SRSNAME=EPSG:4326&FEATUREID=naturali.1555), last updated 7 November 2014, says the University of Salento was investigating the age of sherds at the entrance. It could refer to the same scatter. There is no object identifier linking the two accounts. The update supplies no evidence about the current status of the study. A description of material on the seabed does not establish that it was removed or accessioned.
+
+The [dated sherds on pp. 49–50 of the same paper](https://ese-journals.unisalento.it/index.php/thalassiasal/article/download/i15910725v29supp39/1971#page=12) belong to **Venere del Pirata**. The present [catalogue positions](../../data/tremiti/separation.csv) put that cave 3.01 km from Cocci. Corvine is about 465 m from Cocci. The straight-line separations use cave reference points, with no exact findspot coordinates inferred. Even a successful identification of an amphora would date a much later object. It would say little about an earlier floor under the mud.
+
+### Corvine
+
+[Onorato’s first-hand account](https://www.speleosubtek.com/app/download/5529584651/LA+GROTTA+SOTTOMARINA+DELLE+CORVINE.pdf?t=1631522017) describes fallen blocks in the chamber and a wave surge that shifted divers several metres at the mouth. He reports 35 visits and roughly 140 individual dives in the preliminary biological investigation from December 1997 to May 1999. [Figure 18 and adjoining description](https://www.speleosubtek.com/app/download/5529583251/Le+grotte+marine+del+Salento.doc.pdf?t=1631522017#page=44) give the plan, section and patchy silt. It would be risky to assume loose material beside the mouth stayed in place.
+
+[Onorato and Eusebio, p. 5](https://s736caa7b9cbc9152.jimcontent.com/download/version/1737448705/module/7591987551/name/Speleosub%20e%20ricerca%20scientifica.pdf#page=5) explicitly propose Corvine for prehistoric research. They do not report testing a deposit there. The dive photograph below that passage is captioned Ciolo. I found no basis for attributing a halt in work to funding.
+
+The most concrete lead comes from the proceedings of the Italian Society for Marine Biology.
+
+* [De Leonardis and colleagues (2006), pp. 172–173](https://www.sibm.it/congressi/36/sibm-xxxvii-grosseto-5-12-giugno-2006pdf#page=160) describe diver-operated hand coring in June 2005. Page 173 singles out **two Corvine stations** in the tardigrade analysis. Their methods include formalin fixation of the animals, decanting and filtration, plus oven drying and sieving sediment for grain size. The reported 15–16 m is the depth of water. The paper gives no core length or age sequence.
+* [D’Addabbo and colleagues (2007), pp. 100–101](https://www.sibm.it/congressi/37/sibm-xxxviii-santa-margherita-ligure-ge-28-maggio-2-giugno-2007pdf#page=101) describe hand coring in May–July 2005 and gravel mixed with sand in Corvine. The dates and team overlap. Counting this as independent repeat sampling would be unwarranted. The grain descriptions in the two papers should not be assigned to specific positions without the station logs.
+
+**Most useful next evidence.** Recover the two station sketches or photos, corer dimensions, sample labels and any records of unsieved material held separately. Neither publication identifies an intact core in storage. A bag of mixed sand could help with sediment type but cannot establish a sequence. A convincing occupation claim would require human-made material in a secure layer, age evidence tied to that layer, and independent checks for prior reporting and redeposition.
+
+## New search in the central Adriatic
+
+### A cave left out of the coordinate list
+
+Rodolfo Regnoli’s [1974 Tremiti expedition, Sottoterra 39, PDF pp. 14–16](https://www.gsb-usb.it/sottoterra/039.pdf#page=14) includes a survey drawing for Il Grottone, PU 667, on the Adriatic island of Pianosa. The cavers describe a two-hour stop while fishermen recovered their nets. They surveyed the known cave and noted a smaller cavity beside it. The [current public register](https://catasto.fspuglia.it/2026/04/01/elenco-cavita-naturali/) lists Il Grottone with no usable coordinate pair in the saved HTML. The automated geographic filter therefore missed the entire island. The [Gargano National Park description](https://www.parcogargano.it/poi/pianosa-relitto-del-grottone/) already links a grotto with the inland pond and describes a wreck off the northern side.
+
+I added **one separate 1 km² window** after finding the account, using the same fixed image search as below. The 1994 export was all white. In the [remaining three layers](../../data/tremiti/pianosa.csv) a dark pool is visible inside the western part of the island. It ranked first among **10,123** tested centre and radius combinations, before comparison with the older layers. Of five retained peaks, four could be compared and two beat the shifted controls. For the pool the weaker older contrast was 88.43 grey levels. The strongest of its seven usable offsets was 12.62. [All five and 40 offsets](../../data/tremiti/pool.csv) are included.
+
+This is a useful recovery of a known surface feature. The account guided the choice of island. Images cannot distinguish which underground passage links it to the sea, identify the smaller reported cavity or establish an ancient visit. The same journal’s *Diaclasi delle Ossa* is on San Nicola and the author identifies the bones as sheep. The remark about past human activity concerns Grotta della Madonna, also on San Nicola, without a Pleistocene date.
+
+### What the 43 other squares produced
+
+The Italian national archive supplied [129 orthophoto exports](../../data/tremiti/national.csv) from layers labelled 2012, 2006 and 2000. Each covers 1.4 km on a side at a requested 0.7 m pixel spacing, including a 200 m margin. Layer years need not be exact flight dates. The [43 central squares](../../data/tremiti/extent.csv), 31 around Gargano and 12 in the Tremiti group, are each at least 4.1 km clear of the original atlas windows in UTM zone 33. Selection targeted cave districts. It does not estimate how often caves occur on a random coast.
+
+* **Coast check.** Of 976 register points in the regional box, 149 points for 136 cave numbers lay within 200 m of a negative grid cell. A mixed blue and non-blue boundary was within 30 m of 133/149, against 645/1,192 shifted positions. Of these 149, 92 had marine access keywords, of which 86 passed versus 426/736 shifts. [All checks](../../data/tremiti/known.csv). This measures shoreline context. Multiple entrances, nearby points and shared pixels reduce independence.
+* **Search.** Across [775,269 usable placements](../../data/tremiti/counts.csv) in 2012, keep five separated dark centres per square. Of [215 peaks](../../data/tremiti/marks.csv), 51 lacked a usable centre in one or both earlier layers and seven more lacked four usable controls. Of 157 comparable peaks, 93 were darker than their surroundings in both older images and beat all usable shifts on the weaker date. The [1,720 attempted offsets](../../data/tremiti/controls.csv) include 1,019 usable offsets for those 157 peaks. Fixed coastlines, vegetation and construction can all generate this result.
+* **Compare the full register.** For the 93 repeaters, 9/93 were within 30 m of a mapped cave point, versus 36/596 usable offsets. This uses [all 2,559 register positions](../../data/tremiti/nearby.csv), including entries missed by the coastal filter. The two nearest-record calculations differ in 54 of 215 cases. One example is G19 rank 3, 21.5 m from PU 212 in the full register versus 142.1 m from PU 213 in the coastal subset. [Manaccora is already documented](https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1600388965). The beach, vegetation and buildings prevent a confident identification from above.
+* **Extra colour test, exploratory.** Nine of 215 centres had at least 30 percentage points more blue-green pixels in the middle than the outer ring on two dates, against 41/1,720 raw offsets. Invalid layers cannot count as hits. Restricting to the 93 repeaters gives 4/93 versus 16/596 usable shifts. The colour rule was added after inspecting apparent false positives and shares pixels with the search. These are descriptive comparisons. They cannot calibrate the probability of a cave or human occupation.
+
+I inspected all nine colour hits in three layers. G04/3 and G38/4 are at the margins of small offshore rocks. G06/3 is an open notch 16.7 m from a PU 741 point on San Domino. G15/2 and G15/3 are neighbouring shoreline indentations. G19/1 is inland beside a road and trees. G31/1, G33/1 and G40/1 are open to the sea. G33/1 sits beside a narrow projecting strip and is 651 m from the nearest registered point. None shows secure evidence of occupation. The stronger contrast-only peaks also include buildings at G39/4, a developed roadside at G30/1 and a channel across the beach at G34/1.
+
+One known failure matters. At [Grotta Sfondata](https://interregaismart.regione.puglia.it/en/-/grotta-sfondata-grotte-marine-1), the visible opening near PU 757 helped shape the test. G42/1 ranked first locally in 2012. Its contrast changed from +57.16 to +34.45 to −15.36 in the older layers. Neither the repetition rule nor the extra colour check retained it. Viewpoint, canopy, illumination and image alignment can change what is visible. A negative result cannot rule out a roofed chamber.
+
+[Congiu and colleagues, Progetto Survey Isole Tremiti, p. 151](https://disci.unibo.it/it/ricerca/pubblicazioni-e-attivita-editoriale/riviste/ocnus-quaderni-scuola-specializzazione-beni-archeologici/ocnus-online/ocnus-volume-27-2019/unibo.tiles.links_attachments/6c3915cb0eed492dace3fa4b4655fa8c/@@objects-download/00712c9e4ae34623898c91e40f08bc9e/file/O_27_Tremiti.pdf#page=20) explain why even real stone tools are insufficient for a precise age. They discuss largely undated lithics, with a better constrained assemblage at San Domino’s UTD 2 associated with Middle to Final Neolithic pottery. That association cannot be transferred to our image marks.
+
+## How far offshore was the ice-age coast?
+
+![Two maps of exposed shelf for 98 and 120 m lower water, with Pianosa disconnected in the first scenario and connected in the second](../../figures/tremiti/crossings.png)
+
+[Miccadei and colleagues](https://www.gfdq.glaciologia.it/index.php/GFDQ/article/download/218/234#page=9) already interpreted drowned valleys and a lowstand connection between Tremiti and Gargano. [Forenbaher, p. 8](https://main.archaeopress.com/Archaeopress/download/9781784918491#page=23) discussed why Palagruža could have remained an island. His example combines roughly 133 m of lowering with a possible 35 m of later uplift. Here a uniform 98 m drop on the modern grid tests the arithmetic of that example. Applying that assumption everywhere is a sensitivity test. It is not a measured local uplift history.
+
+| Location linked to Gargano | First model connection, EMODnet | ETOPO, four / eight neighbours | Gap at 98 m | Gap at 120 m |
+| --- | ---: | ---: | ---: | ---: |
+| San Domino | 80 m | 80 / 80 m | Linked | Linked |
+| Pianosa | 101 m | 101 / 101 m | 6.1 km | Linked |
+| Palagruža | 130.5 m | 131 / 130 m | 35.0 km | 13.0 km |
+
+**Pianosa is sensitive to a small shift in the assumed level.** Three metres separate the 98 m example from the first continuous path on the grid. For Palagruža the 98 m result is close to Forenbaher’s existing estimate. At 130 m it is still about 1.45 km from the connected component and at 133 m all three join. [Thirteen scenarios](../../data/tremiti/connections.csv) report minimum distances between exposed grid cell centres. They are neither boat journeys nor surveyed coastlines.
+
+**Key limitation.** The [three contact zones](../../data/tremiti/thresholds.csv) include 581 grid cells in patches that join both sides in the last 0.1 m step. Of these, 443 carry an interpolation flag and 138 have no flag. **Zero** carry the non-interpolated flag. The [NOAA comparison](../../data/tremiti/coarse.csv) uses [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model), whose contact cells all have [source ID 1, GEBCO](https://essd.copernicus.org/articles/17/1835/2025/essd-17-1835-2025.pdf#page=3). The coarser grid even puts the Pianosa reference point below water today. Agreement between grids may reflect shared source data. A real crossing estimate would need sounding lines through the critical areas, local vertical motion and a correction for changes in sediment thickness. No human movement follows from possible connectivity.
+
+[Methods and replay](../../src/tremiti) · [Source register](../../data/tremiti/sources.csv) · [Credits and terms](../../NOTICE.md#puglia). Bathymetry and map adapted from EMODnet Bathymetry Consortium, DTM 2024, owned by the EU, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

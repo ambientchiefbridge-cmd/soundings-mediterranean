@@ -1,0 +1,14 @@
+file,sha256,url
+caves.html,f17b371b8075a08ed7fd3fe99b2f0baf107bd33a5ebbd7262971ce35213a6d59,https://catasto.fspuglia.it/2026/04/01/elenco-cavita-naturali/
+speleo.json,14a1fd248268ef7f08a89b61deeffee66c8b9635fa007e5796b8cb7f67d9add0,https://wms.qgiscloud.com/catasto_fsp/Catasto_Cavita_Puglia_2025?SERVICE=WFS&VERSION=1.1.0&REQUEST=GetFeature&TYPENAME=naturali&OUTPUTFORMAT=GeoJSON&SRSNAME=EPSG:4326
+gargano.nc,3d8627e1206563fd1c37348391b3cd4d1b1156a351c99bb768f5895b02628dbc,"https://erddap.emodnet.eu/erddap/griddap/bathymetry_dtm_2024.nc?elevation[(41.38):1:(42.50)][(15.25):1:(16.85)],interpolation_flag[(41.38):1:(42.50)][(15.25):1:(16.85)],value_count[(41.38):1:(42.50)][(15.25):1:(16.85)],cdi_index[(41.38):1:(42.50)][(15.25):1:(16.85)]"
+sub.pdf,eb652966f136dbb8538453be8a2963f49f93a0a2e0630f60348d3e869a50e494,https://www.speleosubtek.com/app/download/5529584651/LA+GROTTA+SOTTOMARINA+DELLE+CORVINE.pdf?t=1631522017
+survey.pdf,216368354bc5137e22917b8beae07db4fdd1b1a10955b87c8e7a971b3df2a592,https://www.speleosubtek.com/app/download/5529583251/Le+grotte+marine+del+Salento.doc.pdf?t=1631522017
+study.pdf,c75f46faa01fd01818269e6201fa7eb8c7f55300f14cbc282106e9b6d06c28c5,https://ese-journals.unisalento.it/index.php/thalassiasal/article/download/i15910725v29supp39/1971
+prospect.pdf,96b94ceade39a11d61d1cfa979eafc5d385ed91ba95c7799489dc7c0f958477d,https://s736caa7b9cbc9152.jimcontent.com/download/version/1737448705/module/7591987551/name/Speleosub%20e%20ricerca%20scientifica.pdf
+elev.tif,b4983c653eeb75a5a88d0dd5887192f3416aefa211e147e17a0298404cf2d5ea,https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45E015_surface.tif
+sid.tif,f291bdf914faa9200fc5a0d940e4da567c11a805f1bdb7c03acc5a20ce170405,https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_sid_gtif/ETOPO_2022_v1_15s_N45E015_surface_sid.tif
+cores.pdf,527e0a1e47e608c6d9ae8ff1eeaa00b66761cd54c76aaf0bbf9d048faf6754ef,https://www.sibm.it/congressi/36/sibm-xxxvii-grosseto-5-12-giugno-2006pdf
+tardigrades.pdf,c0e1f606b90441217c86b44995bfb38699afd9001f3c953dc41cb3e5ef905f19,https://www.sibm.it/congressi/37/sibm-xxxviii-santa-margherita-ligure-ge-28-maggio-2-giugno-2007pdf
+traces.pdf,f843fe63ad3cd32876acffa9efe8d706963b82edb5fce02151878aa254c5a213,https://disci.unibo.it/it/ricerca/pubblicazioni-e-attivita-editoriale/riviste/ocnus-quaderni-scuola-specializzazione-beni-archeologici/ocnus-online/ocnus-volume-27-2019/unibo.tiles.links_attachments/6c3915cb0eed492dace3fa4b4655fa8c/@@objects-download/00712c9e4ae34623898c91e40f08bc9e/file/O_27_Tremiti.pdf
+climbers.pdf,0dc732e2d574c6f393cbd7bfc06df9bb4b7f1e85b58635f5a9bd7c4d7d5f635a,https://www.gsb-usb.it/sottoterra/039.pdf

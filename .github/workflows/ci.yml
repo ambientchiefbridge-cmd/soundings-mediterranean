@@ -32,4 +32,5 @@ jobs:
           python src/tides/run.py
           python -m src.brink.run
           python -m src.furno.run
+          python -m src.tremiti.run
       - run: git diff --exit-code
