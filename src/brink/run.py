@@ -148,7 +148,7 @@ def replay(folder, cache, download):
     diff = [k for k in manifests | tables if read(k) != read(k, folder)]
     if diff:
         raise ValueError("Replay differs: " + str(diff))
-    print("Matched all 26 tables including source manifests.")
+    print(f"Matched all {len(manifests | tables)} tables including source manifests.")
 
 
 def main():

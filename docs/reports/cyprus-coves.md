@@ -29,6 +29,10 @@ The two picks close to symbols, ranks 2 and 4, bracket a bend in dark bands. Ran
 
 The missing evidence is a legible site grid, the field record associated with NCS2017/14 and ground images of the bands, ideally from the original dive team. Even exact overlap would leave formation, redeposition and age open. [Hájek and Demesticha's palaeocoastline study](https://doi.org/10.1080/10572414.2025.2525122) also explains chronological limitations on reconstructing this coast. The offshore [Ottoman wreck](https://www.ucy.ac.cy/marecyprium/case-studies/nissia-shipwreck/) is a separate site. A [public Green Bay dive video](https://www.youtube.com/watch?v=15dM2MnxMYQ) mentions ceramics in its description. I found no verified match to this stretch of seabed.
 
+### How much can the pottery type date?
+
+The [Swedish Cyprus Expedition's discussion of Base Ring chronology](https://ecsi.se/wp-content/uploads/2016/12/the-new-swedish-cyprus-expedition-2011-excava-1.pdf) places most Base Ring II in Late Cypriot IIA1–IIC2, notes later occurrences and discusses competing classifications. This makes the fragment relevant to a pre-1200 BCE search. The type alone cannot fix its deposition before that cutoff. Dating a nearby structure would additionally require a secure association.
+
 ## Wider search and failures
 
 Two previews covered 3,120 grid squares, of which 90 met the coastal colour rule. I removed 27 near the atlas or pilot locations. This left **63 squares covering 10.08 km² of combined land and water** in eastern Cyprus, from the Ormideia area around to the Protaras coast. These are additional areas in this project's sampling scheme. Several have well-established archaeological histories.
