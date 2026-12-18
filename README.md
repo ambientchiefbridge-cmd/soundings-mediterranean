@@ -4,9 +4,11 @@
 
 A public experiment in finding persistent, harbour-sized patterns in shallow coastal water. It uses real Sentinel-2 scenes, a small geometric detector and cross-checks in two earlier years. **No new archaeological sites are confirmed.** A dark outline can be rock, vegetation, a modern structure or an imaging effect.
 
-[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), and the separate CC BY-SA material.
+[CC0 covers original work](LICENSE). [Third-party credits and conditions](NOTICE.md) apply to the source photographs, maps and records, including Croatia’s Open Licence, [Balearic map exports and derived data](NOTICE.md#artina-and-menorca), [short-edge map adaptations](NOTICE.md#short-coastal-edges), and the separate CC BY-SA material.
 
 [![Soundings atlas with the Magydos comparison and survey map](preview.jpg)](https://ambientchiefbridge-cmd.github.io/soundings-mediterranean/)
+
+**[Why the Menorca detector missed two sites](docs/reports/short-edges.md)** · [Four site checks](figures/sill/controls.jpg) · [192 additional coastal squares](figures/sill/cases.jpg) · [Data](data/sill) · [Reproduce](src/sill)
 
 **[Artina’s former land bridge and 55 Menorcan headlands](docs/reports/artina-and-menorca.md)** · [Swim area](figures/wake/swim.jpg) · [Menorca comparisons](figures/wake/menorca.jpg) · [Film index](data/wake/video.csv) · [Methods and replay](src/wake)
 

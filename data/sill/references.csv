@@ -1,0 +1,12 @@
+id,place,type,e1,n1,e2,n2,source
+M033,Cap de Forma,scarp west,-10,2,0,3,Depalmas fig 4 and IDEIB
+M033,Cap de Forma,scarp middle,0,3,10,-3,Depalmas fig 4 and IDEIB
+M033,Cap de Forma,scarp east,10,-3,20,-4,Depalmas fig 4 and IDEIB
+M040,Es Castellet des Pop Mosquer,ledge near entrance,-0.5,47.5,8,51.5,Anglada figs 3-4 and IDEIB
+Morell,Es Coll de Cala Morell,western side of northern house,-6,38,-5,30,IDEIB
+Morell,Es Coll de Cala Morell,eastern side of northern house,-4,38,-3,30,IDEIB
+Morell,Es Coll de Cala Morell,western side of southern house,-5,29,-5,20,IDEIB
+Morell,Es Coll de Cala Morell,eastern side of southern house,-2,29,-1,20,IDEIB
+A025,Sa Ferradura,inventory point only,0,1,0,1,Manacor register
+A025,Sa Ferradura,museum point,24,-22,24,-22,Museum site description
+Morell,Es Coll de Cala Morell,museum point,-5,33,-5,33,Museum site description

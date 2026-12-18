@@ -1,0 +1,12 @@
+id,type,tried,eligible,best_joint,passes,min_m,min_deg,eligible_near,best_near,old_rank,rank
+M033,scarp west,1395,1380,6,0,0.15,5.03,58,5,,2
+M033,scarp middle,1395,1380,6,0,0.04,1.65,165,5,,
+M033,scarp east,1395,1380,6,0,3.64,3.61,12,2,,
+M040,ledge near entrance,1395,1179,5,0,32.49,24.11,0,,,1
+Morell,western side of northern house,1395,1395,6,0,16.08,6.58,0,,,1
+Morell,eastern side of northern house,1395,1395,6,0,16.54,6.58,0,,,1
+Morell,western side of southern house,1395,1395,6,0,6.46,0.55,0,,,2
+Morell,eastern side of southern house,1395,1395,6,0,8.82,5.79,0,,,2
+A025,inventory point only,1395,962,4,0,1.0,0.0,135,3,,
+A025-museum,museum point,1395,962,4,0,16.82,0.0,0,,,1
+Morell-museum,museum point,1395,1395,6,0,19.04,0.0,0,,,1

@@ -25,14 +25,18 @@ def shores(path):
     return sorted(sh.line_merge(lines).geoms, key=lambda v: -v.length)[:2]
 
 
-def proposals(path):
-    for line in shores(path):
+def proposals(path, *, coasts=None):
+    if coasts is None:
+        coasts = [
+            (line, sh.Polygon(line.coords).exterior.is_ccw) for line in shores(path)
+        ]
+    for line, reverse in coasts:
         pts = sh.get_coordinates(line)
         steps = np.r_[0, np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]
         a = np.column_stack(
             [np.interp(np.arange(0, line.length, 5), steps, c) for c in pts.T]
         )
-        if sh.Polygon(line.coords).exterior.is_ccw:
+        if reverse:
             a = a[::-1].copy()
         pairs = cKDTree(a).query_pairs(85, output_type="ndarray")
         step = pairs[:, 1] - pairs[:, 0]

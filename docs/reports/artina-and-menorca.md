@@ -38,6 +38,8 @@ The [1 km comparison](../../data/wake/proximity.csv) included 72 habitat symbols
 
 ## Menorca · five tests per headland
 
+**[Follow-up on the two misses](short-edges.md)** · The short-edge test checks the reasons for the misses and repeats the whole-island selection with closer spacing.
+
 [Excavations and radiocarbon dating](https://doi.org/10.1017/RDC.2017.51) put occupation at Es Coll de Cala Morell and Sa Ferradura around 1600–1200 cal BCE. That gives a reason to search for barriers across headlands, along with traces around their shallow landing places. [Mallorca cave deposits](https://pmc.ncbi.nlm.nih.gov/articles/PMC9242593/) suggest a regional rise of only about 0.20 m between 3,260 and 2,840 years ago. That cautions against automatically putting a Bronze Age terrace several metres underwater. It does not supply a local depth correction for Menorca.
 
 The search selected headlands by coastline shape before scoring images. Forty 400 m squares clear this atlas’s earlier coverage by at least 100 m. Fifteen intersect it. The table counts line placements, including overlapping ones. “Three” requires contrast at 12 or more of the same 17 stations in 2023, 2002 and the 1956–57 series. “Eligible” requires at least 13 stations inside the relevant mask.
